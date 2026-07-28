@@ -9,6 +9,11 @@
 <link rel="stylesheet" type="text/css" href="../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../script.js"></script>
+<script type="text/javascript" src="../../../../../jquery/jszip/dist/jszip.min.js"></script>
+<script type="text/javascript" src="../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
+<!--[if IE]>
+<script type="text/javascript" src="../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
+<![endif]-->
 <script type="text/javascript" src="../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -139,7 +144,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <pre>public abstract class <span class="typeNameLabel">Query&lt;T,&#8203;Q extends Query&lt;T,&#8203;Q&gt;&gt;</span>
 extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true" title="class or interface in java.lang" class="externalLink">Object</a></pre>
 <div class="block">Immutable, self-typed query over one already-coherent game snapshot. Subclasses keep fluent return
- types through <a href="#recreate(java.util.List,java.util.List,java.util.Comparator,int,int,me.ethan.osrs.api.query.QueryScope)"><code>recreate(java.util.List&lt;T&gt;, java.util.List&lt;java.util.function.Predicate&lt;? super T&gt;&gt;, java.util.Comparator&lt;? super T&gt;, int, int, me.ethan.osrs.api.query.QueryScope)</code></a>.</div>
+ types through <code>recreate(java.util.List&lt;T&gt;, java.util.List&lt;java.util.function.Predicate&lt;? super T&gt;&gt;, java.util.Comparator&lt;? super T&gt;, int, int, me.ethan.osrs.api.query.QueryScope)</code>.</div>
 </li>
 </ul>
 </div>
