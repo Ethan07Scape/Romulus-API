@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Romulus API · Script skeleton</title><link rel="stylesheet" href="styles.css"><style>.hero.compact{padding-bottom:55px}.skeleton-page{display:grid;grid-template-columns:1.35fr .65fr;gap:40px;margin-bottom:100px}.large-code pre{font-size:12px;line-height:1.75}.comment{color:#71847a}.skeleton-notes h2{font-size:27px;line-height:1.2;margin:17px 0 28px}.check{display:flex;gap:13px;border-top:1px solid var(--line);padding:15px 0;color:var(--muted);font-size:13px}.check b{color:var(--accent);font:12px ui-monospace,monospace}.skeleton-notes .button{margin-top:18px}@media(max-width:850px){.skeleton-page{grid-template-columns:1fr}}</style></head>
+<body><div class="shell"><header class="topbar"><a class="brand" href="./"><span class="brand-mark">R</span><span>ROMULUS <em>API</em></span></a><nav><a href="./">Home</a><a href="guides.html">Guides</a><a class="active" href="skeleton.html">Skeleton</a><a href="api/">Reference</a></nav></header>
+<main><section class="hero compact"><div class="eyebrow">STARTER · TRUSTED JAR</div><h1>A script you can<br><span>grow safely.</span></h1><p class="lede">Copy this skeleton, rename the decisions, and add one bounded task at a time. It includes manifest metadata, priorities, tick-safe waiting, diagnostics, cancellation, and optional paint.</p></section>
+<section class="skeleton-page"><div class="code-card large-code"><div class="code-top"><span><i></i><i></i><i></i></span><label>SafeScript.java</label><button class="copy" data-copy="skeleton">Copy</button></div><pre id="skeleton"><code><span class="kw">import</span> me.ethan.osrs.api.game.GameFrame;
+<span class="kw">import</span> me.ethan.osrs.api.paint.*;
+<span class="kw">import</span> me.ethan.osrs.api.script.*;
+
+<span class="kw">@ScriptManifest</span>(id = <span class="str">"example.safe-script"</span>, name = <span class="str">"Safe Script"</span>,
+    author = <span class="str">"Your name"</span>, category = <span class="str">"Example"</span>, apiVersion = ScriptApi.VERSION)
+<span class="kw">public final class</span> SafeScript <span class="kw">extends</span> TaskScript
+    <span class="kw">implements</span> ScriptPaint {
+  <span class="kw">@Override public void</span> onStart(String... arguments) {
+    idleDelay(<span class="num">50</span>);
+    provide(<span class="kw">new</span> HandleSafety(), <span class="kw">new</span> BankFood(), <span class="kw">new</span> MainWork());
+  }
+  <span class="kw">@Override public void</span> onPaint(PaintCanvas paint) {
+    paint.text(<span class="num">20</span>, <span class="num">40</span>, <span class="str">"SAFE SCRIPT"</span>, PaintColor.ACCENT);
+  }
+  <span class="kw">@Override public void</span> onStop() { client().clearScriptPaint(); }
+
+  <span class="kw">private static final class</span> MainWork <span class="kw">implements</span> Task {
+    <span class="kw">@Override public int</span> priority() { <span class="kw">return</span> <span class="num">10</span>; }
+    <span class="kw">@Override public boolean</span> validate() { <span class="kw">return true</span>; }
+    <span class="kw">@Override public long</span> execute() {
+      GameFrame frame = client().snapshot();
+      <span class="comment">// Make one bounded decision from this frame.</span>
+      <span class="kw">return</span> <span class="num">100</span>;
+    }
+  }
+}</code></pre></div><div class="skeleton-notes"><div class="eyebrow">CHECKLIST</div><h2>Before you ship.</h2><div class="check"><b>1</b><span>Keep <code>validate()</code> cheap and side-effect free.</span></div><div class="check"><b>2</b><span>Use one fresh <code>GameFrame</code> for multi-domain decisions.</span></div><div class="check"><b>3</b><span>Submit one interaction, then observe new state.</span></div><div class="check"><b>4</b><span>Use tick budgets and cooperative cancellation.</span></div><div class="check"><b>5</b><span>Clear paint and resources in <code>onStop()</code>.</span></div><a class="button primary" href="guides.html">Read the core guides <span>→</span></a></div></section></main><footer><span><span class="brand-mark small">R</span> Romulus Public API</span><span><a href="api/">Open exact Javadocs ↗</a></span></footer></div><script>document.querySelector('.copy').addEventListener('click',async()=>{const b=document.querySelector('.copy');await navigator.clipboard.writeText(document.getElementById('skeleton').innerText);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1400)});</script></body></html>

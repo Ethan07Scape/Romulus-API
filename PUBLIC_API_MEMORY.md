@@ -11,7 +11,8 @@ not a substitute for checking exact signatures.
 
 Canonical references:
 
-- [Hosted Romulus Public API Javadocs](https://ethan07scape.github.io/Romulus-API/)
+- [Hosted Romulus API guide](https://ethan07scape.github.io/Romulus-API/)
+- [Hosted Romulus Public API Javadocs](https://ethan07scape.github.io/Romulus-API/api/)
 - [Detailed bot API guide](BOT_API.md)
 - [Public API coverage](API_COVERAGE.md)
 - [Web walking guide](WEB_WALKING.md)
@@ -209,6 +210,18 @@ if (!button.isPresent() && !widgets.complete()) {
 Native widget capture prioritizes rendering components when the hard component cap is reached.
 That improves active-interface reliability, but `complete()` remains the authority for negative
 conclusions.
+
+Scene-object completeness does not mean every object is animated. Runtime animation is exposed
+separately on each `TileObject`:
+
+- `primaryAnimationId()` is the live sequence on its first native renderable.
+- `secondaryAnimationId()` covers the second renderable used by wall/decorative objects.
+- `animationId()` returns the first active sequence, preferring primary.
+- `hasAnimation(id)` checks both slots without allocating.
+
+An empty animation is ordinary and means that renderable is static, is not a native dynamic object,
+or has no active sequence in that frame. It is not the same as
+`object.definition().animationId()`, which is cache definition metadata.
 
 ## 5. Interaction result semantics
 
@@ -772,19 +785,33 @@ Do not make decisions or submit interactions from paint.
 `Stopwatch` uses a monotonic clock and is suitable for script deadlines/statistics. Game
 coordination still belongs to ticks/effects.
 
-Romulus normally keeps file logging off. For a diagnostic run:
+Every script receives a session-scoped `ScriptLogger`:
 
-```text
---developer --file-logs --native-perf
+```java
+diagnostics().debug(
+    "Decision task=%s frame=%d fragments=%d",
+    task, frame.frameSequence(), fragments);
+diagnostics().warn("Interaction rejected result=%s", result);
 ```
 
-- `--developer` enables developer tools.
-- `--file-logs` enables rolling app/script logs under the Romulus data directory.
+Disabled levels avoid formatting. Prefer transition records, action outcomes, bounded retry counts,
+and periodic unchanged-state heartbeats; never log every loop.
+
+For a diagnostic run:
+
+```text
+--developer --native-perf
+```
+
+- `--developer` enables developer tools, DEBUG diagnostics, and bounded rolling file logs by
+  default.
+- `--no-file-logs` keeps developer diagnostics in-app and on the console only.
+- `--file-logs` explicitly enables the same diagnostic profile on a non-developer launch.
 - `--native-perf` enables low-rate native performance counters in memory.
 
-Use `--file-logs` only while collecting a problem; normal launches should not produce file logs.
-Do not log every frame. Log state transitions, bounded retries, terminal failures, availability
-details, and observation outcomes.
+The active log and its single backup are capped at 4 MiB apiece. Normal launches still produce no
+file logs. Log state transitions, bounded retries, terminal failures, availability details, and
+observation outcomes.
 
 A useful failure record includes:
 
@@ -902,6 +929,27 @@ pool.ifPresent(object -> {
 ```
 
 Use `scene.toTemplate(loaded)` only to recognize which logical room/layout is loaded.
+
+### Live animated scene-object selection
+
+```java
+Position origin = frame.localPlayer().map(Player::position).orElse(null);
+if (origin == null) return;
+
+Optional<TileObject> activePortal =
+    frame.sceneObjects().query(frame)
+        .ids(PORTAL_IDS)
+        .results().stream()
+        .filter(object -> object.hasAnimation(ACTIVE_PORTAL_ANIMATION))
+        .min(Comparator.comparingDouble(
+            object -> object.position().distanceTo(origin)));
+
+activePortal.ifPresent(object -> object.interact("Enter"));
+```
+
+Use `hasAnimation` for current behavior such as an active portal or moving obstacle. Use
+`definition().animationId()` only when the script intentionally needs the location type's static
+cache definition.
 
 ### Safe world hop
 
