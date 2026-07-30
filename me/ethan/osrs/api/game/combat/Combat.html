@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":9,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10,"i28":10,"i29":10,"i30":10,"i31":10,"i32":10,"i33":10,"i34":10,"i35":10,"i36":10,"i37":9,"i38":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":9,"i23":9,"i24":10,"i25":10,"i26":10,"i27":10,"i28":10,"i29":10,"i30":10,"i31":10,"i32":10,"i33":10,"i34":10,"i35":10,"i36":10,"i37":10,"i38":10,"i39":10,"i40":10,"i41":10,"i42":10,"i43":10,"i44":10,"i45":10,"i46":10,"i47":10,"i48":10,"i49":10,"i50":10,"i51":10,"i52":10,"i53":10,"i54":10,"i55":10,"i56":10,"i57":10,"i58":10,"i59":10,"i60":10,"i61":10,"i62":10,"i63":10,"i64":10,"i65":9,"i66":10,"i67":10,"i68":10,"i69":10};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -165,12 +160,29 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </tr>
 <tr id="i1" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attack(me.ethan.osrs.api.game.scene.actor.Actor)">attack</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;actor)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i2" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attack(me.ethan.osrs.api.game.scene.actor.Npc)">attack</a></span>&#8203;(<a href="../scene/actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&nbsp;npc)</code></th>
 <td class="colLast">
 <div class="block">Attacks the NPC via its <code>Attack</code> option when present.</div>
 </td>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i3" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attack(me.ethan.osrs.api.game.scene.actor.Player)">attack</a></span>&#8203;(<a href="../scene/actor/Player.html" title="class in me.ethan.osrs.api.game.scene.actor">Player</a>&nbsp;player)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i4" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attackers()">attackers</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Same-frame actors currently targeting the local player.</div>
+</td>
+</tr>
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attackRange()">attackRange</a></span>()</code></th>
 <td class="colLast">
@@ -178,12 +190,12 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  shape).</div>
 </td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i6" class="altColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attackRange(boolean)">attackRange</a></span>&#8203;(boolean&nbsp;longRangeStyle)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i7" class="rowColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attackRange(int,java.lang.String,boolean)">attackRange</a></span>&#8203;(int&nbsp;weaponId,
            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;weaponName,
@@ -193,66 +205,197 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  catalog).</div>
 </td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i8" class="altColor">
+<td class="colFirst"><code>int</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attackRange(int,java.lang.String,me.ethan.osrs.api.game.combat.AttackStyle)">attackRange</a></span>&#8203;(int&nbsp;weaponId,
+           <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;weaponName,
+           <a href="AttackStyle.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyle</a>&nbsp;style)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i9" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attackStandTiles(me.ethan.osrs.api.game.scene.actor.Actor)">attackStandTiles</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i10" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attackStandTiles(me.ethan.osrs.api.game.scene.actor.Actor,int,int)">attackStandTiles</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                int&nbsp;minDistance,
+                int&nbsp;maxDistance)</code></th>
+<td class="colLast">
+<div class="block">Reachable stand tiles in range that have projectile line of sight to the target.</div>
+</td>
+</tr>
+<tr id="i11" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="AttackStyleSlot.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyleSlot</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attackStyle()">attackStyle</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i12" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attackStyleEvidence()">attackStyleEvidence</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Captured combat-button text used to resolve <a href="#currentAttackStyle()"><code>currentAttackStyle()</code></a>.</div>
+</td>
+</tr>
+<tr id="i13" class="rowColor">
 <td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#availability()">availability</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i14" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#available()">available</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i15" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#canAttack(me.ethan.osrs.api.game.scene.actor.Actor)">canAttack</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
+<td class="colLast">
+<div class="block">True when the target is within the current weapon range and projectile line of sight.</div>
+</td>
+</tr>
+<tr id="i16" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#canAttack(me.ethan.osrs.api.game.scene.actor.Actor,int)">canAttack</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+         int&nbsp;range)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i17" class="rowColor">
+<td class="colFirst"><code><a href="Cannon.html" title="class in me.ethan.osrs.api.game.combat">Cannon</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#cannon()">cannon</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Immutable cannon state from this same frame.</div>
+</td>
+</tr>
+<tr id="i18" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#combatLevel()">combatLevel</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Skill-derived local combat level, independent of the rendered player record.</div>
+</td>
+</tr>
+<tr id="i19" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="AttackStyle.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyle</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#currentAttackStyle()">currentAttackStyle</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Semantic style resolved from explicit XP/style text captured beneath the selected combat
+ button.</div>
+</td>
+</tr>
+<tr id="i20" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#diseaseSeverity()">diseaseSeverity</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Raw disease severity, empty when varps are unavailable.</div>
+</td>
+</tr>
+<tr id="i21" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#distanceTo(me.ethan.osrs.api.game.scene.actor.Actor)">distanceTo</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
 <td class="colLast">
 <div class="block">Chebyshev distance from local player to the target footprint; empty when no local player.</div>
 </td>
 </tr>
-<tr id="i9" class="rowColor">
+<tr id="i22" class="altColor">
 <td class="colFirst"><code>static <a href="Combat.html" title="class in me.ethan.osrs.api.game.combat">Combat</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#from(me.ethan.osrs.api.game.GameFrame)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i10" class="altColor">
+<tr id="i23" class="rowColor">
+<td class="colFirst"><code>static <a href="Combat.html" title="class in me.ethan.osrs.api.game.combat">Combat</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#from(me.ethan.osrs.api.game.GameFrame,java.util.function.IntFunction)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame,
+    <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/IntFunction.html?is-external=true" title="class or interface in java.util.function" class="externalLink">IntFunction</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt;&nbsp;itemNames)</code></th>
+<td class="colLast">
+<div class="block">Creates combat state with an optional revision-definition name resolver.</div>
+</td>
+</tr>
+<tr id="i24" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#hasAntifireEffect()">hasAntifireEffect</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i11" class="rowColor">
+<tr id="i25" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#hasIncomingProjectile()">hasIncomingProjectile</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i26" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#hasLineOfSight(me.ethan.osrs.api.game.scene.actor.Actor)">hasLineOfSight</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
+<td class="colLast">
+<div class="block">Projectile line of sight from the local player to any tile of the target footprint.</div>
+</td>
+</tr>
+<tr id="i27" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#hasSpecialEnergy(int)">hasSpecialEnergy</a></span>&#8203;(int&nbsp;minimumPercent)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i12" class="altColor">
+<tr id="i28" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#hasStaminaEffect()">hasStaminaEffect</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i13" class="rowColor">
+<tr id="i29" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#hasSuperAntifireEffect()">hasSuperAntifireEffect</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i14" class="altColor">
+<tr id="i30" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#healthPercent()">healthPercent</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i31" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#hitpoints()">hitpoints</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Current hitpoints (boosted/effective), empty when skills are unavailable.</div>
 </td>
 </tr>
-<tr id="i15" class="rowColor">
+<tr id="i32" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../scene/projectile/Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#incomingProjectiles()">incomingProjectiles</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Same-frame active projectiles targeting the local player.</div>
+</td>
+</tr>
+<tr id="i33" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../scene/projectile/Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#incomingProjectilesWithin(int)">incomingProjectilesWithin</a></span>&#8203;(int&nbsp;cycles)</code></th>
+<td class="colLast">
+<div class="block">Incoming projectiles ending within the requested number of client cycles.</div>
+</td>
+</tr>
+<tr id="i34" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAttacking()">isAttacking</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i35" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAutoRetaliateEnabled()">isAutoRetaliateEnabled</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i16" class="altColor">
+<tr id="i36" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isBeingAttacked()">isBeingAttacked</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i37" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isDefensiveCastingMode()">isDefensiveCastingMode</a></span>()</code></th>
+<td class="colLast">
+<div class="block">True when the staff autocast selector is in defensive-casting mode.</div>
+</td>
+</tr>
+<tr id="i38" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isDiseased()">isDiseased</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i39" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isInAttackRange(me.ethan.osrs.api.game.scene.actor.Actor)">isInAttackRange</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
 <td class="colLast">
@@ -260,136 +403,188 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
  (footprint-aware Chebyshev).</div>
 </td>
 </tr>
-<tr id="i17" class="rowColor">
+<tr id="i40" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isInAttackRange(me.ethan.osrs.api.game.scene.actor.Actor,int)">isInAttackRange</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                int&nbsp;range)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i18" class="altColor">
+<tr id="i41" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isLowHealth(int)">isLowHealth</a></span>&#8203;(int&nbsp;percentThreshold)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i19" class="rowColor">
+<tr id="i42" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isPoisoned()">isPoisoned</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i20" class="altColor">
+<tr id="i43" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isSpecialActive()">isSpecialActive</a></span>()</code></th>
 <td class="colLast">
 <div class="block">True when the special-attack toggle is active.</div>
 </td>
 </tr>
-<tr id="i21" class="rowColor">
+<tr id="i44" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isUnder(me.ethan.osrs.api.game.scene.actor.Actor)">isUnder</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
 <td class="colLast">
 <div class="block">True when the local player stands on the target footprint.</div>
 </td>
 </tr>
-<tr id="i22" class="altColor">
+<tr id="i45" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isVenomed()">isVenomed</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i23" class="rowColor">
+<tr id="i46" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#localTarget()">localTarget</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Current actor targeted by the local player.</div>
+</td>
+</tr>
+<tr id="i47" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#maximumHitpoints()">maximumHitpoints</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Base hitpoints, empty when skills are unavailable.</div>
 </td>
 </tr>
-<tr id="i24" class="altColor">
+<tr id="i48" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#meleeStandTiles(me.ethan.osrs.api.game.scene.actor.Actor)">meleeStandTiles</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i25" class="rowColor">
+<tr id="i49" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nearestAttackStand(me.ethan.osrs.api.game.scene.actor.Actor)">nearestAttackStand</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i50" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nearestAttackStand(me.ethan.osrs.api.game.scene.actor.Actor,int,int)">nearestAttackStand</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                  int&nbsp;minDistance,
+                  int&nbsp;maxDistance)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i51" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nearestMeleeStand(me.ethan.osrs.api.game.scene.actor.Actor)">nearestMeleeStand</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i26" class="altColor">
+<tr id="i52" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nearestStandInRange(me.ethan.osrs.api.game.scene.actor.Actor,int,int)">nearestStandInRange</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                    int&nbsp;minDistance,
                    int&nbsp;maxDistance)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i27" class="rowColor">
+<tr id="i53" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../scene/projectile/Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nextIncomingProjectile()">nextIncomingProjectile</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Incoming projectile with the fewest remaining client cycles.</div>
+</td>
+</tr>
+<tr id="i54" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../scene/projectile/Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#outgoingProjectiles()">outgoingProjectiles</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Same-frame active projectiles whose resolved source is the local player.</div>
+</td>
+</tr>
+<tr id="i55" class="rowColor">
 <td class="colFirst"><code><a href="PoisonStatus.html" title="enum in me.ethan.osrs.api.game.combat">PoisonStatus</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#poisonStatus()">poisonStatus</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i28" class="altColor">
+<tr id="i56" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setAttackStyle(me.ethan.osrs.api.game.combat.AttackStyleSlot)">setAttackStyle</a></span>&#8203;(<a href="AttackStyleSlot.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyleSlot</a>&nbsp;style)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i29" class="rowColor">
+<tr id="i57" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setAutoRetaliateEnabled(boolean)">setAutoRetaliateEnabled</a></span>&#8203;(boolean&nbsp;enabled)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i30" class="altColor">
+<tr id="i58" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setSpecialActive(boolean)">setSpecialActive</a></span>&#8203;(boolean&nbsp;enabled)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i31" class="rowColor">
+<tr id="i59" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#specialEnergyPercent()">specialEnergyPercent</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Special attack energy as a percentage 0–100.</div>
 </td>
 </tr>
-<tr id="i32" class="altColor">
+<tr id="i60" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#specialEnergyRaw()">specialEnergyRaw</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Raw special energy varp value (typically 0–1000).</div>
 </td>
 </tr>
-<tr id="i33" class="rowColor">
+<tr id="i61" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#staminaEffectUnits()">staminaEffectUnits</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Raw timer units; one unit represents ten game ticks.</div>
 </td>
 </tr>
-<tr id="i34" class="altColor">
+<tr id="i62" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#standTilesInRange(me.ethan.osrs.api.game.scene.actor.Actor,int,int)">standTilesInRange</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                  int&nbsp;minDistance,
                  int&nbsp;maxDistance)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i35" class="rowColor">
+<tr id="i63" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#superAntifireEffectUnits()">superAntifireEffectUnits</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Raw timer units; one unit represents twenty game ticks.</div>
 </td>
 </tr>
-<tr id="i36" class="altColor">
+<tr id="i64" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toggleSpecial()">toggleSpecial</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i37" class="rowColor">
+<tr id="i65" class="rowColor">
 <td class="colFirst"><code>static <a href="Combat.html" title="class in me.ethan.osrs.api.game.combat">Combat</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#unavailable(java.lang.String)">unavailable</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;detail)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i38" class="altColor">
+<tr id="i66" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../movement/WalkResult.html" title="enum in me.ethan.osrs.api.game.movement">WalkResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#walkToMeleeStand(me.ethan.osrs.api.game.scene.actor.Actor,me.ethan.osrs.api.game.movement.Walking)">walkToMeleeStand</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                 <a href="../movement/Walking.html" title="class in me.ethan.osrs.api.game.movement">Walking</a>&nbsp;walking)</code></th>
 <td class="colLast">
 <div class="block">Walk to the nearest melee stand tile for <code>target</code>, if one exists.</div>
+</td>
+</tr>
+<tr id="i67" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#weaponCategory()">weaponCategory</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Equipped weapon category from the official combat weapon-category varbit.</div>
+</td>
+</tr>
+<tr id="i68" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#weaponId()">weaponId</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i69" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#weaponName()">weaponName</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Revision-definition name for the equipped weapon when a resolver was supplied.</div>
 </td>
 </tr>
 </table>
@@ -432,6 +627,18 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <li class="blockList">
 <h4>from</h4>
 <pre class="methodSignature">public static&nbsp;<a href="Combat.html" title="class in me.ethan.osrs.api.game.combat">Combat</a>&nbsp;from&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</pre>
+</li>
+</ul>
+<a id="from(me.ethan.osrs.api.game.GameFrame,java.util.function.IntFunction)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>from</h4>
+<pre class="methodSignature">public static&nbsp;<a href="Combat.html" title="class in me.ethan.osrs.api.game.combat">Combat</a>&nbsp;from&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame,
+                          <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/IntFunction.html?is-external=true" title="class or interface in java.util.function" class="externalLink">IntFunction</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt;&nbsp;itemNames)</pre>
+<div class="block">Creates combat state with an optional revision-definition name resolver. Names let the compact
+ range catalog classify new weapon variants that are not yet in its ID table.</div>
 </li>
 </ul>
 <a id="availability()">
@@ -481,6 +688,25 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <pre class="methodSignature">public&nbsp;boolean&nbsp;isLowHealth&#8203;(int&nbsp;percentThreshold)</pre>
 </li>
 </ul>
+<a id="healthPercent()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>healthPercent</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a>&nbsp;healthPercent()</pre>
+</li>
+</ul>
+<a id="combatLevel()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>combatLevel</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a>&nbsp;combatLevel()</pre>
+<div class="block">Skill-derived local combat level, independent of the rendered player record.</div>
+</li>
+</ul>
 <a id="specialEnergyPercent()">
 <!--   -->
 </a>
@@ -528,6 +754,49 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <li class="blockList">
 <h4>attackStyle</h4>
 <pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="AttackStyleSlot.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyleSlot</a>&gt;&nbsp;attackStyle()</pre>
+</li>
+</ul>
+<a id="weaponCategory()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>weaponCategory</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a>&nbsp;weaponCategory()</pre>
+<div class="block">Equipped weapon category from the official combat weapon-category varbit.</div>
+</li>
+</ul>
+<a id="isDefensiveCastingMode()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>isDefensiveCastingMode</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;isDefensiveCastingMode()</pre>
+<div class="block">True when the staff autocast selector is in defensive-casting mode.</div>
+</li>
+</ul>
+<a id="currentAttackStyle()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>currentAttackStyle</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="AttackStyle.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyle</a>&gt;&nbsp;currentAttackStyle()</pre>
+<div class="block">Semantic style resolved from explicit XP/style text captured beneath the selected combat
+ button. Empty means the interface does not provide enough evidence; ambiguous style names are
+ never guessed.</div>
+</li>
+</ul>
+<a id="attackStyleEvidence()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>attackStyleEvidence</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt;&nbsp;attackStyleEvidence()</pre>
+<div class="block">Captured combat-button text used to resolve <a href="#currentAttackStyle()"><code>currentAttackStyle()</code></a>. This is useful for
+ novel weapon categories before a semantic rule is available.</div>
 </li>
 </ul>
 <a id="setAttackStyle(me.ethan.osrs.api.game.combat.AttackStyleSlot)">
@@ -602,6 +871,25 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <pre class="methodSignature">public&nbsp;boolean&nbsp;isVenomed()</pre>
 </li>
 </ul>
+<a id="diseaseSeverity()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>diseaseSeverity</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a>&nbsp;diseaseSeverity()</pre>
+<div class="block">Raw disease severity, empty when varps are unavailable. Zero means healthy.</div>
+</li>
+</ul>
+<a id="isDiseased()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>isDiseased</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;isDiseased()</pre>
+</li>
+</ul>
 <a id="staminaEffectUnits()">
 <!--   -->
 </a>
@@ -669,6 +957,121 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Attacks the NPC via its <code>Attack</code> option when present.</div>
 </li>
 </ul>
+<a id="attack(me.ethan.osrs.api.game.scene.actor.Player)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>attack</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&nbsp;attack&#8203;(<a href="../scene/actor/Player.html" title="class in me.ethan.osrs.api.game.scene.actor">Player</a>&nbsp;player)</pre>
+</li>
+</ul>
+<a id="attack(me.ethan.osrs.api.game.scene.actor.Actor)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>attack</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&nbsp;attack&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;actor)</pre>
+</li>
+</ul>
+<a id="localTarget()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>localTarget</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&gt;&nbsp;localTarget()</pre>
+<div class="block">Current actor targeted by the local player.</div>
+</li>
+</ul>
+<a id="attackers()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>attackers</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&gt;&nbsp;attackers()</pre>
+<div class="block">Same-frame actors currently targeting the local player.</div>
+</li>
+</ul>
+<a id="isAttacking()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>isAttacking</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;isAttacking()</pre>
+</li>
+</ul>
+<a id="isBeingAttacked()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>isBeingAttacked</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;isBeingAttacked()</pre>
+</li>
+</ul>
+<a id="incomingProjectiles()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>incomingProjectiles</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../scene/projectile/Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;&nbsp;incomingProjectiles()</pre>
+<div class="block">Same-frame active projectiles targeting the local player.</div>
+</li>
+</ul>
+<a id="outgoingProjectiles()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>outgoingProjectiles</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../scene/projectile/Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;&nbsp;outgoingProjectiles()</pre>
+<div class="block">Same-frame active projectiles whose resolved source is the local player.</div>
+</li>
+</ul>
+<a id="hasIncomingProjectile()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>hasIncomingProjectile</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;hasIncomingProjectile()</pre>
+</li>
+</ul>
+<a id="nextIncomingProjectile()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>nextIncomingProjectile</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../scene/projectile/Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;&nbsp;nextIncomingProjectile()</pre>
+<div class="block">Incoming projectile with the fewest remaining client cycles.</div>
+</li>
+</ul>
+<a id="incomingProjectilesWithin(int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>incomingProjectilesWithin</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../scene/projectile/Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;&nbsp;incomingProjectilesWithin&#8203;(int&nbsp;cycles)</pre>
+<div class="block">Incoming projectiles ending within the requested number of client cycles.</div>
+</li>
+</ul>
+<a id="cannon()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>cannon</h4>
+<pre class="methodSignature">public&nbsp;<a href="Cannon.html" title="class in me.ethan.osrs.api.game.combat">Cannon</a>&nbsp;cannon()</pre>
+<div class="block">Immutable cannon state from this same frame.</div>
+</li>
+</ul>
 <a id="attackRange()">
 <!--   -->
 </a>
@@ -690,6 +1093,25 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <pre class="methodSignature">public&nbsp;int&nbsp;attackRange&#8203;(boolean&nbsp;longRangeStyle)</pre>
 </li>
 </ul>
+<a id="weaponId()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>weaponId</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a>&nbsp;weaponId()</pre>
+</li>
+</ul>
+<a id="weaponName()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>weaponName</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt;&nbsp;weaponName()</pre>
+<div class="block">Revision-definition name for the equipped weapon when a resolver was supplied.</div>
+</li>
+</ul>
 <a id="attackRange(int,java.lang.String,boolean)">
 <!--   -->
 </a>
@@ -701,6 +1123,17 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
                        boolean&nbsp;longRangeStyle)</pre>
 <div class="block">Attack range when the weapon name is known (e.g. from backpack before equip, or a script
  catalog). Prefer this when appearance ids alone are not enough.</div>
+</li>
+</ul>
+<a id="attackRange(int,java.lang.String,me.ethan.osrs.api.game.combat.AttackStyle)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>attackRange</h4>
+<pre class="methodSignature">public&nbsp;int&nbsp;attackRange&#8203;(int&nbsp;weaponId,
+                       <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;weaponName,
+                       <a href="AttackStyle.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyle</a>&nbsp;style)</pre>
 </li>
 </ul>
 <a id="distanceTo(me.ethan.osrs.api.game.scene.actor.Actor)">
@@ -732,6 +1165,38 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <h4>isInAttackRange</h4>
 <pre class="methodSignature">public&nbsp;boolean&nbsp;isInAttackRange&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                                int&nbsp;range)</pre>
+</li>
+</ul>
+<a id="hasLineOfSight(me.ethan.osrs.api.game.scene.actor.Actor)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>hasLineOfSight</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;hasLineOfSight&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</pre>
+<div class="block">Projectile line of sight from the local player to any tile of the target footprint.</div>
+</li>
+</ul>
+<a id="canAttack(me.ethan.osrs.api.game.scene.actor.Actor)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>canAttack</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;canAttack&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</pre>
+<div class="block">True when the target is within the current weapon range and projectile line of sight. This is
+ the appropriate gate for ranged/magic attacks; <a href="#isInAttackRange(me.ethan.osrs.api.game.scene.actor.Actor)"><code>isInAttackRange(Actor)</code></a> remains a pure
+ geometry check.</div>
+</li>
+</ul>
+<a id="canAttack(me.ethan.osrs.api.game.scene.actor.Actor,int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>canAttack</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;canAttack&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                         int&nbsp;range)</pre>
 </li>
 </ul>
 <a id="isUnder(me.ethan.osrs.api.game.scene.actor.Actor)">
@@ -782,6 +1247,47 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&nbsp;nearestStandInRange&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                                               int&nbsp;minDistance,
                                               int&nbsp;maxDistance)</pre>
+</li>
+</ul>
+<a id="attackStandTiles(me.ethan.osrs.api.game.scene.actor.Actor,int,int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>attackStandTiles</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&nbsp;attackStandTiles&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                                       int&nbsp;minDistance,
+                                       int&nbsp;maxDistance)</pre>
+<div class="block">Reachable stand tiles in range that have projectile line of sight to the target.</div>
+</li>
+</ul>
+<a id="attackStandTiles(me.ethan.osrs.api.game.scene.actor.Actor)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>attackStandTiles</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&nbsp;attackStandTiles&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</pre>
+</li>
+</ul>
+<a id="nearestAttackStand(me.ethan.osrs.api.game.scene.actor.Actor,int,int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>nearestAttackStand</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&nbsp;nearestAttackStand&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                                             int&nbsp;minDistance,
+                                             int&nbsp;maxDistance)</pre>
+</li>
+</ul>
+<a id="nearestAttackStand(me.ethan.osrs.api.game.scene.actor.Actor)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>nearestAttackStand</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&nbsp;nearestAttackStand&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</pre>
 </li>
 </ul>
 <a id="walkToMeleeStand(me.ethan.osrs.api.game.scene.actor.Actor,me.ethan.osrs.api.game.movement.Walking)">

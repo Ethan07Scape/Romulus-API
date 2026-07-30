@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -131,12 +126,25 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.container">me.ethan.osrs.api.game.items.container</a></th>
+<td class="colLast">
+<div class="block">Stable item-container views and the facade joining inventory, equipment, bank, and specialized
+ storage.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.equipment">me.ethan.osrs.api.game.items.equipment</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.inventory">me.ethan.osrs.api.game.items.inventory</a></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic.rune">me.ethan.osrs.api.game.magic.rune</a></th>
+<td class="colLast">
+<div class="block">Rune identities, requirements, and rune-pouch state.</div>
+</td>
 </tr>
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.movement">me.ethan.osrs.api.game.movement</a></th>
@@ -144,6 +152,14 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.prayer">me.ethan.osrs.api.game.prayer</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene">me.ethan.osrs.api.game.scene</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.actor">me.ethan.osrs.api.game.scene.actor</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
@@ -203,6 +219,13 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Availability.</span><code><span class="memberNameLink"><a href="../Availability.html#requireAvailable()">requireAvailable</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Requires this capability to be available and returns this value for fluent validation.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <td class="colFirst"><code>static <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Availability.</span><code><span class="memberNameLink"><a href="../Availability.html#unavailable(java.lang.String)">unavailable</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;detail)</code></th>
 <td class="colLast">&nbsp;</td>
@@ -270,6 +293,11 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Cannon.</span><code><span class="memberNameLink"><a href="../combat/Cannon.html#availability()">availability</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../combat/Combat.html#availability()">availability</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -314,12 +342,34 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../items/ItemContainer.html#availability()">availability</a></span>()</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">LootingBag.</span><code><span class="memberNameLink"><a href="../items/LootingBag.html#availability()">availability</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.items.container">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a> in <a href="../items/container/package-summary.html">me.ethan.osrs.api.game.items.container</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../items/container/package-summary.html">me.ethan.osrs.api.game.items.container</a> that return <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../items/container/ItemContainer.html#availability()">availability</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainerView.</span><code><span class="memberNameLink"><a href="../items/ItemContainerView.html#availability()">availability</a></span>()</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainerView.</span><code><span class="memberNameLink"><a href="../items/container/ItemContainerView.html#availability()">availability</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Availability of this container view for the current frame.</div>
 </td>
@@ -327,14 +377,14 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tbody>
 </table>
 <table class="useSummary">
-<caption><span>Constructors in <a href="../items/package-summary.html">me.ethan.osrs.api.game.items</a> with parameters of type <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Constructors in <a href="../items/container/package-summary.html">me.ethan.osrs.api.game.items.container</a> with parameters of type <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Constructor</th>
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tbody>
 <tr class="altColor">
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../items/ItemContainer.html#%3Cinit%3E(int,int,me.ethan.osrs.api.game.Availability,java.util.List)">ItemContainer</a></span>&#8203;(int&nbsp;id,
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../items/container/ItemContainer.html#%3Cinit%3E(int,int,me.ethan.osrs.api.game.Availability,java.util.List)">ItemContainer</a></span>&#8203;(int&nbsp;id,
              int&nbsp;capacity,
              <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability,
              <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../items/Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;&nbsp;items)</code></th>
@@ -383,6 +433,28 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
          int&nbsp;capacity,
          <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability,
          <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../items/Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;&nbsp;items)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.magic.rune">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a> in <a href="../magic/rune/package-summary.html">me.ethan.osrs.api.game.magic.rune</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../magic/rune/package-summary.html">me.ethan.osrs.api.game.magic.rune</a> that return <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouch.</span><code><span class="memberNameLink"><a href="../magic/rune/RunePouch.html#availability()">availability</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -473,6 +545,78 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Set.html?is-external=true" title="class or interface in java.util" class="externalLink">Set</a>&lt;<a href="../prayer/Prayer.html" title="enum in me.ethan.osrs.api.game.prayer">Prayer</a>&gt;&nbsp;quick,
            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Set.html?is-external=true" title="class or interface in java.util" class="externalLink">Set</a>&lt;<a href="../prayer/Prayer.html" title="enum in me.ethan.osrs.api.game.prayer">Prayer</a>&gt;&nbsp;unlocked,
            boolean&nbsp;quickEnabled)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.scene">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a> in <a href="../scene/package-summary.html">me.ethan.osrs.api.game.scene</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../scene/package-summary.html">me.ethan.osrs.api.game.scene</a> that return <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Npcs.</span><code><span class="memberNameLink"><a href="../scene/Npcs.html#availability()">availability</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Players.</span><code><span class="memberNameLink"><a href="../scene/Players.html#availability()">availability</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
+<caption><span>Constructors in <a href="../scene/package-summary.html">me.ethan.osrs.api.game.scene</a> with parameters of type <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Constructor</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../scene/Npcs.html#%3Cinit%3E(java.util.List,me.ethan.osrs.api.game.Availability,boolean,boolean)">Npcs</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../scene/actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;&nbsp;npcs,
+    <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability,
+    boolean&nbsp;truncated,
+    boolean&nbsp;stringsTruncated)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../scene/Players.html#%3Cinit%3E(java.util.List,me.ethan.osrs.api.game.Availability,boolean,boolean)">Players</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../scene/actor/Player.html" title="class in me.ethan.osrs.api.game.scene.actor">Player</a>&gt;&nbsp;players,
+       <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability,
+       boolean&nbsp;truncated,
+       boolean&nbsp;stringsTruncated)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.scene.actor">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a> in <a href="../scene/actor/package-summary.html">me.ethan.osrs.api.game.scene.actor</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../scene/actor/package-summary.html">me.ethan.osrs.api.game.scene.actor</a> that return <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">SceneActors.</span><code><span class="memberNameLink"><a href="../scene/actor/SceneActors.html#availability()">availability</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>

@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -185,7 +180,7 @@ extends <a href="Actor.html" title="class in me.ethan.osrs.api.game.scene.actor"
 </td>
 </tr>
 <tr id="i1" class="rowColor">
-<td class="colFirst"><code><a href="PlayerAppearance.html" title="class in me.ethan.osrs.api.game.scene.actor">PlayerAppearance</a></code></td>
+<td class="colFirst"><code><a href="appearance/PlayerAppearance.html" title="class in me.ethan.osrs.api.game.scene.actor.appearance">PlayerAppearance</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#appearance()">appearance</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -262,16 +257,40 @@ extends <a href="Actor.html" title="class in me.ethan.osrs.api.game.scene.actor"
 </td>
 </tr>
 <tr id="i14" class="altColor">
-<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString()">toString</a></span>()</code></th>
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="status/HeadIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor.status">HeadIcon</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#prayerIcon()">prayerIcon</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i15" class="rowColor">
 <td class="colFirst"><code>int</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#rawPrayerIconId()">rawPrayerIconId</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Raw prayer/head-icon id; <code>-1</code> means no overhead prayer.</div>
+</td>
+</tr>
+<tr id="i16" class="altColor">
+<td class="colFirst"><code>int</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#rawSkullIconId()">rawSkullIconId</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Raw skull-icon id; <code>-1</code> means no skull.</div>
+</td>
+</tr>
+<tr id="i17" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="status/SkullIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor.status">SkullIcon</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#skullIcon()">skullIcon</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i18" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString()">toString</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i19" class="rowColor">
+<td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#transformedNpcId()">transformedNpcId</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i16" class="altColor">
+<tr id="i20" class="altColor">
 <td class="colFirst"><code><a href="ActorType.html" title="enum in me.ethan.osrs.api.game.scene.actor">ActorType</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#type()">type</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
@@ -282,7 +301,7 @@ extends <a href="Actor.html" title="class in me.ethan.osrs.api.game.scene.actor"
 <!--   -->
 </a>
 <h3>Methods inherited from class&nbsp;me.ethan.osrs.api.game.scene.actor.<a href="Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a></h3>
-<code><a href="Actor.html#animation()">animation</a>, <a href="Actor.html#appearsIdle()">appearsIdle</a>, <a href="Actor.html#area()">area</a>, <a href="Actor.html#distanceTo(me.ethan.osrs.api.game.position.Position)">distanceTo</a>, <a href="Actor.html#distanceTo(me.ethan.osrs.api.game.scene.actor.Actor)">distanceTo</a>, <a href="Actor.html#feetX()">feetX</a>, <a href="Actor.html#feetY()">feetY</a>, <a href="Actor.html#footprintSize()">footprintSize</a>, <a href="Actor.html#getInteracting()">getInteracting</a>, <a href="Actor.html#hasHealthBar()">hasHealthBar</a>, <a href="Actor.html#hasOverheadText()">hasOverheadText</a>, <a href="Actor.html#hasPlane()">hasPlane</a>, <a href="Actor.html#hasSpotAnimation(int)">hasSpotAnimation</a>, <a href="Actor.html#headX()">headX</a>, <a href="Actor.html#headY()">headY</a>, <a href="Actor.html#healthPercent()">healthPercent</a>, <a href="Actor.html#healthRatio()">healthRatio</a>, <a href="Actor.html#healthScale()">healthScale</a>, <a href="Actor.html#inCombat()">inCombat</a>, <a href="Actor.html#index()">index</a>, <a href="Actor.html#interactingWithMe()">interactingWithMe</a>, <a href="Actor.html#interactionTarget()">interactionTarget</a>, <a href="Actor.html#isAnimating()">isAnimating</a>, <a href="Actor.html#isDead()">isDead</a>, <a href="Actor.html#isInCombat()">isInCombat</a>, <a href="Actor.html#isInteracting()">isInteracting</a>, <a href="Actor.html#isMoving()">isMoving</a>, <a href="Actor.html#isOnScreen()">isOnScreen</a>, <a href="Actor.html#isOverheadAutoChatting()">isOverheadAutoChatting</a>, <a href="Actor.html#isOverheadFiltered()">isOverheadFiltered</a>, <a href="Actor.html#isTargeted()">isTargeted</a>, <a href="Actor.html#isVisible()">isVisible</a>, <a href="Actor.html#name()">name</a>, <a href="Actor.html#occupies(me.ethan.osrs.api.game.position.Position)">occupies</a>, <a href="Actor.html#overheadColor()">overheadColor</a>, <a href="Actor.html#overheadCyclesRemaining()">overheadCyclesRemaining</a>, <a href="Actor.html#overheadEffect()">overheadEffect</a>, <a href="Actor.html#overheadText()">overheadText</a>, <a href="Actor.html#plane()">plane</a>, <a href="Actor.html#poseAnimation()">poseAnimation</a>, <a href="Actor.html#position()">position</a>, <a href="Actor.html#rawName()">rawName</a>, <a href="Actor.html#routeLength()">routeLength</a>, <a href="Actor.html#spotAnimations()">spotAnimations</a>, <a href="Actor.html#wereSpotAnimationsTruncated()">wereSpotAnimationsTruncated</a>, <a href="Actor.html#wereStringsTruncated()">wereStringsTruncated</a>, <a href="Actor.html#worldX()">worldX</a>, <a href="Actor.html#worldY()">worldY</a></code></li>
+<code><a href="Actor.html#animation()">animation</a>, <a href="Actor.html#appearsIdle()">appearsIdle</a>, <a href="Actor.html#area()">area</a>, <a href="Actor.html#combatGauge()">combatGauge</a>, <a href="Actor.html#distanceTo(me.ethan.osrs.api.game.position.Position)">distanceTo</a>, <a href="Actor.html#distanceTo(me.ethan.osrs.api.game.scene.actor.Actor)">distanceTo</a>, <a href="Actor.html#feetX()">feetX</a>, <a href="Actor.html#feetY()">feetY</a>, <a href="Actor.html#footprintSize()">footprintSize</a>, <a href="Actor.html#getInteracting()">getInteracting</a>, <a href="Actor.html#hasHealthBar()">hasHealthBar</a>, <a href="Actor.html#hasOverheadText()">hasOverheadText</a>, <a href="Actor.html#hasPlane()">hasPlane</a>, <a href="Actor.html#hasSpotAnimation(int)">hasSpotAnimation</a>, <a href="Actor.html#headX()">headX</a>, <a href="Actor.html#headY()">headY</a>, <a href="Actor.html#healthPercent()">healthPercent</a>, <a href="Actor.html#healthRatio()">healthRatio</a>, <a href="Actor.html#healthScale()">healthScale</a>, <a href="Actor.html#hitsplats()">hitsplats</a>, <a href="Actor.html#inCombat()">inCombat</a>, <a href="Actor.html#index()">index</a>, <a href="Actor.html#interactingWithMe()">interactingWithMe</a>, <a href="Actor.html#interactionTarget()">interactionTarget</a>, <a href="Actor.html#isAnimating()">isAnimating</a>, <a href="Actor.html#isDead()">isDead</a>, <a href="Actor.html#isInCombat()">isInCombat</a>, <a href="Actor.html#isInteracting()">isInteracting</a>, <a href="Actor.html#isMoving()">isMoving</a>, <a href="Actor.html#isOnScreen()">isOnScreen</a>, <a href="Actor.html#isOverheadAutoChatting()">isOverheadAutoChatting</a>, <a href="Actor.html#isOverheadFiltered()">isOverheadFiltered</a>, <a href="Actor.html#isTargeted()">isTargeted</a>, <a href="Actor.html#isVisible()">isVisible</a>, <a href="Actor.html#name()">name</a>, <a href="Actor.html#occupies(me.ethan.osrs.api.game.position.Position)">occupies</a>, <a href="Actor.html#overheadColor()">overheadColor</a>, <a href="Actor.html#overheadCyclesRemaining()">overheadCyclesRemaining</a>, <a href="Actor.html#overheadEffect()">overheadEffect</a>, <a href="Actor.html#overheadText()">overheadText</a>, <a href="Actor.html#plane()">plane</a>, <a href="Actor.html#poseAnimation()">poseAnimation</a>, <a href="Actor.html#position()">position</a>, <a href="Actor.html#rawName()">rawName</a>, <a href="Actor.html#routeLength()">routeLength</a>, <a href="Actor.html#spotAnimations()">spotAnimations</a>, <a href="Actor.html#wereHitsplatsTruncated()">wereHitsplatsTruncated</a>, <a href="Actor.html#wereSpotAnimationsTruncated()">wereSpotAnimationsTruncated</a>, <a href="Actor.html#wereStringsTruncated()">wereStringsTruncated</a>, <a href="Actor.html#worldX()">worldX</a>, <a href="Actor.html#worldY()">worldY</a></code></li>
 </ul>
 <ul class="blockList">
 <li class="blockList"><a id="methods.inherited.from.class.java.lang.Object">
@@ -365,7 +384,7 @@ extends <a href="Actor.html" title="class in me.ethan.osrs.api.game.scene.actor"
 <ul class="blockList">
 <li class="blockList">
 <h4>appearance</h4>
-<pre class="methodSignature">public&nbsp;<a href="PlayerAppearance.html" title="class in me.ethan.osrs.api.game.scene.actor">PlayerAppearance</a>&nbsp;appearance()</pre>
+<pre class="methodSignature">public&nbsp;<a href="appearance/PlayerAppearance.html" title="class in me.ethan.osrs.api.game.scene.actor.appearance">PlayerAppearance</a>&nbsp;appearance()</pre>
 </li>
 </ul>
 <a id="gender()">
@@ -393,6 +412,44 @@ extends <a href="Actor.html" title="class in me.ethan.osrs.api.game.scene.actor"
 <li class="blockList">
 <h4>transformedNpcId</h4>
 <pre class="methodSignature">public&nbsp;int&nbsp;transformedNpcId()</pre>
+</li>
+</ul>
+<a id="rawSkullIconId()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>rawSkullIconId</h4>
+<pre class="methodSignature">public&nbsp;int&nbsp;rawSkullIconId()</pre>
+<div class="block">Raw skull-icon id; <code>-1</code> means no skull.</div>
+</li>
+</ul>
+<a id="skullIcon()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>skullIcon</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="status/SkullIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor.status">SkullIcon</a>&gt;&nbsp;skullIcon()</pre>
+</li>
+</ul>
+<a id="rawPrayerIconId()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>rawPrayerIconId</h4>
+<pre class="methodSignature">public&nbsp;int&nbsp;rawPrayerIconId()</pre>
+<div class="block">Raw prayer/head-icon id; <code>-1</code> means no overhead prayer.</div>
+</li>
+</ul>
+<a id="prayerIcon()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>prayerIcon</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="status/HeadIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor.status">HeadIcon</a>&gt;&nbsp;prayerIcon()</pre>
 </li>
 </ul>
 <a id="options()">

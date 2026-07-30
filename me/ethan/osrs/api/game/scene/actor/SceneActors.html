@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":9,"i1":10,"i2":9,"i3":9,"i4":10,"i5":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":9,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -158,38 +153,50 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tr id="i0" class="altColor">
+<td class="colFirst"><code><a href="../../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#availability()">availability</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i1" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#available()">available</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i2" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#complete()">complete</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i3" class="rowColor">
 <td class="colFirst"><code>static <a href="SceneActors.html" title="class in me.ethan.osrs.api.game.scene.actor">SceneActors</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#empty()">empty</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i1" class="rowColor">
+<tr id="i4" class="altColor">
 <td class="colFirst"><code>long</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#frameSequence()">frameSequence</a></span>()</code></th>
 <td class="colLast">
 <div class="block">The render-thread frame this snapshot was captured on.</div>
 </td>
 </tr>
-<tr id="i2" class="altColor">
-<td class="colFirst"><code>static <a href="SceneActors.html" title="class in me.ethan.osrs.api.game.scene.actor">SceneActors</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#from(me.ethan.osrs.agent.snapshot.ActorSnapshot)">from</a></span>&#8203;(me.ethan.osrs.agent.snapshot.ActorSnapshot&nbsp;snapshot)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr id="i3" class="rowColor">
-<td class="colFirst"><code>static <a href="SceneActors.html" title="class in me.ethan.osrs.api.game.scene.actor">SceneActors</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#from(me.ethan.osrs.agent.snapshot.ActorSnapshot,long,java.util.function.BooleanSupplier,java.util.function.Function)">from</a></span>&#8203;(me.ethan.osrs.agent.snapshot.ActorSnapshot&nbsp;snapshot,
-    long&nbsp;clientCycle,
-    <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/BooleanSupplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">BooleanSupplier</a>&nbsp;supported,
-    <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;me.ethan.osrs.internal.interaction.actor.ActorInteractionPlan,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr id="i4" class="altColor">
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#npcs()">npcs</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i6" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="Player.html" title="class in me.ethan.osrs.api.game.scene.actor">Player</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#players()">players</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i7" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stringsTruncated()">stringsTruncated</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i8" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#truncated()">truncated</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </table>
@@ -225,27 +232,6 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <pre class="methodSignature">public static&nbsp;<a href="SceneActors.html" title="class in me.ethan.osrs.api.game.scene.actor">SceneActors</a>&nbsp;empty()</pre>
 </li>
 </ul>
-<a id="from(me.ethan.osrs.agent.snapshot.ActorSnapshot)">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>from</h4>
-<pre class="methodSignature">public static&nbsp;<a href="SceneActors.html" title="class in me.ethan.osrs.api.game.scene.actor">SceneActors</a>&nbsp;from&#8203;(me.ethan.osrs.agent.snapshot.ActorSnapshot&nbsp;snapshot)</pre>
-</li>
-</ul>
-<a id="from(me.ethan.osrs.agent.snapshot.ActorSnapshot,long,java.util.function.BooleanSupplier,java.util.function.Function)">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>from</h4>
-<pre class="methodSignature">public static&nbsp;<a href="SceneActors.html" title="class in me.ethan.osrs.api.game.scene.actor">SceneActors</a>&nbsp;from&#8203;(me.ethan.osrs.agent.snapshot.ActorSnapshot&nbsp;snapshot,
-                               long&nbsp;clientCycle,
-                               <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/BooleanSupplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">BooleanSupplier</a>&nbsp;supported,
-                               <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;me.ethan.osrs.internal.interaction.actor.ActorInteractionPlan,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher)</pre>
-</li>
-</ul>
 <a id="players()">
 <!--   -->
 </a>
@@ -267,11 +253,56 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <a id="frameSequence()">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>frameSequence</h4>
 <pre class="methodSignature">public&nbsp;long&nbsp;frameSequence()</pre>
 <div class="block">The render-thread frame this snapshot was captured on.</div>
+</li>
+</ul>
+<a id="availability()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>availability</h4>
+<pre class="methodSignature">public&nbsp;<a href="../../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability()</pre>
+</li>
+</ul>
+<a id="available()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>available</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;available()</pre>
+</li>
+</ul>
+<a id="truncated()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>truncated</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;truncated()</pre>
+</li>
+</ul>
+<a id="stringsTruncated()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>stringsTruncated</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;stringsTruncated()</pre>
+</li>
+</ul>
+<a id="complete()">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>complete</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;complete()</pre>
 </li>
 </ul>
 </li>

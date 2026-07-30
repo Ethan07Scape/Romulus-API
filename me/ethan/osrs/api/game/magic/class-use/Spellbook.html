@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -110,6 +105,16 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic">me.ethan.osrs.api.game.magic</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic.spell">me.ethan.osrs.api.game.magic.spell</a></th>
+<td class="colLast">
+<div class="block">Spell metadata, requirements, catalog lookup, and castability diagnostics.</div>
+</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.magic">me.ethan.osrs.api.query.magic</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
 </tbody>
 </table>
 </li>
@@ -134,24 +139,118 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
-<td class="colFirst"><code><a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">SpellDefinition.</span><code><span class="memberNameLink"><a href="../SpellDefinition.html#spellbook()">spellbook</a></span>()</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr class="altColor">
 <td class="colFirst"><code>static <a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Spellbook.</span><code><span class="memberNameLink"><a href="../Spellbook.html#valueOf(java.lang.String)">valueOf</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name)</code></th>
 <td class="colLast">
 <div class="block">Returns the enum constant of this type with the specified name.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code>static <a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a>[]</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Spellbook.</span><code><span class="memberNameLink"><a href="../Spellbook.html#values()">values</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Returns an array containing the constants of this enum type, in
 the order they are declared.</div>
 </td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
+<caption><span>Methods in <a href="../package-summary.html">me.ethan.osrs.api.game.magic</a> with parameters of type <a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../spell/SpellMetadata.html" title="class in me.ethan.osrs.api.game.magic.spell">SpellMetadata</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../Magic.html#knownSpells(me.ethan.osrs.api.game.magic.Spellbook)">knownSpells</a></span>&#8203;(<a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a>&nbsp;spellbook)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.magic.spell">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a> in <a href="../spell/package-summary.html">me.ethan.osrs.api.game.magic.spell</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../spell/package-summary.html">me.ethan.osrs.api.game.magic.spell</a> that return <a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">SpellDefinition.</span><code><span class="memberNameLink"><a href="../spell/SpellDefinition.html#spellbook()">spellbook</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">SpellMetadata.</span><code><span class="memberNameLink"><a href="../spell/SpellMetadata.html#spellbook()">spellbook</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
+<caption><span>Methods in <a href="../spell/package-summary.html">me.ethan.osrs.api.game.magic.spell</a> with parameters of type <a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">SpellMetadataCatalog.</span><code><span class="memberNameLink"><a href="../spell/SpellMetadataCatalog.html#autocastValue(me.ethan.osrs.api.game.magic.Spellbook,java.lang.String)">autocastValue</a></span>&#8203;(<a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a>&nbsp;book,
+             <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../spell/SpellMetadata.html" title="class in me.ethan.osrs.api.game.magic.spell">SpellMetadata</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">SpellMetadataCatalog.</span><code><span class="memberNameLink"><a href="../spell/SpellMetadataCatalog.html#find(java.lang.String,me.ethan.osrs.api.game.magic.Spellbook)">find</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name,
+    <a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a>&nbsp;preferred)</code></th>
+<td class="colLast">
+<div class="block">Finds a name only when it is unique, preferring the supplied active spellbook.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../spell/SpellMetadata.html" title="class in me.ethan.osrs.api.game.magic.spell">SpellMetadata</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">SpellMetadataCatalog.</span><code><span class="memberNameLink"><a href="../spell/SpellMetadataCatalog.html#find(me.ethan.osrs.api.game.magic.Spellbook,java.lang.String)">find</a></span>&#8203;(<a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a>&nbsp;spellbook,
+    <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../spell/SpellMetadata.html" title="class in me.ethan.osrs.api.game.magic.spell">SpellMetadata</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">SpellMetadataCatalog.</span><code><span class="memberNameLink"><a href="../spell/SpellMetadataCatalog.html#in(me.ethan.osrs.api.game.magic.Spellbook)">in</a></span>&#8203;(<a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a>&nbsp;spellbook)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.query.magic">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a> in <a href="../../../query/magic/package-summary.html">me.ethan.osrs.api.query.magic</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../../query/magic/package-summary.html">me.ethan.osrs.api.query.magic</a> with parameters of type <a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../../../query/magic/SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">SpellQuery.</span><code><span class="memberNameLink"><a href="../../../query/magic/SpellQuery.html#spellbooks(me.ethan.osrs.api.game.magic.Spellbook...)">spellbooks</a></span>&#8203;(<a href="../Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a>...&nbsp;spellbooks)</code></th>
+<td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
 </table>

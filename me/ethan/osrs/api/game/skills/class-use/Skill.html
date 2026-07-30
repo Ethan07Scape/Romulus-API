@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -111,6 +106,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.combat">me.ethan.osrs.api.game.combat</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.skills">me.ethan.osrs.api.game.skills</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -194,6 +193,43 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </section>
 </li>
 <li class="blockList">
+<section><a id="me.ethan.osrs.api.game.combat">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a> in <a href="../../combat/package-summary.html">me.ethan.osrs.api.game.combat</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../combat/package-summary.html">me.ethan.osrs.api.game.combat</a> that return types with arguments of type <a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Set.html?is-external=true" title="class or interface in java.util" class="externalLink">Set</a>&lt;<a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">AttackStyle.</span><code><span class="memberNameLink"><a href="../../combat/AttackStyle.html#trainedSkills()">trainedSkills</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../combat/package-summary.html">me.ethan.osrs.api.game.combat</a> with parameters of type <a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">AttackStyle.</span><code><span class="memberNameLink"><a href="../../combat/AttackStyle.html#trains(me.ethan.osrs.api.game.skills.Skill)">trains</a></span>&#8203;(<a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
 <section><a id="me.ethan.osrs.api.game.skills">
 <!--   -->
 </a>
@@ -266,11 +302,27 @@ the order they are declared.</div>
 </td>
 </tr>
 <tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Skills.</span><code><span class="memberNameLink"><a href="../Skills.html#experience(me.ethan.osrs.api.game.skills.Skill)">experience</a></span>&#8203;(<a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Skills.</span><code><span class="memberNameLink"><a href="../Skills.html#experienceToLevel(me.ethan.osrs.api.game.skills.Skill,int)">experienceToLevel</a></span>&#8203;(<a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill,
+                 int&nbsp;targetLevel)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Skills.</span><code><span class="memberNameLink"><a href="../Skills.html#experienceToNextLevel(me.ethan.osrs.api.game.skills.Skill)">experienceToNextLevel</a></span>&#8203;(<a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../SkillState.html" title="class in me.ethan.osrs.api.game.skills">SkillState</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Skills.</span><code><span class="memberNameLink"><a href="../Skills.html#get(me.ethan.osrs.api.game.skills.Skill)">get</a></span>&#8203;(<a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Skills.</span><code><span class="memberNameLink"><a href="../Skills.html#meetsBaseLevel(me.ethan.osrs.api.game.skills.Skill,int)">meetsBaseLevel</a></span>&#8203;(<a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill,
               int&nbsp;minimum)</code></th>
@@ -278,13 +330,23 @@ the order they are declared.</div>
 <div class="block">True when the base level is at least <code>minimum</code>.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Skills.</span><code><span class="memberNameLink"><a href="../Skills.html#meetsLevel(me.ethan.osrs.api.game.skills.Skill,int)">meetsLevel</a></span>&#8203;(<a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill,
           int&nbsp;minimum)</code></th>
 <td class="colLast">
 <div class="block">True when the effective (boosted) level is at least <code>minimum</code>.</div>
 </td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Skills.</span><code><span class="memberNameLink"><a href="../Skills.html#percentToNextLevel(me.ethan.osrs.api.game.skills.Skill)">percentToNextLevel</a></span>&#8203;(<a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Skills.</span><code><span class="memberNameLink"><a href="../Skills.html#virtualLevel(me.ethan.osrs.api.game.skills.Skill)">virtualLevel</a></span>&#8203;(<a href="../Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
+<td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
 </table>

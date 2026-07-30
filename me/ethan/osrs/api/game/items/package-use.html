@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -123,8 +118,19 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.exchange">me.ethan.osrs.api.game.exchange</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items">me.ethan.osrs.api.game.items</a></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.container">me.ethan.osrs.api.game.items.container</a></th>
+<td class="colLast">
+<div class="block">Stable item-container views and the facade joining inventory, equipment, bank, and specialized
+ storage.</div>
+</td>
 </tr>
 <tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.equipment">me.ethan.osrs.api.game.items.equipment</a></th>
@@ -135,14 +141,30 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.selection">me.ethan.osrs.api.game.items.selection</a></th>
+<td class="colLast">
+<div class="block">Reusable item identities, families, and selection policies for loadouts and restocking.</div>
+</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic.rune">me.ethan.osrs.api.game.magic.rune</a></th>
+<td class="colLast">
+<div class="block">Rune identities, requirements, and rune-pouch state.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.item">me.ethan.osrs.api.game.scene.item</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.definition">me.ethan.osrs.api.query.definition</a></th>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.trade">me.ethan.osrs.api.game.trade</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.definition">me.ethan.osrs.api.query.definition</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.item">me.ethan.osrs.api.query.item</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -177,10 +199,9 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/ItemContainers.html#me.ethan.osrs.api.game">ItemContainers</a></th>
+<th class="colFirst" scope="row"><a href="class-use/LootingBag.html#me.ethan.osrs.api.game">LootingBag</a></th>
 <td class="colLast">
-<div class="block">Smart multi-container facade (RSPeer <code>Inventory.backpack/bank/equipment</code>, Microbot
- <code>Rs2Inventory</code>/<code>Rs2Bank</code>/<code>Rs2Equipment</code>).</div>
+<div class="block">Read-oriented looting-bag handler backed by official item container 516.</div>
 </td>
 </tr>
 </tbody>
@@ -200,12 +221,6 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colFirst" scope="row"><a href="class-use/Item.html#me.ethan.osrs.api.game.bank">Item</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
-<th class="colFirst" scope="row"><a href="class-use/ItemContainerView.html#me.ethan.osrs.api.game.bank">ItemContainerView</a></th>
-<td class="colLast">
-<div class="block">Read-only contract shared by every item-container view — <a href="ItemContainer.html" title="class in me.ethan.osrs.api.game.items"><code>ItemContainer</code></a>/<a href="inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory"><code>Inventory</code></a> (backpack), <a href="../bank/Bank.html" title="class in me.ethan.osrs.api.game.bank"><code>Bank</code></a>, and <a href="equipment/Equipment.html" title="class in me.ethan.osrs.api.game.items.equipment"><code>Equipment</code></a>.</div>
-</td>
-</tr>
 </tbody>
 </table>
 </li>
@@ -223,6 +238,25 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colFirst" scope="row"><a href="class-use/ItemDefinition.html#me.ethan.osrs.api.game.definition">ItemDefinition</a></th>
 <td class="colLast">
 <div class="block">Immutable ObjType copied from the complete cache catalog for the active client revision.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.exchange">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.items</a> used by <a href="../exchange/package-summary.html">me.ethan.osrs.api.game.exchange</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/InterfaceItem.html#me.ethan.osrs.api.game.exchange">InterfaceItem</a></th>
+<td class="colLast">
+<div class="block">Item identity and quantity bound to its exact current interface component.</div>
 </td>
 </tr>
 </tbody>
@@ -253,34 +287,38 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="class-use/ItemContainerId.html#me.ethan.osrs.api.game.items">ItemContainerId</a></th>
-<td class="colLast">
-<div class="block">Official client item-container table keys (same as RuneLite / RSPeer / Microbot).</div>
-</td>
-</tr>
-<tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/ItemContainers.html#me.ethan.osrs.api.game.items">ItemContainers</a></th>
-<td class="colLast">
-<div class="block">Smart multi-container facade (RSPeer <code>Inventory.backpack/bank/equipment</code>, Microbot
- <code>Rs2Inventory</code>/<code>Rs2Bank</code>/<code>Rs2Equipment</code>).</div>
-</td>
-</tr>
-<tr class="rowColor">
-<th class="colFirst" scope="row"><a href="class-use/ItemContainerView.html#me.ethan.osrs.api.game.items">ItemContainerView</a></th>
-<td class="colLast">
-<div class="block">Read-only contract shared by every item-container view — <a href="ItemContainer.html" title="class in me.ethan.osrs.api.game.items"><code>ItemContainer</code></a>/<a href="inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory"><code>Inventory</code></a> (backpack), <a href="../bank/Bank.html" title="class in me.ethan.osrs.api.game.bank"><code>Bank</code></a>, and <a href="equipment/Equipment.html" title="class in me.ethan.osrs.api.game.items.equipment"><code>Equipment</code></a>.</div>
-</td>
-</tr>
-<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ItemDefinition.html#me.ethan.osrs.api.game.items">ItemDefinition</a></th>
 <td class="colLast">
 <div class="block">Immutable ObjType copied from the complete cache catalog for the active client revision.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ItemOption.html#me.ethan.osrs.api.game.items">ItemOption</a></th>
 <td class="colLast">
 <div class="block">One definition-backed inventory option in its exact zero-based client option slot.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.items.container">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.items</a> used by <a href="container/package-summary.html">me.ethan.osrs.api.game.items.container</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/Item.html#me.ethan.osrs.api.game.items.container">Item</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="class-use/LootingBag.html#me.ethan.osrs.api.game.items.container">LootingBag</a></th>
+<td class="colLast">
+<div class="block">Read-oriented looting-bag handler backed by official item container 516.</div>
 </td>
 </tr>
 </tbody>
@@ -297,14 +335,12 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/ItemBinding.html#me.ethan.osrs.api.game.items.equipment">ItemBinding</a></th>
+<th class="colFirst" scope="row"><a href="class-use/Item.html#me.ethan.osrs.api.game.items.equipment">Item</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="class-use/ItemContainerView.html#me.ethan.osrs.api.game.items.equipment">ItemContainerView</a></th>
-<td class="colLast">
-<div class="block">Read-only contract shared by every item-container view — <a href="ItemContainer.html" title="class in me.ethan.osrs.api.game.items"><code>ItemContainer</code></a>/<a href="inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory"><code>Inventory</code></a> (backpack), <a href="../bank/Bank.html" title="class in me.ethan.osrs.api.game.bank"><code>Bank</code></a>, and <a href="equipment/Equipment.html" title="class in me.ethan.osrs.api.game.items.equipment"><code>Equipment</code></a>.</div>
-</td>
+<th class="colFirst" scope="row"><a href="class-use/ItemBinding.html#me.ethan.osrs.api.game.items.equipment">ItemBinding</a></th>
+<td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
 </table>
@@ -327,15 +363,45 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colFirst" scope="row"><a href="class-use/ItemBinding.html#me.ethan.osrs.api.game.items.inventory">ItemBinding</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.items.selection">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.items</a> used by <a href="selection/package-summary.html">me.ethan.osrs.api.game.items.selection</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/ItemContainer.html#me.ethan.osrs.api.game.items.inventory">ItemContainer</a></th>
+<th class="colFirst" scope="row"><a href="class-use/Item.html#me.ethan.osrs.api.game.items.selection">Item</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="class-use/ItemContainerView.html#me.ethan.osrs.api.game.items.inventory">ItemContainerView</a></th>
+<th class="colFirst" scope="row"><a href="class-use/ItemDefinition.html#me.ethan.osrs.api.game.items.selection">ItemDefinition</a></th>
 <td class="colLast">
-<div class="block">Read-only contract shared by every item-container view — <a href="ItemContainer.html" title="class in me.ethan.osrs.api.game.items"><code>ItemContainer</code></a>/<a href="inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory"><code>Inventory</code></a> (backpack), <a href="../bank/Bank.html" title="class in me.ethan.osrs.api.game.bank"><code>Bank</code></a>, and <a href="equipment/Equipment.html" title="class in me.ethan.osrs.api.game.items.equipment"><code>Equipment</code></a>.</div>
+<div class="block">Immutable ObjType copied from the complete cache catalog for the active client revision.</div>
 </td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.magic.rune">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.items</a> used by <a href="../magic/rune/package-summary.html">me.ethan.osrs.api.game.magic.rune</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/Item.html#me.ethan.osrs.api.game.magic.rune">Item</a></th>
+<td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
 </table>
@@ -360,6 +426,25 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colFirst" scope="row"><a href="class-use/ItemOption.html#me.ethan.osrs.api.game.scene.item">ItemOption</a></th>
 <td class="colLast">
 <div class="block">One definition-backed inventory option in its exact zero-based client option slot.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.trade">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.items</a> used by <a href="../trade/package-summary.html">me.ethan.osrs.api.game.trade</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/InterfaceItem.html#me.ethan.osrs.api.game.trade">InterfaceItem</a></th>
+<td class="colLast">
+<div class="block">Item identity and quantity bound to its exact current interface component.</div>
 </td>
 </tr>
 </tbody>

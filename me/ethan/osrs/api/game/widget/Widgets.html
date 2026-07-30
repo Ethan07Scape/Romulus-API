@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":9,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":9,"i17":9};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":9,"i21":9};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -156,38 +151,49 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tr id="i0" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#addressAmbiguous(int,int)">addressAmbiguous</a></span>&#8203;(int&nbsp;combinedId,
+                int&nbsp;subId)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i1" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#all()">all</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i1" class="rowColor">
+<tr id="i2" class="altColor">
 <td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#availability()">availability</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i3" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#available()">available</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i4" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#childrenOf(int)">childrenOf</a></span>&#8203;(int&nbsp;parentCombinedId)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i5" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#childrenOf(me.ethan.osrs.api.game.widget.Widget)">childrenOf</a></span>&#8203;(<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&nbsp;parent)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i6" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#complete()">complete</a></span>()</code></th>
+<td class="colLast">
+<div class="block">True when the component set and its bounded strings are both complete for this frame.</div>
+</td>
+</tr>
+<tr id="i7" class="rowColor">
 <td class="colFirst"><code>long</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#frameSequence()">frameSequence</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i5" class="rowColor">
-<td class="colFirst"><code>static <a href="Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#fromSnapshot(me.ethan.osrs.agent.snapshot.widget.WidgetSnapshot,long,me.ethan.osrs.internal.interaction.widget.WidgetActionDispatcher)">fromSnapshot</a></span>&#8203;(me.ethan.osrs.agent.snapshot.widget.WidgetSnapshot&nbsp;snapshot,
-            long&nbsp;clientCycle,
-            me.ethan.osrs.internal.interaction.widget.WidgetActionDispatcher&nbsp;dispatcher)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr id="i6" class="altColor">
+<tr id="i8" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#get(int,int)">get</a></span>&#8203;(int&nbsp;groupId,
    int&nbsp;childId)</code></th>
@@ -195,7 +201,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Lookup by group/child (root component, subId <code>-1</code>).</div>
 </td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#get(int,int,int)">get</a></span>&#8203;(int&nbsp;groupId,
    int&nbsp;childId,
@@ -204,14 +210,22 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Lookup by group/child/subcomponent identity.</div>
 </td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i10" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getAllCombined(int,int)">getAllCombined</a></span>&#8203;(int&nbsp;combinedId,
+              int&nbsp;subId)</code></th>
+<td class="colLast">
+<div class="block">Returns every captured component at an address.</div>
+</td>
+</tr>
+<tr id="i11" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getCombined(int)">getCombined</a></span>&#8203;(int&nbsp;combinedId)</code></th>
 <td class="colLast">
 <div class="block">Lookup by packed combined group/child id (root component).</div>
 </td>
 </tr>
-<tr id="i9" class="rowColor">
+<tr id="i12" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#getCombined(int,int)">getCombined</a></span>&#8203;(int&nbsp;combinedId,
            int&nbsp;subId)</code></th>
@@ -219,42 +233,47 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Lookup by packed combined group/child id and nested subcomponent id.</div>
 </td>
 </tr>
-<tr id="i10" class="altColor">
+<tr id="i13" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#parentOf(me.ethan.osrs.api.game.widget.Widget)">parentOf</a></span>&#8203;(<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&nbsp;widget)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i11" class="rowColor">
+<tr id="i14" class="altColor">
 <td class="colFirst"><code><a href="../../query/widget/WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#query()">query</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i12" class="altColor">
+<tr id="i15" class="rowColor">
 <td class="colFirst"><code><a href="../../query/widget/WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#query(me.ethan.osrs.api.query.QueryScope)">query</a></span>&#8203;(<a href="../../query/QueryScope.html" title="class in me.ethan.osrs.api.query">QueryScope</a>&nbsp;scope)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i13" class="rowColor">
+<tr id="i16" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#roots()">roots</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i17" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stringsTruncated()">stringsTruncated</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i14" class="altColor">
+<tr id="i18" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#subcomponentsOf(int)">subcomponentsOf</a></span>&#8203;(int&nbsp;combinedId)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i15" class="rowColor">
+<tr id="i19" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#truncated()">truncated</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i16" class="altColor">
+<tr id="i20" class="altColor">
 <td class="colFirst"><code>static <a href="Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#unavailable(long)">unavailable</a></span>&#8203;(long&nbsp;frameSequence)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i17" class="rowColor">
+<tr id="i21" class="rowColor">
 <td class="colFirst"><code>static <a href="Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#unavailable(long,java.lang.String)">unavailable</a></span>&#8203;(long&nbsp;frameSequence,
            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;detail)</code></th>
@@ -284,17 +303,6 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <!--   -->
 </a>
 <h3>Method Detail</h3>
-<a id="fromSnapshot(me.ethan.osrs.agent.snapshot.widget.WidgetSnapshot,long,me.ethan.osrs.internal.interaction.widget.WidgetActionDispatcher)">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>fromSnapshot</h4>
-<pre class="methodSignature">public static&nbsp;<a href="Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a>&nbsp;fromSnapshot&#8203;(me.ethan.osrs.agent.snapshot.widget.WidgetSnapshot&nbsp;snapshot,
-                                   long&nbsp;clientCycle,
-                                   me.ethan.osrs.internal.interaction.widget.WidgetActionDispatcher&nbsp;dispatcher)</pre>
-</li>
-</ul>
 <a id="unavailable(long)">
 <!--   -->
 </a>
@@ -359,6 +367,17 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <pre class="methodSignature">public&nbsp;boolean&nbsp;stringsTruncated()</pre>
 </li>
 </ul>
+<a id="complete()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>complete</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;complete()</pre>
+<div class="block">True when the component set and its bounded strings are both complete for this frame.
+ Positive matches remain usable when false, but absence is not conclusive.</div>
+</li>
+</ul>
 <a id="all()">
 <!--   -->
 </a>
@@ -412,6 +431,28 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Lookup by packed combined group/child id and nested subcomponent id.</div>
 </li>
 </ul>
+<a id="getAllCombined(int,int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>getAllCombined</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;&nbsp;getAllCombined&#8203;(int&nbsp;combinedId,
+                                   int&nbsp;subId)</pre>
+<div class="block">Returns every captured component at an address. More than one result indicates a capture
+ collision; singular lookup deliberately fails closed instead of silently selecting one.</div>
+</li>
+</ul>
+<a id="addressAmbiguous(int,int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>addressAmbiguous</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;addressAmbiguous&#8203;(int&nbsp;combinedId,
+                                int&nbsp;subId)</pre>
+</li>
+</ul>
 <a id="parentOf(me.ethan.osrs.api.game.widget.Widget)">
 <!--   -->
 </a>
@@ -419,6 +460,24 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <li class="blockList">
 <h4>parentOf</h4>
 <pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;&nbsp;parentOf&#8203;(<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&nbsp;widget)</pre>
+</li>
+</ul>
+<a id="roots()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>roots</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;&nbsp;roots()</pre>
+</li>
+</ul>
+<a id="childrenOf(me.ethan.osrs.api.game.widget.Widget)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>childrenOf</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;&nbsp;childrenOf&#8203;(<a href="Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&nbsp;parent)</pre>
 </li>
 </ul>
 <a id="childrenOf(int)">

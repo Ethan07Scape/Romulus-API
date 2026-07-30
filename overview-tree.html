@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="script.js"></script>
-<script type="text/javascript" src="jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="jquery/jquery-ui.min.js"></script>
 </head>
@@ -114,39 +109,55 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li><a href="me/ethan/osrs/api/event/variable/package-tree.html">me.ethan.osrs.api.event.variable</a>, </li>
 <li><a href="me/ethan/osrs/api/event/widget/package-tree.html">me.ethan.osrs.api.event.widget</a>, </li>
 <li><a href="me/ethan/osrs/api/game/package-tree.html">me.ethan.osrs.api.game</a>, </li>
+<li><a href="me/ethan/osrs/api/game/account/package-tree.html">me.ethan.osrs.api.game.account</a>, </li>
 <li><a href="me/ethan/osrs/api/game/action/package-tree.html">me.ethan.osrs.api.game.action</a>, </li>
 <li><a href="me/ethan/osrs/api/game/bank/package-tree.html">me.ethan.osrs.api.game.bank</a>, </li>
 <li><a href="me/ethan/osrs/api/game/chat/package-tree.html">me.ethan.osrs.api.game.chat</a>, </li>
 <li><a href="me/ethan/osrs/api/game/combat/package-tree.html">me.ethan.osrs.api.game.combat</a>, </li>
 <li><a href="me/ethan/osrs/api/game/definition/package-tree.html">me.ethan.osrs.api.game.definition</a>, </li>
+<li><a href="me/ethan/osrs/api/game/deposit/package-tree.html">me.ethan.osrs.api.game.deposit</a>, </li>
 <li><a href="me/ethan/osrs/api/game/dialogue/package-tree.html">me.ethan.osrs.api.game.dialogue</a>, </li>
+<li><a href="me/ethan/osrs/api/game/exchange/package-tree.html">me.ethan.osrs.api.game.exchange</a>, </li>
+<li><a href="me/ethan/osrs/api/game/house/package-tree.html">me.ethan.osrs.api.game.house</a>, </li>
 <li><a href="me/ethan/osrs/api/game/input/package-tree.html">me.ethan.osrs.api.game.input</a>, </li>
 <li><a href="me/ethan/osrs/api/game/interaction/package-tree.html">me.ethan.osrs.api.game.interaction</a>, </li>
 <li><a href="me/ethan/osrs/api/game/items/package-tree.html">me.ethan.osrs.api.game.items</a>, </li>
+<li><a href="me/ethan/osrs/api/game/items/container/package-tree.html">me.ethan.osrs.api.game.items.container</a>, </li>
 <li><a href="me/ethan/osrs/api/game/items/equipment/package-tree.html">me.ethan.osrs.api.game.items.equipment</a>, </li>
 <li><a href="me/ethan/osrs/api/game/items/inventory/package-tree.html">me.ethan.osrs.api.game.items.inventory</a>, </li>
 <li><a href="me/ethan/osrs/api/game/items/jewellery/package-tree.html">me.ethan.osrs.api.game.items.jewellery</a>, </li>
+<li><a href="me/ethan/osrs/api/game/items/selection/package-tree.html">me.ethan.osrs.api.game.items.selection</a>, </li>
+<li><a href="me/ethan/osrs/api/game/lifecycle/package-tree.html">me.ethan.osrs.api.game.lifecycle</a>, </li>
+<li><a href="me/ethan/osrs/api/game/loadout/package-tree.html">me.ethan.osrs.api.game.loadout</a>, </li>
 <li><a href="me/ethan/osrs/api/game/magic/package-tree.html">me.ethan.osrs.api.game.magic</a>, </li>
+<li><a href="me/ethan/osrs/api/game/magic/rune/package-tree.html">me.ethan.osrs.api.game.magic.rune</a>, </li>
+<li><a href="me/ethan/osrs/api/game/magic/spell/package-tree.html">me.ethan.osrs.api.game.magic.spell</a>, </li>
 <li><a href="me/ethan/osrs/api/game/movement/package-tree.html">me.ethan.osrs.api.game.movement</a>, </li>
 <li><a href="me/ethan/osrs/api/game/movement/reachability/package-tree.html">me.ethan.osrs.api.game.movement.reachability</a>, </li>
 <li><a href="me/ethan/osrs/api/game/navigation/package-tree.html">me.ethan.osrs.api.game.navigation</a>, </li>
 <li><a href="me/ethan/osrs/api/game/navigation/door/package-tree.html">me.ethan.osrs.api.game.navigation.door</a>, </li>
 <li><a href="me/ethan/osrs/api/game/navigation/route/package-tree.html">me.ethan.osrs.api.game.navigation.route</a>, </li>
+<li><a href="me/ethan/osrs/api/game/navigation/teleport/package-tree.html">me.ethan.osrs.api.game.navigation.teleport</a>, </li>
 <li><a href="me/ethan/osrs/api/game/position/package-tree.html">me.ethan.osrs.api.game.position</a>, </li>
 <li><a href="me/ethan/osrs/api/game/prayer/package-tree.html">me.ethan.osrs.api.game.prayer</a>, </li>
 <li><a href="me/ethan/osrs/api/game/production/package-tree.html">me.ethan.osrs.api.game.production</a>, </li>
 <li><a href="me/ethan/osrs/api/game/quest/package-tree.html">me.ethan.osrs.api.game.quest</a>, </li>
 <li><a href="me/ethan/osrs/api/game/scene/package-tree.html">me.ethan.osrs.api.game.scene</a>, </li>
 <li><a href="me/ethan/osrs/api/game/scene/actor/package-tree.html">me.ethan.osrs.api.game.scene.actor</a>, </li>
+<li><a href="me/ethan/osrs/api/game/scene/actor/appearance/package-tree.html">me.ethan.osrs.api.game.scene.actor.appearance</a>, </li>
+<li><a href="me/ethan/osrs/api/game/scene/actor/status/package-tree.html">me.ethan.osrs.api.game.scene.actor.status</a>, </li>
 <li><a href="me/ethan/osrs/api/game/scene/effect/package-tree.html">me.ethan.osrs.api.game.scene.effect</a>, </li>
 <li><a href="me/ethan/osrs/api/game/scene/item/package-tree.html">me.ethan.osrs.api.game.scene.item</a>, </li>
 <li><a href="me/ethan/osrs/api/game/scene/object/package-tree.html">me.ethan.osrs.api.game.scene.object</a>, </li>
 <li><a href="me/ethan/osrs/api/game/scene/projectile/package-tree.html">me.ethan.osrs.api.game.scene.projectile</a>, </li>
+<li><a href="me/ethan/osrs/api/game/shop/package-tree.html">me.ethan.osrs.api.game.shop</a>, </li>
 <li><a href="me/ethan/osrs/api/game/skills/package-tree.html">me.ethan.osrs.api.game.skills</a>, </li>
 <li><a href="me/ethan/osrs/api/game/tab/package-tree.html">me.ethan.osrs.api.game.tab</a>, </li>
 <li><a href="me/ethan/osrs/api/game/text/package-tree.html">me.ethan.osrs.api.game.text</a>, </li>
+<li><a href="me/ethan/osrs/api/game/trade/package-tree.html">me.ethan.osrs.api.game.trade</a>, </li>
 <li><a href="me/ethan/osrs/api/game/vars/package-tree.html">me.ethan.osrs.api.game.vars</a>, </li>
 <li><a href="me/ethan/osrs/api/game/widget/package-tree.html">me.ethan.osrs.api.game.widget</a>, </li>
+<li><a href="me/ethan/osrs/api/game/world/package-tree.html">me.ethan.osrs.api.game.world</a>, </li>
 <li><a href="me/ethan/osrs/api/paint/package-tree.html">me.ethan.osrs.api.paint</a>, </li>
 <li><a href="me/ethan/osrs/api/query/package-tree.html">me.ethan.osrs.api.query</a>, </li>
 <li><a href="me/ethan/osrs/api/query/actor/package-tree.html">me.ethan.osrs.api.query.actor</a>, </li>
@@ -155,7 +166,8 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li><a href="me/ethan/osrs/api/query/magic/package-tree.html">me.ethan.osrs.api.query.magic</a>, </li>
 <li><a href="me/ethan/osrs/api/query/scene/package-tree.html">me.ethan.osrs.api.query.scene</a>, </li>
 <li><a href="me/ethan/osrs/api/query/widget/package-tree.html">me.ethan.osrs.api.query.widget</a>, </li>
-<li><a href="me/ethan/osrs/api/script/package-tree.html">me.ethan.osrs.api.script</a></li>
+<li><a href="me/ethan/osrs/api/script/package-tree.html">me.ethan.osrs.api.script</a>, </li>
+<li><a href="me/ethan/osrs/api/util/package-tree.html">me.ethan.osrs.api.util</a></li>
 </ul>
 </div>
 <div class="contentContainer">
@@ -164,6 +176,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <ul>
 <li class="circle">java.lang.<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true" title="class or interface in java.lang" class="externalLink"><span class="typeNameLink">Object</span></a>
 <ul>
+<li class="circle">me.ethan.osrs.api.game.account.<a href="me/ethan/osrs/api/game/account/AccountInfo.html" title="class in me.ethan.osrs.api.game.account"><span class="typeNameLink">AccountInfo</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.action.<a href="me/ethan/osrs/api/game/action/ActionHandle.html" title="class in me.ethan.osrs.api.game.action"><span class="typeNameLink">ActionHandle</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.action.<a href="me/ethan/osrs/api/game/action/ActionObservation.html" title="class in me.ethan.osrs.api.game.action"><span class="typeNameLink">ActionObservation</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.action.<a href="me/ethan/osrs/api/game/action/ActionObservationResult.html" title="class in me.ethan.osrs.api.game.action"><span class="typeNameLink">ActionObservationResult</span></a></li>
@@ -174,28 +187,35 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.game.scene.actor.<a href="me/ethan/osrs/api/game/scene/actor/Player.html" title="class in me.ethan.osrs.api.game.scene.actor"><span class="typeNameLink">Player</span></a></li>
 </ul>
 </li>
+<li class="circle">me.ethan.osrs.api.event.actor.<a href="me/ethan/osrs/api/event/actor/ActorAnimationChanged.html" title="class in me.ethan.osrs.api.event.actor"><span class="typeNameLink">ActorAnimationChanged</span></a></li>
+<li class="circle">me.ethan.osrs.api.event.actor.<a href="me/ethan/osrs/api/event/actor/ActorDied.html" title="class in me.ethan.osrs.api.event.actor"><span class="typeNameLink">ActorDied</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.actor.<a href="me/ethan/osrs/api/game/scene/actor/ActorOption.html" title="class in me.ethan.osrs.api.game.scene.actor"><span class="typeNameLink">ActorOption</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.scene.actor.<a href="me/ethan/osrs/api/game/scene/actor/ActorSpotAnimation.html" title="class in me.ethan.osrs.api.game.scene.actor"><span class="typeNameLink">ActorSpotAnimation</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.scene.actor.status.<a href="me/ethan/osrs/api/game/scene/actor/status/ActorSpotAnimation.html" title="class in me.ethan.osrs.api.game.scene.actor.status"><span class="typeNameLink">ActorSpotAnimation</span></a></li>
+<li class="circle">me.ethan.osrs.api.event.actor.<a href="me/ethan/osrs/api/event/actor/ActorTargetChanged.html" title="class in me.ethan.osrs.api.event.actor"><span class="typeNameLink">ActorTargetChanged</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.position.<a href="me/ethan/osrs/api/game/position/Area.html" title="class in me.ethan.osrs.api.game.position"><span class="typeNameLink">Area</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.combat.<a href="me/ethan/osrs/api/game/combat/AttackRanges.html" title="class in me.ethan.osrs.api.game.combat"><span class="typeNameLink">AttackRanges</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.<a href="me/ethan/osrs/api/game/Availability.html" title="class in me.ethan.osrs.api.game"><span class="typeNameLink">Availability</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.bank.<a href="me/ethan/osrs/api/game/bank/Bank.html" title="class in me.ethan.osrs.api.game.bank"><span class="typeNameLink">Bank</span></a> (implements me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items">ItemContainerView</a>)</li>
+<li class="circle">me.ethan.osrs.api.game.bank.<a href="me/ethan/osrs/api/game/bank/Bank.html" title="class in me.ethan.osrs.api.game.bank"><span class="typeNameLink">Bank</span></a> (implements me.ethan.osrs.api.game.items.container.<a href="me/ethan/osrs/api/game/items/container/ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items.container">ItemContainerView</a>)</li>
 <li class="circle">me.ethan.osrs.api.game.bank.<a href="me/ethan/osrs/api/game/bank/BankItem.html" title="class in me.ethan.osrs.api.game.bank"><span class="typeNameLink">BankItem</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.navigation.<a href="me/ethan/osrs/api/game/navigation/BankRoutePreview.html" title="class in me.ethan.osrs.api.game.navigation"><span class="typeNameLink">BankRoutePreview</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.skill.<a href="me/ethan/osrs/api/event/skill/BoostedLevelChanged.html" title="class in me.ethan.osrs.api.event.skill"><span class="typeNameLink">BoostedLevelChanged</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.<a href="me/ethan/osrs/api/game/BotClient.html" title="class in me.ethan.osrs.api.game"><span class="typeNameLink">BotClient</span></a> (implements java.lang.<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/AutoCloseable.html?is-external=true" title="class or interface in java.lang" class="externalLink">AutoCloseable</a>)</li>
+<li class="circle">me.ethan.osrs.api.game.combat.<a href="me/ethan/osrs/api/game/combat/Cannon.html" title="class in me.ethan.osrs.api.game.combat"><span class="typeNameLink">Cannon</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.chat.<a href="me/ethan/osrs/api/game/chat/Chat.html" title="class in me.ethan.osrs.api.game.chat"><span class="typeNameLink">Chat</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.chat.<a href="me/ethan/osrs/api/game/chat/ChatboxConstants.html" title="class in me.ethan.osrs.api.game.chat"><span class="typeNameLink">ChatboxConstants</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.chat.<a href="me/ethan/osrs/api/game/chat/ChatLine.html" title="class in me.ethan.osrs.api.game.chat"><span class="typeNameLink">ChatLine</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.chat.<a href="me/ethan/osrs/api/game/chat/ChatLineParser.html" title="class in me.ethan.osrs.api.game.chat"><span class="typeNameLink">ChatLineParser</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.chat.<a href="me/ethan/osrs/api/event/chat/ChatMessage.html" title="class in me.ethan.osrs.api.event.chat"><span class="typeNameLink">ChatMessage</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.lifecycle.<a href="me/ethan/osrs/api/game/lifecycle/ClientLifecycle.html" title="class in me.ethan.osrs.api.game.lifecycle"><span class="typeNameLink">ClientLifecycle</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.lifecycle.<a href="me/ethan/osrs/api/event/lifecycle/ClientTick.html" title="class in me.ethan.osrs.api.event.lifecycle"><span class="typeNameLink">ClientTick</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.movement.<a href="me/ethan/osrs/api/game/movement/CollisionFlag.html" title="class in me.ethan.osrs.api.game.movement"><span class="typeNameLink">CollisionFlag</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.movement.<a href="me/ethan/osrs/api/game/movement/CollisionMap.html" title="class in me.ethan.osrs.api.game.movement"><span class="typeNameLink">CollisionMap</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.movement.<a href="me/ethan/osrs/api/game/movement/CollisionRules.html" title="class in me.ethan.osrs.api.game.movement"><span class="typeNameLink">CollisionRules</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.combat.<a href="me/ethan/osrs/api/game/combat/Combat.html" title="class in me.ethan.osrs.api.game.combat"><span class="typeNameLink">Combat</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.scene.actor.status.<a href="me/ethan/osrs/api/game/scene/actor/status/CombatGauge.html" title="class in me.ethan.osrs.api.game.scene.actor.status"><span class="typeNameLink">CombatGauge</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.combat.<a href="me/ethan/osrs/api/game/combat/CombatPositions.html" title="class in me.ethan.osrs.api.game.combat"><span class="typeNameLink">CombatPositions</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.<a href="me/ethan/osrs/api/game/Definitions.html" title="class in me.ethan.osrs.api.game"><span class="typeNameLink">Definitions</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.deposit.<a href="me/ethan/osrs/api/game/deposit/DepositBox.html" title="class in me.ethan.osrs.api.game.deposit"><span class="typeNameLink">DepositBox</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.navigation.<a href="me/ethan/osrs/api/event/navigation/DestinationReached.html" title="class in me.ethan.osrs.api.event.navigation"><span class="typeNameLink">DestinationReached</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.dialogue.<a href="me/ethan/osrs/api/event/dialogue/DialogueChanged.html" title="class in me.ethan.osrs.api.event.dialogue"><span class="typeNameLink">DialogueChanged</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.dialogue.<a href="me/ethan/osrs/api/event/dialogue/DialogueClosed.html" title="class in me.ethan.osrs.api.event.dialogue"><span class="typeNameLink">DialogueClosed</span></a></li>
@@ -208,20 +228,28 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.event.navigation.<a href="me/ethan/osrs/api/event/navigation/DoorOpened.html" title="class in me.ethan.osrs.api.event.navigation"><span class="typeNameLink">DoorOpened</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.navigation.door.<a href="me/ethan/osrs/api/game/navigation/door/DoorTraversal.html" title="class in me.ethan.osrs.api.game.navigation.door"><span class="typeNameLink">DoorTraversal</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.input.<a href="me/ethan/osrs/api/game/input/EnterInput.html" title="class in me.ethan.osrs.api.game.input"><span class="typeNameLink">EnterInput</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.items.equipment.<a href="me/ethan/osrs/api/game/items/equipment/Equipment.html" title="class in me.ethan.osrs.api.game.items.equipment"><span class="typeNameLink">Equipment</span></a> (implements me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items">ItemContainerView</a>)</li>
+<li class="circle">me.ethan.osrs.api.game.items.equipment.<a href="me/ethan/osrs/api/game/items/equipment/Equipment.html" title="class in me.ethan.osrs.api.game.items.equipment"><span class="typeNameLink">Equipment</span></a> (implements me.ethan.osrs.api.game.items.container.<a href="me/ethan/osrs/api/game/items/container/ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items.container">ItemContainerView</a>)</li>
 <li class="circle">me.ethan.osrs.api.game.items.jewellery.<a href="me/ethan/osrs/api/game/items/jewellery/EquipmentJewellery.html" title="class in me.ethan.osrs.api.game.items.jewellery"><span class="typeNameLink">EquipmentJewellery</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.items.jewellery.<a href="me/ethan/osrs/api/game/items/jewellery/EquipmentJewellery.Destination.html" title="class in me.ethan.osrs.api.game.items.jewellery"><span class="typeNameLink">EquipmentJewellery.Destination</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.items.jewellery.<a href="me/ethan/osrs/api/game/items/jewellery/EquipmentJewellery.FamilySpec.html" title="class in me.ethan.osrs.api.game.items.jewellery"><span class="typeNameLink">EquipmentJewellery.FamilySpec</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.loadout.<a href="me/ethan/osrs/api/game/loadout/EquipmentRequirement.html" title="class in me.ethan.osrs.api.game.loadout"><span class="typeNameLink">EquipmentRequirement</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.items.equipment.<a href="me/ethan/osrs/api/game/items/equipment/EquippedItem.html" title="class in me.ethan.osrs.api.game.items.equipment"><span class="typeNameLink">EquippedItem</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.<a href="me/ethan/osrs/api/event/EventBus.html" title="class in me.ethan.osrs.api.event"><span class="typeNameLink">EventBus</span></a> (implements java.lang.<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/AutoCloseable.html?is-external=true" title="class or interface in java.lang" class="externalLink">AutoCloseable</a>)</li>
+<li class="circle">me.ethan.osrs.api.game.exchange.<a href="me/ethan/osrs/api/game/exchange/ExchangeOfferRequest.html" title="class in me.ethan.osrs.api.game.exchange"><span class="typeNameLink">ExchangeOfferRequest</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.exchange.<a href="me/ethan/osrs/api/game/exchange/ExchangeStep.html" title="class in me.ethan.osrs.api.game.exchange"><span class="typeNameLink">ExchangeStep</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.skills.<a href="me/ethan/osrs/api/game/skills/Experience.html" title="class in me.ethan.osrs.api.game.skills"><span class="typeNameLink">Experience</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.skill.<a href="me/ethan/osrs/api/event/skill/ExperienceChanged.html" title="class in me.ethan.osrs.api.event.skill"><span class="typeNameLink">ExperienceChanged</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/FoodPolicy.html" title="class in me.ethan.osrs.api.game.items"><span class="typeNameLink">FoodPolicy</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.movement.reachability.<a href="me/ethan/osrs/api/game/movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability"><span class="typeNameLink">FrameReachability</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.<a href="me/ethan/osrs/api/game/GameDomains.html" title="class in me.ethan.osrs.api.game"><span class="typeNameLink">GameDomains</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.<a href="me/ethan/osrs/api/game/GameFrame.html" title="class in me.ethan.osrs.api.game"><span class="typeNameLink">GameFrame</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.lifecycle.<a href="me/ethan/osrs/api/event/lifecycle/GameFrameChanged.html" title="class in me.ethan.osrs.api.event.lifecycle"><span class="typeNameLink">GameFrameChanged</span></a></li>
+<li class="circle">me.ethan.osrs.api.event.lifecycle.<a href="me/ethan/osrs/api/event/lifecycle/GameStateChanged.html" title="class in me.ethan.osrs.api.event.lifecycle"><span class="typeNameLink">GameStateChanged</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.text.<a href="me/ethan/osrs/api/game/text/GameText.html" title="class in me.ethan.osrs.api.game.text"><span class="typeNameLink">GameText</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.lifecycle.<a href="me/ethan/osrs/api/event/lifecycle/GameTick.html" title="class in me.ethan.osrs.api.event.lifecycle"><span class="typeNameLink">GameTick</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.exchange.<a href="me/ethan/osrs/api/game/exchange/GEPrice.html" title="class in me.ethan.osrs.api.game.exchange"><span class="typeNameLink">GEPrice</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.exchange.<a href="me/ethan/osrs/api/game/exchange/GEPrices.html" title="class in me.ethan.osrs.api.game.exchange"><span class="typeNameLink">GEPrices</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.exchange.<a href="me/ethan/osrs/api/game/exchange/GrandExchange.html" title="class in me.ethan.osrs.api.game.exchange"><span class="typeNameLink">GrandExchange</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.effect.<a href="me/ethan/osrs/api/game/scene/effect/GraphicsObject.html" title="class in me.ethan.osrs.api.game.scene.effect"><span class="typeNameLink">GraphicsObject</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.scene.<a href="me/ethan/osrs/api/event/scene/GraphicsObjectDespawned.html" title="class in me.ethan.osrs.api.event.scene"><span class="typeNameLink">GraphicsObjectDespawned</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.effect.<a href="me/ethan/osrs/api/game/scene/effect/GraphicsObjects.html" title="class in me.ethan.osrs.api.game.scene.effect"><span class="typeNameLink">GraphicsObjects</span></a></li>
@@ -231,30 +259,44 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.event.scene.<a href="me/ethan/osrs/api/event/scene/GroundItemQuantityChanged.html" title="class in me.ethan.osrs.api.event.scene"><span class="typeNameLink">GroundItemQuantityChanged</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.item.<a href="me/ethan/osrs/api/game/scene/item/GroundItems.html" title="class in me.ethan.osrs.api.game.scene.item"><span class="typeNameLink">GroundItems</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.scene.<a href="me/ethan/osrs/api/event/scene/GroundItemSpawned.html" title="class in me.ethan.osrs.api.event.scene"><span class="typeNameLink">GroundItemSpawned</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.scene.actor.status.<a href="me/ethan/osrs/api/game/scene/actor/status/Hitsplat.html" title="class in me.ethan.osrs.api.game.scene.actor.status"><span class="typeNameLink">Hitsplat</span></a></li>
+<li class="circle">me.ethan.osrs.api.event.actor.<a href="me/ethan/osrs/api/event/actor/HitsplatApplied.html" title="class in me.ethan.osrs.api.event.actor"><span class="typeNameLink">HitsplatApplied</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.house.<a href="me/ethan/osrs/api/game/house/House.html" title="class in me.ethan.osrs.api.game.house"><span class="typeNameLink">House</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.interaction.<a href="me/ethan/osrs/api/event/interaction/InteractionLifecycle.html" title="class in me.ethan.osrs.api.event.interaction"><span class="typeNameLink">InteractionLifecycle</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.interaction.<a href="me/ethan/osrs/api/event/interaction/InteractionPacketTrace.html" title="class in me.ethan.osrs.api.event.interaction"><span class="typeNameLink">InteractionPacketTrace</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.actor.<a href="me/ethan/osrs/api/game/scene/actor/InteractionTarget.html" title="class in me.ethan.osrs.api.game.scene.actor"><span class="typeNameLink">InteractionTarget</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.interaction.<a href="me/ethan/osrs/api/event/interaction/InteractionTrace.html" title="class in me.ethan.osrs.api.event.interaction"><span class="typeNameLink">InteractionTrace</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/InterfaceItem.html" title="class in me.ethan.osrs.api.game.items"><span class="typeNameLink">InterfaceItem</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.inventory.<a href="me/ethan/osrs/api/event/inventory/InventoryChanged.html" title="class in me.ethan.osrs.api.event.inventory"><span class="typeNameLink">InventoryChanged</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.loadout.<a href="me/ethan/osrs/api/game/loadout/InventoryRequirement.html" title="class in me.ethan.osrs.api.game.loadout"><span class="typeNameLink">InventoryRequirement</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/Item.html" title="class in me.ethan.osrs.api.game.items"><span class="typeNameLink">Item</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.inventory.<a href="me/ethan/osrs/api/event/inventory/ItemAdded.html" title="class in me.ethan.osrs.api.event.inventory"><span class="typeNameLink">ItemAdded</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/ItemContainer.html" title="class in me.ethan.osrs.api.game.items"><span class="typeNameLink">ItemContainer</span></a> (implements me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items">ItemContainerView</a>)
+<li class="circle">me.ethan.osrs.api.game.items.container.<a href="me/ethan/osrs/api/game/items/container/ItemContainer.html" title="class in me.ethan.osrs.api.game.items.container"><span class="typeNameLink">ItemContainer</span></a> (implements me.ethan.osrs.api.game.items.container.<a href="me/ethan/osrs/api/game/items/container/ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items.container">ItemContainerView</a>)
 <ul>
 <li class="circle">me.ethan.osrs.api.game.items.inventory.<a href="me/ethan/osrs/api/game/items/inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory"><span class="typeNameLink">Inventory</span></a></li>
 </ul>
 </li>
-<li class="circle">me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/ItemContainers.html" title="class in me.ethan.osrs.api.game.items"><span class="typeNameLink">ItemContainers</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.items.container.<a href="me/ethan/osrs/api/game/items/container/ItemContainers.html" title="class in me.ethan.osrs.api.game.items.container"><span class="typeNameLink">ItemContainers</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/ItemDefinition.html" title="class in me.ethan.osrs.api.game.items"><span class="typeNameLink">ItemDefinition</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.definition.<a href="me/ethan/osrs/api/game/definition/ItemDefinitions.html" title="class in me.ethan.osrs.api.game.definition"><span class="typeNameLink">ItemDefinitions</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.items.selection.<a href="me/ethan/osrs/api/game/items/selection/ItemFamilies.html" title="class in me.ethan.osrs.api.game.items.selection"><span class="typeNameLink">ItemFamilies</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.items.selection.<a href="me/ethan/osrs/api/game/items/selection/ItemFamily.html" title="class in me.ethan.osrs.api.game.items.selection"><span class="typeNameLink">ItemFamily</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/ItemNames.html" title="class in me.ethan.osrs.api.game.items"><span class="typeNameLink">ItemNames</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/ItemOption.html" title="class in me.ethan.osrs.api.game.items"><span class="typeNameLink">ItemOption</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.inventory.<a href="me/ethan/osrs/api/event/inventory/ItemQuantityChanged.html" title="class in me.ethan.osrs.api.event.inventory"><span class="typeNameLink">ItemQuantityChanged</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.inventory.<a href="me/ethan/osrs/api/event/inventory/ItemRemoved.html" title="class in me.ethan.osrs.api.event.inventory"><span class="typeNameLink">ItemRemoved</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.items.selection.<a href="me/ethan/osrs/api/game/items/selection/ItemSelector.html" title="class in me.ethan.osrs.api.game.items.selection"><span class="typeNameLink">ItemSelector</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.skill.<a href="me/ethan/osrs/api/event/skill/LevelUp.html" title="class in me.ethan.osrs.api.event.skill"><span class="typeNameLink">LevelUp</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.loadout.<a href="me/ethan/osrs/api/game/loadout/Loadout.html" title="class in me.ethan.osrs.api.game.loadout"><span class="typeNameLink">Loadout</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.loadout.<a href="me/ethan/osrs/api/game/loadout/Loadout.Builder.html" title="class in me.ethan.osrs.api.game.loadout"><span class="typeNameLink">Loadout.Builder</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.loadout.<a href="me/ethan/osrs/api/game/loadout/LoadoutAssessment.html" title="class in me.ethan.osrs.api.game.loadout"><span class="typeNameLink">LoadoutAssessment</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.loadout.<a href="me/ethan/osrs/api/game/loadout/LoadoutIssue.html" title="class in me.ethan.osrs.api.game.loadout"><span class="typeNameLink">LoadoutIssue</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.position.<a href="me/ethan/osrs/api/game/position/LocalPosition.html" title="class in me.ethan.osrs.api.game.position"><span class="typeNameLink">LocalPosition</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.object.<a href="me/ethan/osrs/api/game/scene/object/LocationDefinition.html" title="class in me.ethan.osrs.api.game.scene.object"><span class="typeNameLink">LocationDefinition</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.object.<a href="me/ethan/osrs/api/game/scene/object/LocationOption.html" title="class in me.ethan.osrs.api.game.scene.object"><span class="typeNameLink">LocationOption</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/LootingBag.html" title="class in me.ethan.osrs.api.game.items"><span class="typeNameLink">LootingBag</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.magic.<a href="me/ethan/osrs/api/game/magic/Magic.html" title="class in me.ethan.osrs.api.game.magic"><span class="typeNameLink">Magic</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.navigation.teleport.<a href="me/ethan/osrs/api/game/navigation/teleport/MinigameTeleports.html" title="class in me.ethan.osrs.api.game.navigation.teleport"><span class="typeNameLink">MinigameTeleports</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.mouse.<a href="me/ethan/osrs/api/event/mouse/MouseClickPacket.html" title="class in me.ethan.osrs.api.event.mouse"><span class="typeNameLink">MouseClickPacket</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.mouse.<a href="me/ethan/osrs/api/event/mouse/MouseMovementPacket.html" title="class in me.ethan.osrs.api.event.mouse"><span class="typeNameLink">MouseMovementPacket</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.mouse.<a href="me/ethan/osrs/api/event/mouse/MouseMovementPacket.Sample.html" title="class in me.ethan.osrs.api.event.mouse"><span class="typeNameLink">MouseMovementPacket.Sample</span></a></li>
@@ -264,7 +306,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.game.scene.actor.<a href="me/ethan/osrs/api/game/scene/actor/NpcDefinition.html" title="class in me.ethan.osrs.api.game.scene.actor"><span class="typeNameLink">NpcDefinition</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.definition.<a href="me/ethan/osrs/api/game/definition/NpcDefinitions.html" title="class in me.ethan.osrs.api.game.definition"><span class="typeNameLink">NpcDefinitions</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.actor.<a href="me/ethan/osrs/api/event/actor/NpcDespawned.html" title="class in me.ethan.osrs.api.event.actor"><span class="typeNameLink">NpcDespawned</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.scene.actor.<a href="me/ethan/osrs/api/game/scene/actor/NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor"><span class="typeNameLink">NpcOverheadIcon</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.scene.actor.status.<a href="me/ethan/osrs/api/game/scene/actor/status/NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor.status"><span class="typeNameLink">NpcOverheadIcon</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.<a href="me/ethan/osrs/api/game/scene/Npcs.html" title="class in me.ethan.osrs.api.game.scene"><span class="typeNameLink">Npcs</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.actor.<a href="me/ethan/osrs/api/event/actor/NpcSpawned.html" title="class in me.ethan.osrs.api.event.actor"><span class="typeNameLink">NpcSpawned</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.definition.<a href="me/ethan/osrs/api/game/definition/ObjectDefinitions.html" title="class in me.ethan.osrs.api.game.definition"><span class="typeNameLink">ObjectDefinitions</span></a></li>
@@ -274,7 +316,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.paint.<a href="me/ethan/osrs/api/paint/PaintColor.html" title="class in me.ethan.osrs.api.paint"><span class="typeNameLink">PaintColor</span></a></li>
 <li class="circle">me.ethan.osrs.api.paint.<a href="me/ethan/osrs/api/paint/PaintPoint.html" title="class in me.ethan.osrs.api.paint"><span class="typeNameLink">PaintPoint</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.movement.reachability.<a href="me/ethan/osrs/api/game/movement/reachability/Pathfinder.html" title="class in me.ethan.osrs.api.game.movement.reachability"><span class="typeNameLink">Pathfinder</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.scene.actor.<a href="me/ethan/osrs/api/game/scene/actor/PlayerAppearance.html" title="class in me.ethan.osrs.api.game.scene.actor"><span class="typeNameLink">PlayerAppearance</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.scene.actor.appearance.<a href="me/ethan/osrs/api/game/scene/actor/appearance/PlayerAppearance.html" title="class in me.ethan.osrs.api.game.scene.actor.appearance"><span class="typeNameLink">PlayerAppearance</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.actor.<a href="me/ethan/osrs/api/event/actor/PlayerDespawned.html" title="class in me.ethan.osrs.api.event.actor"><span class="typeNameLink">PlayerDespawned</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.<a href="me/ethan/osrs/api/game/scene/Players.html" title="class in me.ethan.osrs.api.game.scene"><span class="typeNameLink">Players</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.actor.<a href="me/ethan/osrs/api/event/actor/PlayerSpawned.html" title="class in me.ethan.osrs.api.event.actor"><span class="typeNameLink">PlayerSpawned</span></a></li>
@@ -294,6 +336,8 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.event.scene.<a href="me/ethan/osrs/api/event/scene/ProjectileSpawned.html" title="class in me.ethan.osrs.api.event.scene"><span class="typeNameLink">ProjectileSpawned</span></a></li>
 <li class="circle">me.ethan.osrs.api.query.<a href="me/ethan/osrs/api/query/Query.html" title="class in me.ethan.osrs.api.query"><span class="typeNameLink">Query</span></a>&lt;T,&#8203;Q&gt;
 <ul>
+<li class="circle">me.ethan.osrs.api.query.item.<a href="me/ethan/osrs/api/query/item/BankItemQuery.html" title="class in me.ethan.osrs.api.query.item"><span class="typeNameLink">BankItemQuery</span></a></li>
+<li class="circle">me.ethan.osrs.api.query.item.<a href="me/ethan/osrs/api/query/item/EquippedItemQuery.html" title="class in me.ethan.osrs.api.query.item"><span class="typeNameLink">EquippedItemQuery</span></a></li>
 <li class="circle">me.ethan.osrs.api.query.definition.<a href="me/ethan/osrs/api/query/definition/ItemDefinitionQuery.html" title="class in me.ethan.osrs.api.query.definition"><span class="typeNameLink">ItemDefinitionQuery</span></a></li>
 <li class="circle">me.ethan.osrs.api.query.item.<a href="me/ethan/osrs/api/query/item/ItemQuery.html" title="class in me.ethan.osrs.api.query.item"><span class="typeNameLink">ItemQuery</span></a></li>
 <li class="circle">me.ethan.osrs.api.query.<a href="me/ethan/osrs/api/query/LocatableQuery.html" title="class in me.ethan.osrs.api.query"><span class="typeNameLink">LocatableQuery</span></a>&lt;T,&#8203;Q&gt;
@@ -314,6 +358,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.query.definition.<a href="me/ethan/osrs/api/query/definition/ObjectDefinitionQuery.html" title="class in me.ethan.osrs.api.query.definition"><span class="typeNameLink">ObjectDefinitionQuery</span></a></li>
 <li class="circle">me.ethan.osrs.api.query.magic.<a href="me/ethan/osrs/api/query/magic/SpellQuery.html" title="class in me.ethan.osrs.api.query.magic"><span class="typeNameLink">SpellQuery</span></a></li>
 <li class="circle">me.ethan.osrs.api.query.widget.<a href="me/ethan/osrs/api/query/widget/WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget"><span class="typeNameLink">WidgetQuery</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.world.<a href="me/ethan/osrs/api/game/world/WorldQuery.html" title="class in me.ethan.osrs.api.game.world"><span class="typeNameLink">WorldQuery</span></a></li>
 </ul>
 </li>
 <li class="circle">me.ethan.osrs.api.query.<a href="me/ethan/osrs/api/query/QueryScope.html" title="class in me.ethan.osrs.api.query"><span class="typeNameLink">QueryScope</span></a></li>
@@ -322,13 +367,18 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.game.quest.<a href="me/ethan/osrs/api/game/quest/QuestStateResult.html" title="class in me.ethan.osrs.api.game.quest"><span class="typeNameLink">QuestStateResult</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.prayer.<a href="me/ethan/osrs/api/event/prayer/QuickPrayerSelectionChanged.html" title="class in me.ethan.osrs.api.event.prayer"><span class="typeNameLink">QuickPrayerSelectionChanged</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.prayer.<a href="me/ethan/osrs/api/event/prayer/QuickPrayerStateChanged.html" title="class in me.ethan.osrs.api.event.prayer"><span class="typeNameLink">QuickPrayerStateChanged</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.items.equipment.<a href="me/ethan/osrs/api/game/items/equipment/Quiver.html" title="class in me.ethan.osrs.api.game.items.equipment"><span class="typeNameLink">Quiver</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.movement.reachability.<a href="me/ethan/osrs/api/game/movement/reachability/Reachability.html" title="class in me.ethan.osrs.api.game.movement.reachability"><span class="typeNameLink">Reachability</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.lifecycle.<a href="me/ethan/osrs/api/event/lifecycle/RenderFrame.html" title="class in me.ethan.osrs.api.event.lifecycle"><span class="typeNameLink">RenderFrame</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.interaction.<a href="me/ethan/osrs/api/event/interaction/ReplayPoint.html" title="class in me.ethan.osrs.api.event.interaction"><span class="typeNameLink">ReplayPoint</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.loadout.<a href="me/ethan/osrs/api/game/loadout/Restocking.html" title="class in me.ethan.osrs.api.game.loadout"><span class="typeNameLink">Restocking</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.loadout.<a href="me/ethan/osrs/api/game/loadout/RestockStep.html" title="class in me.ethan.osrs.api.game.loadout"><span class="typeNameLink">RestockStep</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.navigation.<a href="me/ethan/osrs/api/event/navigation/RoutePlanned.html" title="class in me.ethan.osrs.api.event.navigation"><span class="typeNameLink">RoutePlanned</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.navigation.<a href="me/ethan/osrs/api/game/navigation/RoutePreview.html" title="class in me.ethan.osrs.api.game.navigation"><span class="typeNameLink">RoutePreview</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.movement.<a href="me/ethan/osrs/api/game/movement/RunControl.html" title="class in me.ethan.osrs.api.game.movement"><span class="typeNameLink">RunControl</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.magic.<a href="me/ethan/osrs/api/game/magic/RuneRequirement.html" title="class in me.ethan.osrs.api.game.magic"><span class="typeNameLink">RuneRequirement</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.rune.<a href="me/ethan/osrs/api/game/magic/rune/RunePouch.html" title="class in me.ethan.osrs.api.game.magic.rune"><span class="typeNameLink">RunePouch</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.rune.<a href="me/ethan/osrs/api/game/magic/rune/RunePouchSlot.html" title="class in me.ethan.osrs.api.game.magic.rune"><span class="typeNameLink">RunePouchSlot</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.rune.<a href="me/ethan/osrs/api/game/magic/rune/RuneRequirement.html" title="class in me.ethan.osrs.api.game.magic.rune"><span class="typeNameLink">RuneRequirement</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.movement.<a href="me/ethan/osrs/api/game/movement/RunState.html" title="class in me.ethan.osrs.api.game.movement"><span class="typeNameLink">RunState</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.movement.<a href="me/ethan/osrs/api/event/movement/RunStateChanged.html" title="class in me.ethan.osrs.api.event.movement"><span class="typeNameLink">RunStateChanged</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.<a href="me/ethan/osrs/api/game/scene/Scene.html" title="class in me.ethan.osrs.api.game.scene"><span class="typeNameLink">Scene</span></a></li>
@@ -350,14 +400,19 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.script.<a href="me/ethan/osrs/api/script/ScriptContext.html" title="class in me.ethan.osrs.api.script"><span class="typeNameLink">ScriptContext</span></a></li>
 <li class="circle">me.ethan.osrs.api.paint.<a href="me/ethan/osrs/api/paint/ScriptPaintFrame.html" title="class in me.ethan.osrs.api.paint"><span class="typeNameLink">ScriptPaintFrame</span></a></li>
 <li class="circle">me.ethan.osrs.api.paint.<a href="me/ethan/osrs/api/paint/ScriptPaintFrame.Command.html" title="class in me.ethan.osrs.api.paint"><span class="typeNameLink">ScriptPaintFrame.Command</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.shop.<a href="me/ethan/osrs/api/game/shop/Shop.html" title="class in me.ethan.osrs.api.game.shop"><span class="typeNameLink">Shop</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.shop.<a href="me/ethan/osrs/api/game/shop/ShopItem.html" title="class in me.ethan.osrs.api.game.shop"><span class="typeNameLink">ShopItem</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.skill.<a href="me/ethan/osrs/api/event/skill/SkillLevelChanged.html" title="class in me.ethan.osrs.api.event.skill"><span class="typeNameLink">SkillLevelChanged</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.skills.<a href="me/ethan/osrs/api/game/skills/Skills.html" title="class in me.ethan.osrs.api.game.skills"><span class="typeNameLink">Skills</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.skills.<a href="me/ethan/osrs/api/game/skills/SkillState.html" title="class in me.ethan.osrs.api.game.skills"><span class="typeNameLink">SkillState</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.magic.<a href="me/ethan/osrs/api/game/magic/Spell.html" title="class in me.ethan.osrs.api.game.magic"><span class="typeNameLink">Spell</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.magic.<a href="me/ethan/osrs/api/game/magic/SpellCastability.html" title="class in me.ethan.osrs.api.game.magic"><span class="typeNameLink">SpellCastability</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.magic.<a href="me/ethan/osrs/api/game/magic/SpellCatalog.html" title="class in me.ethan.osrs.api.game.magic"><span class="typeNameLink">SpellCatalog</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.magic.<a href="me/ethan/osrs/api/game/magic/SpellDefinition.html" title="class in me.ethan.osrs.api.game.magic"><span class="typeNameLink">SpellDefinition</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.magic.<a href="me/ethan/osrs/api/game/magic/SpellLanding.html" title="class in me.ethan.osrs.api.game.magic"><span class="typeNameLink">SpellLanding</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.spell.<a href="me/ethan/osrs/api/game/magic/spell/SpellCastability.html" title="class in me.ethan.osrs.api.game.magic.spell"><span class="typeNameLink">SpellCastability</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.spell.<a href="me/ethan/osrs/api/game/magic/spell/SpellCatalog.html" title="class in me.ethan.osrs.api.game.magic.spell"><span class="typeNameLink">SpellCatalog</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.spell.<a href="me/ethan/osrs/api/game/magic/spell/SpellDefinition.html" title="class in me.ethan.osrs.api.game.magic.spell"><span class="typeNameLink">SpellDefinition</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.spell.<a href="me/ethan/osrs/api/game/magic/spell/SpellLanding.html" title="class in me.ethan.osrs.api.game.magic.spell"><span class="typeNameLink">SpellLanding</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.spell.<a href="me/ethan/osrs/api/game/magic/spell/SpellMetadata.html" title="class in me.ethan.osrs.api.game.magic.spell"><span class="typeNameLink">SpellMetadata</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.spell.<a href="me/ethan/osrs/api/game/magic/spell/SpellMetadataCatalog.html" title="class in me.ethan.osrs.api.game.magic.spell"><span class="typeNameLink">SpellMetadataCatalog</span></a></li>
+<li class="circle">me.ethan.osrs.api.util.<a href="me/ethan/osrs/api/util/Stopwatch.html" title="class in me.ethan.osrs.api.util"><span class="typeNameLink">Stopwatch</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.tab.<a href="me/ethan/osrs/api/game/tab/Tabs.html" title="class in me.ethan.osrs.api.game.tab"><span class="typeNameLink">Tabs</span></a></li>
 <li class="circle">me.ethan.osrs.api.script.<a href="me/ethan/osrs/api/script/TickWait.html" title="class in me.ethan.osrs.api.script"><span class="typeNameLink">TickWait</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.object.<a href="me/ethan/osrs/api/game/scene/object/TileObject.html" title="class in me.ethan.osrs.api.game.scene.object"><span class="typeNameLink">TileObject</span></a>
@@ -368,7 +423,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.game.scene.object.<a href="me/ethan/osrs/api/game/scene/object/WallObject.html" title="class in me.ethan.osrs.api.game.scene.object"><span class="typeNameLink">WallObject</span></a></li>
 </ul>
 </li>
+<li class="circle">me.ethan.osrs.api.game.trade.<a href="me/ethan/osrs/api/game/trade/Trade.html" title="class in me.ethan.osrs.api.game.trade"><span class="typeNameLink">Trade</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.navigation.<a href="me/ethan/osrs/api/event/navigation/TransportCompleted.html" title="class in me.ethan.osrs.api.event.navigation"><span class="typeNameLink">TransportCompleted</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.navigation.<a href="me/ethan/osrs/api/game/navigation/TransportCostPolicy.html" title="class in me.ethan.osrs.api.game.navigation"><span class="typeNameLink">TransportCostPolicy</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.navigation.<a href="me/ethan/osrs/api/game/navigation/TransportCostPolicy.Builder.html" title="class in me.ethan.osrs.api.game.navigation"><span class="typeNameLink">TransportCostPolicy.Builder</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.navigation.<a href="me/ethan/osrs/api/event/navigation/TransportFailed.html" title="class in me.ethan.osrs.api.event.navigation"><span class="typeNameLink">TransportFailed</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.navigation.<a href="me/ethan/osrs/api/event/navigation/TransportStarted.html" title="class in me.ethan.osrs.api.event.navigation"><span class="typeNameLink">TransportStarted</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.variable.<a href="me/ethan/osrs/api/event/variable/VarbitChanged.html" title="class in me.ethan.osrs.api.event.variable"><span class="typeNameLink">VarbitChanged</span></a></li>
@@ -398,7 +456,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.event.widget.<a href="me/ethan/osrs/api/event/widget/WidgetOpened.html" title="class in me.ethan.osrs.api.event.widget"><span class="typeNameLink">WidgetOpened</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.widget.<a href="me/ethan/osrs/api/game/widget/WidgetOption.html" title="class in me.ethan.osrs.api.game.widget"><span class="typeNameLink">WidgetOption</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.widget.<a href="me/ethan/osrs/api/game/widget/Widgets.html" title="class in me.ethan.osrs.api.game.widget"><span class="typeNameLink">Widgets</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.world.<a href="me/ethan/osrs/api/game/world/Wilderness.html" title="class in me.ethan.osrs.api.game.world"><span class="typeNameLink">Wilderness</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.world.<a href="me/ethan/osrs/api/game/world/World.html" title="class in me.ethan.osrs.api.game.world"><span class="typeNameLink">World</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.navigation.route.<a href="me/ethan/osrs/api/game/navigation/route/WorldRoute.html" title="class in me.ethan.osrs.api.game.navigation.route"><span class="typeNameLink">WorldRoute</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.world.<a href="me/ethan/osrs/api/game/world/Worlds.html" title="class in me.ethan.osrs.api.game.world"><span class="typeNameLink">Worlds</span></a> (implements java.lang.<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/AutoCloseable.html?is-external=true" title="class or interface in java.lang" class="externalLink">AutoCloseable</a>)</li>
 </ul>
 </li>
 </ul>
@@ -411,7 +472,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.event.<a href="me/ethan/osrs/api/event/Subscription.html" title="interface in me.ethan.osrs.api.event"><span class="typeNameLink">Subscription</span></a></li>
 </ul>
 </li>
-<li class="circle">me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items"><span class="typeNameLink">ItemContainerView</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.items.container.<a href="me/ethan/osrs/api/game/items/container/ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items.container"><span class="typeNameLink">ItemContainerView</span></a></li>
 <li class="circle">me.ethan.osrs.api.script.<a href="me/ethan/osrs/api/script/RandomEvent.html" title="interface in me.ethan.osrs.api.script"><span class="typeNameLink">RandomEvent</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.navigation.route.<a href="me/ethan/osrs/api/game/navigation/route/RouteStep.html" title="interface in me.ethan.osrs.api.game.navigation.route"><span class="typeNameLink">RouteStep</span></a></li>
 <li class="circle">me.ethan.osrs.api.paint.<a href="me/ethan/osrs/api/paint/ScriptPaint.html" title="interface in me.ethan.osrs.api.paint"><span class="typeNameLink">ScriptPaint</span></a></li>
@@ -432,9 +493,11 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <ul>
 <li class="circle">java.lang.<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Enum.html?is-external=true" title="class or interface in java.lang" class="externalLink"><span class="typeNameLink">Enum</span></a>&lt;E&gt; (implements java.lang.<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Comparable.html?is-external=true" title="class or interface in java.lang" class="externalLink">Comparable</a>&lt;T&gt;, java.io.<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/Serializable.html?is-external=true" title="class or interface in java.io" class="externalLink">Serializable</a>)
 <ul>
+<li class="circle">me.ethan.osrs.api.game.account.<a href="me/ethan/osrs/api/game/account/AccountType.html" title="enum in me.ethan.osrs.api.game.account"><span class="typeNameLink">AccountType</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.action.<a href="me/ethan/osrs/api/game/action/ActionObservationStatus.html" title="enum in me.ethan.osrs.api.game.action"><span class="typeNameLink">ActionObservationStatus</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.interaction.<a href="me/ethan/osrs/api/game/interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction"><span class="typeNameLink">ActionResult</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.actor.<a href="me/ethan/osrs/api/game/scene/actor/ActorType.html" title="enum in me.ethan.osrs.api.game.scene.actor"><span class="typeNameLink">ActorType</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.combat.<a href="me/ethan/osrs/api/game/combat/AttackStyle.html" title="enum in me.ethan.osrs.api.game.combat"><span class="typeNameLink">AttackStyle</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.combat.<a href="me/ethan/osrs/api/game/combat/AttackStyleSlot.html" title="enum in me.ethan.osrs.api.game.combat"><span class="typeNameLink">AttackStyleSlot</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.bank.<a href="me/ethan/osrs/api/game/bank/BankLocation.html" title="enum in me.ethan.osrs.api.game.bank"><span class="typeNameLink">BankLocation</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.chat.<a href="me/ethan/osrs/api/event/chat/ChatMessageSource.html" title="enum in me.ethan.osrs.api.event.chat"><span class="typeNameLink">ChatMessageSource</span></a></li>
@@ -444,9 +507,14 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.game.position.<a href="me/ethan/osrs/api/game/position/Direction.html" title="enum in me.ethan.osrs.api.game.position"><span class="typeNameLink">Direction</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.input.<a href="me/ethan/osrs/api/game/input/EnterInputKind.html" title="enum in me.ethan.osrs.api.game.input"><span class="typeNameLink">EnterInputKind</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.items.jewellery.<a href="me/ethan/osrs/api/game/items/jewellery/EquipmentJewellery.Family.html" title="enum in me.ethan.osrs.api.game.items.jewellery"><span class="typeNameLink">EquipmentJewellery.Family</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.scene.actor.<a href="me/ethan/osrs/api/game/scene/actor/EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor"><span class="typeNameLink">EquipmentSlot</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.scene.actor.appearance.<a href="me/ethan/osrs/api/game/scene/actor/appearance/EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor.appearance"><span class="typeNameLink">EquipmentSlot</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.exchange.<a href="me/ethan/osrs/api/game/exchange/ExchangeOfferRequest.Type.html" title="enum in me.ethan.osrs.api.game.exchange"><span class="typeNameLink">ExchangeOfferRequest.Type</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.exchange.<a href="me/ethan/osrs/api/game/exchange/ExchangeStep.Kind.html" title="enum in me.ethan.osrs.api.game.exchange"><span class="typeNameLink">ExchangeStep.Kind</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.<a href="me/ethan/osrs/api/game/GameCapability.html" title="enum in me.ethan.osrs.api.game"><span class="typeNameLink">GameCapability</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.scene.actor.<a href="me/ethan/osrs/api/game/scene/actor/HeadIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor"><span class="typeNameLink">HeadIcon</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.lifecycle.<a href="me/ethan/osrs/api/game/lifecycle/GameState.html" title="enum in me.ethan.osrs.api.game.lifecycle"><span class="typeNameLink">GameState</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.exchange.<a href="me/ethan/osrs/api/game/exchange/GrandExchangeScreen.html" title="enum in me.ethan.osrs.api.game.exchange"><span class="typeNameLink">GrandExchangeScreen</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.scene.actor.status.<a href="me/ethan/osrs/api/game/scene/actor/status/HeadIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor.status"><span class="typeNameLink">HeadIcon</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.house.<a href="me/ethan/osrs/api/game/house/HouseLocation.html" title="enum in me.ethan.osrs.api.game.house"><span class="typeNameLink">HouseLocation</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.interaction.<a href="me/ethan/osrs/api/event/interaction/InteractionCompletion.html" title="enum in me.ethan.osrs.api.event.interaction"><span class="typeNameLink">InteractionCompletion</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.interaction.<a href="me/ethan/osrs/api/event/interaction/InteractionLifecycle.Stage.html" title="enum in me.ethan.osrs.api.event.interaction"><span class="typeNameLink">InteractionLifecycle.Stage</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.interaction.<a href="me/ethan/osrs/api/event/interaction/InteractionTrace.Direction.html" title="enum in me.ethan.osrs.api.event.interaction"><span class="typeNameLink">InteractionTrace.Direction</span></a></li>
@@ -454,7 +522,11 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.event.interaction.<a href="me/ethan/osrs/api/event/interaction/InteractionTrace.TargetKind.html" title="enum in me.ethan.osrs.api.event.interaction"><span class="typeNameLink">InteractionTrace.TargetKind</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.actor.<a href="me/ethan/osrs/api/game/scene/actor/InteractionType.html" title="enum in me.ethan.osrs.api.game.scene.actor"><span class="typeNameLink">InteractionType</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/ItemBinding.html" title="enum in me.ethan.osrs.api.game.items"><span class="typeNameLink">ItemBinding</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.items.<a href="me/ethan/osrs/api/game/items/ItemContainerId.html" title="enum in me.ethan.osrs.api.game.items"><span class="typeNameLink">ItemContainerId</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.items.container.<a href="me/ethan/osrs/api/game/items/container/ItemContainerId.html" title="enum in me.ethan.osrs.api.game.items.container"><span class="typeNameLink">ItemContainerId</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.lifecycle.<a href="me/ethan/osrs/api/game/lifecycle/LifecycleSituation.html" title="enum in me.ethan.osrs.api.game.lifecycle"><span class="typeNameLink">LifecycleSituation</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.loadout.<a href="me/ethan/osrs/api/game/loadout/LoadoutIssue.Kind.html" title="enum in me.ethan.osrs.api.game.loadout"><span class="typeNameLink">LoadoutIssue.Kind</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.navigation.teleport.<a href="me/ethan/osrs/api/game/navigation/teleport/MinigameTeleport.html" title="enum in me.ethan.osrs.api.game.navigation.teleport"><span class="typeNameLink">MinigameTeleport</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.navigation.teleport.<a href="me/ethan/osrs/api/game/navigation/teleport/MinigameTeleportState.html" title="enum in me.ethan.osrs.api.game.navigation.teleport"><span class="typeNameLink">MinigameTeleportState</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.mouse.<a href="me/ethan/osrs/api/event/mouse/MouseClickPacket.Variant.html" title="enum in me.ethan.osrs.api.event.mouse"><span class="typeNameLink">MouseClickPacket.Variant</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.mouse.<a href="me/ethan/osrs/api/event/mouse/MouseMovementPacket.Encoding.html" title="enum in me.ethan.osrs.api.event.mouse"><span class="typeNameLink">MouseMovementPacket.Encoding</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.mouse.<a href="me/ethan/osrs/api/event/mouse/MouseMovementPacket.Stream.html" title="enum in me.ethan.osrs.api.event.mouse"><span class="typeNameLink">MouseMovementPacket.Stream</span></a></li>
@@ -466,16 +538,21 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.game.production.<a href="me/ethan/osrs/api/game/production/ProductionAmount.html" title="enum in me.ethan.osrs.api.game.production"><span class="typeNameLink">ProductionAmount</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.quest.<a href="me/ethan/osrs/api/game/quest/QuestState.html" title="enum in me.ethan.osrs.api.game.quest"><span class="typeNameLink">QuestState</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.quest.<a href="me/ethan/osrs/api/game/quest/QuestStateStatus.html" title="enum in me.ethan.osrs.api.game.quest"><span class="typeNameLink">QuestStateStatus</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.loadout.<a href="me/ethan/osrs/api/game/loadout/RestockStep.Kind.html" title="enum in me.ethan.osrs.api.game.loadout"><span class="typeNameLink">RestockStep.Kind</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.navigation.route.<a href="me/ethan/osrs/api/game/navigation/route/RouteStepType.html" title="enum in me.ethan.osrs.api.game.navigation.route"><span class="typeNameLink">RouteStepType</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.magic.<a href="me/ethan/osrs/api/game/magic/Rune.html" title="enum in me.ethan.osrs.api.game.magic"><span class="typeNameLink">Rune</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.rune.<a href="me/ethan/osrs/api/game/magic/rune/Rune.html" title="enum in me.ethan.osrs.api.game.magic.rune"><span class="typeNameLink">Rune</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.scene.object.<a href="me/ethan/osrs/api/game/scene/object/SceneObjectType.html" title="enum in me.ethan.osrs.api.game.scene.object"><span class="typeNameLink">SceneObjectType</span></a></li>
 <li class="circle">me.ethan.osrs.api.paint.<a href="me/ethan/osrs/api/paint/ScriptPaintFrame.Kind.html" title="enum in me.ethan.osrs.api.paint"><span class="typeNameLink">ScriptPaintFrame.Kind</span></a></li>
 <li class="circle">me.ethan.osrs.api.script.<a href="me/ethan/osrs/api/script/ScriptState.html" title="enum in me.ethan.osrs.api.script"><span class="typeNameLink">ScriptState</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.skills.<a href="me/ethan/osrs/api/game/skills/Skill.html" title="enum in me.ethan.osrs.api.game.skills"><span class="typeNameLink">Skill</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.scene.actor.status.<a href="me/ethan/osrs/api/game/scene/actor/status/SkullIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor.status"><span class="typeNameLink">SkullIcon</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.magic.<a href="me/ethan/osrs/api/game/magic/Spellbook.html" title="enum in me.ethan.osrs.api.game.magic"><span class="typeNameLink">Spellbook</span></a></li>
-<li class="circle">me.ethan.osrs.api.game.magic.<a href="me/ethan/osrs/api/game/magic/SpellCastFailure.html" title="enum in me.ethan.osrs.api.game.magic"><span class="typeNameLink">SpellCastFailure</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.<a href="me/ethan/osrs/api/game/magic/SpellbookFilter.html" title="enum in me.ethan.osrs.api.game.magic"><span class="typeNameLink">SpellbookFilter</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.spell.<a href="me/ethan/osrs/api/game/magic/spell/SpellCastFailure.html" title="enum in me.ethan.osrs.api.game.magic.spell"><span class="typeNameLink">SpellCastFailure</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.magic.spell.<a href="me/ethan/osrs/api/game/magic/spell/SpellCategory.html" title="enum in me.ethan.osrs.api.game.magic.spell"><span class="typeNameLink">SpellCategory</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.tab.<a href="me/ethan/osrs/api/game/tab/Tab.html" title="enum in me.ethan.osrs.api.game.tab"><span class="typeNameLink">Tab</span></a></li>
 <li class="circle">me.ethan.osrs.api.event.lifecycle.<a href="me/ethan/osrs/api/event/lifecycle/TickSource.html" title="enum in me.ethan.osrs.api.event.lifecycle"><span class="typeNameLink">TickSource</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.trade.<a href="me/ethan/osrs/api/game/trade/TradeScreen.html" title="enum in me.ethan.osrs.api.game.trade"><span class="typeNameLink">TradeScreen</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.navigation.<a href="me/ethan/osrs/api/game/navigation/TransportClass.html" title="enum in me.ethan.osrs.api.game.navigation"><span class="typeNameLink">TransportClass</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.movement.<a href="me/ethan/osrs/api/game/movement/WalkPlanningStatus.html" title="enum in me.ethan.osrs.api.game.movement"><span class="typeNameLink">WalkPlanningStatus</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.movement.<a href="me/ethan/osrs/api/game/movement/WalkResult.html" title="enum in me.ethan.osrs.api.game.movement"><span class="typeNameLink">WalkResult</span></a></li>
@@ -484,7 +561,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="circle">me.ethan.osrs.api.game.widget.<a href="me/ethan/osrs/api/game/widget/WidgetType.html" title="enum in me.ethan.osrs.api.game.widget"><span class="typeNameLink">WidgetType</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.bank.<a href="me/ethan/osrs/api/game/bank/WithdrawAmount.html" title="enum in me.ethan.osrs.api.game.bank"><span class="typeNameLink">WithdrawAmount</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.bank.<a href="me/ethan/osrs/api/game/bank/WithdrawMode.html" title="enum in me.ethan.osrs.api.game.bank"><span class="typeNameLink">WithdrawMode</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.world.<a href="me/ethan/osrs/api/game/world/WorldHopResult.html" title="enum in me.ethan.osrs.api.game.world"><span class="typeNameLink">WorldHopResult</span></a></li>
 <li class="circle">me.ethan.osrs.api.game.<a href="me/ethan/osrs/api/game/WorldMembership.html" title="enum in me.ethan.osrs.api.game"><span class="typeNameLink">WorldMembership</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.world.<a href="me/ethan/osrs/api/game/world/WorldRegion.html" title="enum in me.ethan.osrs.api.game.world"><span class="typeNameLink">WorldRegion</span></a></li>
+<li class="circle">me.ethan.osrs.api.game.world.<a href="me/ethan/osrs/api/game/world/WorldType.html" title="enum in me.ethan.osrs.api.game.world"><span class="typeNameLink">WorldType</span></a></li>
 </ul>
 </li>
 </ul>

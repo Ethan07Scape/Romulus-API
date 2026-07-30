@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -115,11 +110,18 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items">me.ethan.osrs.api.game.items</a></th>
-<td class="colLast">&nbsp;</td>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.container">me.ethan.osrs.api.game.items.container</a></th>
+<td class="colLast">
+<div class="block">Stable item-container views and the facade joining inventory, equipment, bank, and specialized
+ storage.</div>
+</td>
 </tr>
 <tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.navigation">me.ethan.osrs.api.game.navigation</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.item">me.ethan.osrs.api.query.item</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -193,18 +195,18 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tbody>
 </table>
 </li>
-<li class="blockList"><a id="me.ethan.osrs.api.game.items">
+<li class="blockList"><a id="me.ethan.osrs.api.game.items.container">
 <!--   -->
 </a>
 <table class="useSummary">
-<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.bank</a> used by <a href="../items/package-summary.html">me.ethan.osrs.api.game.items</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.bank</a> used by <a href="../items/container/package-summary.html">me.ethan.osrs.api.game.items.container</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Class</th>
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tbody>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/Bank.html#me.ethan.osrs.api.game.items">Bank</a></th>
+<th class="colFirst" scope="row"><a href="class-use/Bank.html#me.ethan.osrs.api.game.items.container">Bank</a></th>
 <td class="colLast">
 <div class="block">Frame-scoped bank view (Ferox / RSPeer <code>Inventory.bank()</code>, Microbot <code>Rs2Bank</code>).</div>
 </td>
@@ -226,6 +228,25 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colFirst" scope="row"><a href="class-use/BankLocation.html#me.ethan.osrs.api.game.navigation">BankLocation</a></th>
 <td class="colLast">
 <div class="block">Fixed full-bank access points known to the global walker.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.query.item">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.bank</a> used by <a href="../../query/item/package-summary.html">me.ethan.osrs.api.query.item</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/BankItem.html#me.ethan.osrs.api.query.item">BankItem</a></th>
+<td class="colLast">
+<div class="block">One bank storage row.</div>
 </td>
 </tr>
 </tbody>

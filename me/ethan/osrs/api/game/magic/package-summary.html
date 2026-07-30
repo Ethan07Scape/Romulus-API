@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -113,39 +108,9 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="RuneRequirement.html" title="class in me.ethan.osrs.api.game.magic">RuneRequirement</a></th>
-<td class="colLast">
-<div class="block">One immutable rune cost.</div>
-</td>
-</tr>
-<tr class="altColor">
 <th class="colFirst" scope="row"><a href="Spell.html" title="class in me.ethan.osrs.api.game.magic">Spell</a></th>
 <td class="colLast">
 <div class="block">Immutable, frame-bound spell discovered from the active spellbook component tree.</div>
-</td>
-</tr>
-<tr class="rowColor">
-<th class="colFirst" scope="row"><a href="SpellCastability.html" title="class in me.ethan.osrs.api.game.magic">SpellCastability</a></th>
-<td class="colLast">
-<div class="block">Complete, same-frame explanation of whether a catalogued spell can be cast.</div>
-</td>
-</tr>
-<tr class="altColor">
-<th class="colFirst" scope="row"><a href="SpellCatalog.html" title="class in me.ethan.osrs.api.game.magic">SpellCatalog</a></th>
-<td class="colLast">
-<div class="block">Fixed-destination teleport spells used by both scripts and webwalking.</div>
-</td>
-</tr>
-<tr class="rowColor">
-<th class="colFirst" scope="row"><a href="SpellDefinition.html" title="class in me.ethan.osrs.api.game.magic">SpellDefinition</a></th>
-<td class="colLast">
-<div class="block">Revision-neutral spell requirements plus optional fixed teleport landing metadata.</div>
-</td>
-</tr>
-<tr class="altColor">
-<th class="colFirst" scope="row"><a href="SpellLanding.html" title="class in me.ethan.osrs.api.game.magic">SpellLanding</a></th>
-<td class="colLast">
-<div class="block">One fixed spell landing, optionally selected by an exact live varbit value.</div>
 </td>
 </tr>
 </tbody>
@@ -160,19 +125,13 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="Rune.html" title="enum in me.ethan.osrs.api.game.magic">Rune</a></th>
-<td class="colLast">
-<div class="block">Rune families, including combination-rune and elemental equipment substitutions.</div>
-</td>
-</tr>
-<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
-<th class="colFirst" scope="row"><a href="SpellCastFailure.html" title="enum in me.ethan.osrs.api.game.magic">SpellCastFailure</a></th>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="SpellbookFilter.html" title="enum in me.ethan.osrs.api.game.magic">SpellbookFilter</a></th>
 <td class="colLast">
-<div class="block">Fail-closed reasons returned by <a href="Magic.html#castability(java.lang.String)"><code>Magic.castability(String)</code></a>.</div>
+<div class="block">Client spellbook filters.</div>
 </td>
 </tr>
 </tbody>

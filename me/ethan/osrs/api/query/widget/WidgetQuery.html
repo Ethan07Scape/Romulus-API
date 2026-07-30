@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -199,59 +194,125 @@ extends <a href="../Query.html" title="class in me.ethan.osrs.api.query">Query</
 </tr>
 <tr id="i2" class="altColor">
 <td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#child(int)">child</a></span>&#8203;(int&nbsp;childId)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#baseActions(java.lang.String...)">baseActions</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>...&nbsp;actions)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i3" class="rowColor">
 <td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#group(int)">group</a></span>&#8203;(int&nbsp;groupId)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#child(int)">child</a></span>&#8203;(int&nbsp;childId)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i4" class="altColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#children(int...)">children</a></span>&#8203;(int...&nbsp;childIds)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i5" class="rowColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#group(int)">group</a></span>&#8203;(int&nbsp;groupId)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i6" class="altColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#groups(int...)">groups</a></span>&#8203;(int...&nbsp;groupIds)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i7" class="rowColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#heights(int...)">heights</a></span>&#8203;(int...&nbsp;heights)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i8" class="altColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#hidden()">hidden</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#includeNested()">includeNested</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Include nested/sub-components (<code>subId &gt;= 0</code>).</div>
 </td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i10" class="altColor">
 <td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#item(int)">item</a></span>&#8203;(int&nbsp;itemId)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i6" class="altColor">
-<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#rendering()">rendering</a></span>()</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr id="i7" class="rowColor">
-<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/stream/Stream.html?is-external=true" title="class or interface in java.util.stream" class="externalLink">Stream</a>&lt;<a href="../../game/widget/Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stream()">stream</a></span>()</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr id="i8" class="altColor">
-<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#text(java.lang.String)">text</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;text)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr id="i9" class="rowColor">
-<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#textContains(java.lang.String)">textContains</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;text)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr id="i10" class="altColor">
-<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#types(me.ethan.osrs.api.game.widget.WidgetType...)">types</a></span>&#8203;(<a href="../../game/widget/WidgetType.html" title="enum in me.ethan.osrs.api.game.widget">WidgetType</a>...&nbsp;types)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
 <tr id="i11" class="rowColor">
 <td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#visible()">visible</a></span>()</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#itemQuantity(int,int)">itemQuantity</a></span>&#8203;(int&nbsp;minimum,
+            int&nbsp;maximum)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i12" class="altColor">
 <td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#items(int...)">items</a></span>&#8203;(int...&nbsp;itemIds)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i13" class="rowColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nested()">nested</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i14" class="altColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#operations(int...)">operations</a></span>&#8203;(int...&nbsp;operations)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i15" class="rowColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#parentIds(int...)">parentIds</a></span>&#8203;(int...&nbsp;parentIds)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i16" class="altColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#rendering()">rendering</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i17" class="rowColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#roots()">roots</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i18" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/stream/Stream.html?is-external=true" title="class or interface in java.util.stream" class="externalLink">Stream</a>&lt;<a href="../../game/widget/Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stream()">stream</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i19" class="rowColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#subIds(int...)">subIds</a></span>&#8203;(int...&nbsp;subIds)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i20" class="altColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#text(java.lang.String)">text</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;text)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i21" class="rowColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#textContains(java.lang.String)">textContains</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;text)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i22" class="altColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#types(me.ethan.osrs.api.game.widget.WidgetType...)">types</a></span>&#8203;(<a href="../../game/widget/WidgetType.html" title="enum in me.ethan.osrs.api.game.widget">WidgetType</a>...&nbsp;types)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i23" class="rowColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#visible()">visible</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i24" class="altColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#where(java.util.function.Predicate)">where</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Predicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Predicate</a>&lt;<a href="../../game/widget/Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&gt;&nbsp;filter)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i25" class="rowColor">
+<td class="colFirst"><code><a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#widths(int...)">widths</a></span>&#8203;(int...&nbsp;widths)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </table>
@@ -323,6 +384,15 @@ extends <a href="../Query.html" title="class in me.ethan.osrs.api.query">Query</
 <pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;group&#8203;(int&nbsp;groupId)</pre>
 </li>
 </ul>
+<a id="groups(int...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>groups</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;groups&#8203;(int...&nbsp;groupIds)</pre>
+</li>
+</ul>
 <a id="child(int)">
 <!--   -->
 </a>
@@ -330,6 +400,33 @@ extends <a href="../Query.html" title="class in me.ethan.osrs.api.query">Query</
 <li class="blockList">
 <h4>child</h4>
 <pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;child&#8203;(int&nbsp;childId)</pre>
+</li>
+</ul>
+<a id="children(int...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>children</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;children&#8203;(int...&nbsp;childIds)</pre>
+</li>
+</ul>
+<a id="subIds(int...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>subIds</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;subIds&#8203;(int...&nbsp;subIds)</pre>
+</li>
+</ul>
+<a id="parentIds(int...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>parentIds</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;parentIds&#8203;(int...&nbsp;parentIds)</pre>
 </li>
 </ul>
 <a id="address(int,int)">
@@ -378,6 +475,24 @@ extends <a href="../Query.html" title="class in me.ethan.osrs.api.query">Query</
 <pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;actions&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;action)</pre>
 </li>
 </ul>
+<a id="baseActions(java.lang.String...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>baseActions</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;baseActions&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>...&nbsp;actions)</pre>
+</li>
+</ul>
+<a id="operations(int...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>operations</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;operations&#8203;(int...&nbsp;operations)</pre>
+</li>
+</ul>
 <a id="item(int)">
 <!--   -->
 </a>
@@ -385,6 +500,43 @@ extends <a href="../Query.html" title="class in me.ethan.osrs.api.query">Query</
 <li class="blockList">
 <h4>item</h4>
 <pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;item&#8203;(int&nbsp;itemId)</pre>
+</li>
+</ul>
+<a id="items(int...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>items</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;items&#8203;(int...&nbsp;itemIds)</pre>
+</li>
+</ul>
+<a id="itemQuantity(int,int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>itemQuantity</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;itemQuantity&#8203;(int&nbsp;minimum,
+                                int&nbsp;maximum)</pre>
+</li>
+</ul>
+<a id="widths(int...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>widths</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;widths&#8203;(int...&nbsp;widths)</pre>
+</li>
+</ul>
+<a id="heights(int...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>heights</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;heights&#8203;(int...&nbsp;heights)</pre>
 </li>
 </ul>
 <a id="visible()">
@@ -403,6 +555,33 @@ extends <a href="../Query.html" title="class in me.ethan.osrs.api.query">Query</
 <li class="blockList">
 <h4>rendering</h4>
 <pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;rendering()</pre>
+</li>
+</ul>
+<a id="hidden()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>hidden</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;hidden()</pre>
+</li>
+</ul>
+<a id="roots()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>roots</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;roots()</pre>
+</li>
+</ul>
+<a id="nested()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>nested</h4>
+<pre class="methodSignature">public&nbsp;<a href="WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a>&nbsp;nested()</pre>
 </li>
 </ul>
 <a id="includeNested()">

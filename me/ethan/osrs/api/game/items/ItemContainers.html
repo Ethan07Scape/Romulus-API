@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":9,"i3":10,"i4":10,"i5":10,"i6":9,"i7":10,"i8":10,"i9":10,"i10":10,"i11":9,"i12":10,"i13":10};
+var data = {"i0":10,"i1":10,"i2":9,"i3":10,"i4":10,"i5":10,"i6":9,"i7":10,"i8":10,"i9":10,"i10":10,"i11":9,"i12":10,"i13":10,"i14":10,"i15":10};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -267,11 +262,25 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </td>
 </tr>
 <tr id="i12" class="altColor">
+<td class="colFirst"><code><a href="inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#lootingBag()">lootingBag</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Looting-bag contents (official container 516).</div>
+</td>
+</tr>
+<tr id="i13" class="rowColor">
+<td class="colFirst"><code><a href="LootingBag.html" title="class in me.ethan.osrs.api.game.items">LootingBag</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#lootingBagHandler()">lootingBagHandler</a></span>()</code></th>
+<td class="colLast">
+<div class="block">RuneMate-style typed looting-bag slot/query handler.</div>
+</td>
+</tr>
+<tr id="i14" class="altColor">
 <td class="colFirst"><code><a href="ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items">ItemContainerView</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#resolve(me.ethan.osrs.api.game.items.ItemContainerId)">resolve</a></span>&#8203;(<a href="ItemContainerId.html" title="enum in me.ethan.osrs.api.game.items">ItemContainerId</a>&nbsp;id)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i13" class="rowColor">
+<tr id="i15" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#toString()">toString</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
@@ -367,6 +376,27 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <h4>equipment</h4>
 <pre class="methodSignature">public&nbsp;<a href="equipment/Equipment.html" title="class in me.ethan.osrs.api.game.items.equipment">Equipment</a>&nbsp;equipment()</pre>
 <div class="block">Worn equipment with worn-pane binding for Rub / Teleport / Remove.</div>
+</li>
+</ul>
+<a id="lootingBag()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>lootingBag</h4>
+<pre class="methodSignature">public&nbsp;<a href="inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a>&nbsp;lootingBag()</pre>
+<div class="block">Looting-bag contents (official container 516). Romulus watches this bounded container by
+ default; unavailable means the client has not published it in this frame.</div>
+</li>
+</ul>
+<a id="lootingBagHandler()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>lootingBagHandler</h4>
+<pre class="methodSignature">public&nbsp;<a href="LootingBag.html" title="class in me.ethan.osrs.api.game.items">LootingBag</a>&nbsp;lootingBagHandler()</pre>
+<div class="block">RuneMate-style typed looting-bag slot/query handler.</div>
 </li>
 </ul>
 <a id="isBankOpen()">

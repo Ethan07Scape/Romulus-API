@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -158,6 +153,13 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a href="#%3Cinit%3E(java.util.List)">Npcs</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;&nbsp;npcs)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
+<tr class="rowColor">
+<th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a href="#%3Cinit%3E(java.util.List,me.ethan.osrs.api.game.Availability,boolean,boolean)">Npcs</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;&nbsp;npcs,
+    <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability,
+    boolean&nbsp;truncated,
+    boolean&nbsp;stringsTruncated)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
 </table>
 </li>
 </ul>
@@ -182,86 +184,113 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i1" class="rowColor">
-<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#byDefinition(int)">byDefinition</a></span>&#8203;(int&nbsp;definitionId)</code></th>
+<td class="colFirst"><code><a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#availability()">availability</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i2" class="altColor">
-<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#byDefinitions(int...)">byDefinitions</a></span>&#8203;(int...&nbsp;definitionIds)</code></th>
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#available()">available</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i3" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#byIndex(int)">byIndex</a></span>&#8203;(int&nbsp;index)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#byDefinition(int)">byDefinition</a></span>&#8203;(int&nbsp;definitionId)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i4" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#byDefinitions(int...)">byDefinitions</a></span>&#8203;(int...&nbsp;definitionIds)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i5" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#byIndex(int)">byIndex</a></span>&#8203;(int&nbsp;index)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i6" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#byName(java.lang.String)">byName</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i7" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#complete()">complete</a></span>()</code></th>
+<td class="colLast">
+<div class="block">True when the complete NPC set and bounded names/actions were captured for this frame.</div>
+</td>
+</tr>
+<tr id="i8" class="altColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#count()">count</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#inArea(me.ethan.osrs.api.game.position.Area)">inArea</a></span>&#8203;(<a href="../position/Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;area)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i10" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#inCombat()">inCombat</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i11" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#matching(java.util.function.Predicate)">matching</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Predicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Predicate</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;&nbsp;predicate)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i9" class="rowColor">
+<tr id="i12" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#named(java.lang.String)">named</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i10" class="altColor">
+<tr id="i13" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nearest(me.ethan.osrs.api.game.position.Position)">nearest</a></span>&#8203;(<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;from)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i11" class="rowColor">
+<tr id="i14" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nearest(me.ethan.osrs.api.game.position.Position,java.util.function.Predicate)">nearest</a></span>&#8203;(<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;from,
        <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Predicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Predicate</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;&nbsp;predicate)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i12" class="altColor">
+<tr id="i15" class="rowColor">
 <td class="colFirst"><code><a href="../../query/actor/NpcQuery.html" title="class in me.ethan.osrs.api.query.actor">NpcQuery</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#query()">query</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i13" class="rowColor">
+<tr id="i16" class="altColor">
 <td class="colFirst"><code><a href="../../query/actor/NpcQuery.html" title="class in me.ethan.osrs.api.query.actor">NpcQuery</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#query(me.ethan.osrs.api.game.GameFrame)">query</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
 <td class="colLast">
 <div class="block">Query with same-frame local origin/collision for <code>.reachable()</code> / <code>.sortByDistance()</code>.</div>
 </td>
 </tr>
-<tr id="i14" class="altColor">
+<tr id="i17" class="rowColor">
 <td class="colFirst"><code><a href="../../query/actor/NpcQuery.html" title="class in me.ethan.osrs.api.query.actor">NpcQuery</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#query(me.ethan.osrs.api.query.QueryScope)">query</a></span>&#8203;(<a href="../../query/QueryScope.html" title="class in me.ethan.osrs.api.query">QueryScope</a>&nbsp;scope)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i15" class="rowColor">
+<tr id="i18" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/stream/Stream.html?is-external=true" title="class or interface in java.util.stream" class="externalLink">Stream</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stream()">stream</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i16" class="altColor">
+<tr id="i19" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stringsTruncated()">stringsTruncated</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i20" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#targeting(me.ethan.osrs.api.game.scene.actor.Actor)">targeting</a></span>&#8203;(<a href="actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;actor)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i21" class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#truncated()">truncated</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </table>
@@ -291,10 +320,22 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <a id="&lt;init&gt;(java.util.List)">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>Npcs</h4>
 <pre>public&nbsp;Npcs&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;&nbsp;npcs)</pre>
+</li>
+</ul>
+<a id="&lt;init&gt;(java.util.List,me.ethan.osrs.api.game.Availability,boolean,boolean)">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>Npcs</h4>
+<pre>public&nbsp;Npcs&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;&nbsp;npcs,
+            <a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability,
+            boolean&nbsp;truncated,
+            boolean&nbsp;stringsTruncated)</pre>
 </li>
 </ul>
 </li>
@@ -307,6 +348,53 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <!--   -->
 </a>
 <h3>Method Detail</h3>
+<a id="availability()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>availability</h4>
+<pre class="methodSignature">public&nbsp;<a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability()</pre>
+</li>
+</ul>
+<a id="available()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>available</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;available()</pre>
+</li>
+</ul>
+<a id="truncated()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>truncated</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;truncated()</pre>
+</li>
+</ul>
+<a id="stringsTruncated()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>stringsTruncated</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;stringsTruncated()</pre>
+</li>
+</ul>
+<a id="complete()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>complete</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;complete()</pre>
+<div class="block">True when the complete NPC set and bounded names/actions were captured for this frame.
+ Positive matches remain usable when false, but absence or name/action mismatch is inconclusive.</div>
+</li>
+</ul>
 <a id="all()">
 <!--   -->
 </a>

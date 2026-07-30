@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -130,69 +125,89 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onBoostedLevelChanged(java.util.function.Consumer)">onBoostedLevelChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../skill/BoostedLevelChanged.html" title="class in me.ethan.osrs.api.event.skill">BoostedLevelChanged</a>&gt;&nbsp;subscriber)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onActorAnimationChanged(java.util.function.Consumer)">onActorAnimationChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../actor/ActorAnimationChanged.html" title="class in me.ethan.osrs.api.event.actor">ActorAnimationChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onActorDied(java.util.function.Consumer)">onActorDied</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../actor/ActorDied.html" title="class in me.ethan.osrs.api.event.actor">ActorDied</a>&gt;&nbsp;subscriber)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onActorTargetChanged(java.util.function.Consumer)">onActorTargetChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../actor/ActorTargetChanged.html" title="class in me.ethan.osrs.api.event.actor">ActorTargetChanged</a>&gt;&nbsp;subscriber)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onBoostedLevelChanged(java.util.function.Consumer)">onBoostedLevelChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../skill/BoostedLevelChanged.html" title="class in me.ethan.osrs.api.event.skill">BoostedLevelChanged</a>&gt;&nbsp;subscriber)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onChatMessage(java.util.function.Consumer)">onChatMessage</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../chat/ChatMessage.html" title="class in me.ethan.osrs.api.event.chat">ChatMessage</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Subscribes to newly observed chat messages (Devious <code>ChatMessage</code> shape).</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onClientTick(java.util.function.Consumer)">onClientTick</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../lifecycle/ClientTick.html" title="class in me.ethan.osrs.api.event.lifecycle">ClientTick</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onDestinationReached(java.util.function.Consumer)">onDestinationReached</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../navigation/DestinationReached.html" title="class in me.ethan.osrs.api.event.navigation">DestinationReached</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onDialogueChanged(java.util.function.Consumer)">onDialogueChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../dialogue/DialogueChanged.html" title="class in me.ethan.osrs.api.event.dialogue">DialogueChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onDialogueClosed(java.util.function.Consumer)">onDialogueClosed</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../dialogue/DialogueClosed.html" title="class in me.ethan.osrs.api.event.dialogue">DialogueClosed</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onDialogueOpened(java.util.function.Consumer)">onDialogueOpened</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../dialogue/DialogueOpened.html" title="class in me.ethan.osrs.api.event.dialogue">DialogueOpened</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onDoorDetected(java.util.function.Consumer)">onDoorDetected</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../navigation/DoorDetected.html" title="class in me.ethan.osrs.api.event.navigation">DoorDetected</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onDoorFailed(java.util.function.Consumer)">onDoorFailed</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../navigation/DoorFailed.html" title="class in me.ethan.osrs.api.event.navigation">DoorFailed</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onDoorInteractionStarted(java.util.function.Consumer)">onDoorInteractionStarted</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../navigation/DoorInteractionStarted.html" title="class in me.ethan.osrs.api.event.navigation">DoorInteractionStarted</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onDoorOpened(java.util.function.Consumer)">onDoorOpened</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../navigation/DoorOpened.html" title="class in me.ethan.osrs.api.event.navigation">DoorOpened</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onExperienceChanged(java.util.function.Consumer)">onExperienceChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../skill/ExperienceChanged.html" title="class in me.ethan.osrs.api.event.skill">ExperienceChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onFrame(java.util.function.Consumer)">onFrame</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../lifecycle/RenderFrame.html" title="class in me.ethan.osrs.api.event.lifecycle">RenderFrame</a>&gt;&nbsp;subscriber)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onGameStateChanged(java.util.function.Consumer)">onGameStateChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../lifecycle/GameStateChanged.html" title="class in me.ethan.osrs.api.event.lifecycle">GameStateChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
@@ -222,223 +237,228 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onHitsplatApplied(java.util.function.Consumer)">onHitsplatApplied</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../actor/HitsplatApplied.html" title="class in me.ethan.osrs.api.event.actor">HitsplatApplied</a>&gt;&nbsp;subscriber)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onInteractionLifecycle(java.util.function.Consumer)">onInteractionLifecycle</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../interaction/InteractionLifecycle.html" title="class in me.ethan.osrs.api.event.interaction">InteractionLifecycle</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Subscribes to Java composition, native enqueue, and native completion of interactions.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onInventoryChanged(java.util.function.Consumer)">onInventoryChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../inventory/InventoryChanged.html" title="class in me.ethan.osrs.api.event.inventory">InventoryChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Subscribes once for each coherent inventory snapshot that differs from the previous one.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onItemAdded(java.util.function.Consumer)">onItemAdded</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../inventory/ItemAdded.html" title="class in me.ethan.osrs.api.event.inventory">ItemAdded</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onItemQuantityChanged(java.util.function.Consumer)">onItemQuantityChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../inventory/ItemQuantityChanged.html" title="class in me.ethan.osrs.api.event.inventory">ItemQuantityChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onItemRemoved(java.util.function.Consumer)">onItemRemoved</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../inventory/ItemRemoved.html" title="class in me.ethan.osrs.api.event.inventory">ItemRemoved</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onLevelUp(java.util.function.Consumer)">onLevelUp</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../skill/LevelUp.html" title="class in me.ethan.osrs.api.event.skill">LevelUp</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Subscribes only to positive real/base-level transitions.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onMouseClick(java.util.function.Consumer)">onMouseClick</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../mouse/MouseClickPacket.html" title="class in me.ethan.osrs.api.event.mouse">MouseClickPacket</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Subscribes once per logical click using the V2 native click boundary.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onMouseClickPacket(java.util.function.Consumer)">onMouseClickPacket</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../mouse/MouseClickPacket.html" title="class in me.ethan.osrs.api.event.mouse">MouseClickPacket</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Subscribes to both V2 native and V1 standard click packets.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onMouseMoved(java.util.function.Consumer)">onMouseMoved</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../mouse/MouseMovementPacket.html" title="class in me.ethan.osrs.api.event.mouse">MouseMovementPacket</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Subscribes to decoded native mouse recorder packets.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onMouseMovementPacket(java.util.function.Consumer)">onMouseMovementPacket</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../mouse/MouseMovementPacket.html" title="class in me.ethan.osrs.api.event.mouse">MouseMovementPacket</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Subscribes to both native mouse recorder streams.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onMovementChanged(java.util.function.Consumer)">onMovementChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../movement/MovementChanged.html" title="class in me.ethan.osrs.api.event.movement">MovementChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onPacketSent(java.util.function.Consumer)">onPacketSent</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../packet/PacketSent.html" title="class in me.ethan.osrs.api.event.packet">PacketSent</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Subscribes to every captured outbound packet, including revision-unknown opcodes.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onPrayerActivated(java.util.function.Consumer)">onPrayerActivated</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../prayer/PrayerActivated.html" title="class in me.ethan.osrs.api.event.prayer">PrayerActivated</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onPrayerDeactivated(java.util.function.Consumer)">onPrayerDeactivated</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../prayer/PrayerDeactivated.html" title="class in me.ethan.osrs.api.event.prayer">PrayerDeactivated</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onPrayerPointsChanged(java.util.function.Consumer)">onPrayerPointsChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../prayer/PrayerPointsChanged.html" title="class in me.ethan.osrs.api.event.prayer">PrayerPointsChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onProjectileDespawned(java.util.function.Consumer)">onProjectileDespawned</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../scene/ProjectileDespawned.html" title="class in me.ethan.osrs.api.event.scene">ProjectileDespawned</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onProjectileSpawned(java.util.function.Consumer)">onProjectileSpawned</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../scene/ProjectileSpawned.html" title="class in me.ethan.osrs.api.event.scene">ProjectileSpawned</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onQuickPrayerSelectionChanged(java.util.function.Consumer)">onQuickPrayerSelectionChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../prayer/QuickPrayerSelectionChanged.html" title="class in me.ethan.osrs.api.event.prayer">QuickPrayerSelectionChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onQuickPrayerStateChanged(java.util.function.Consumer)">onQuickPrayerStateChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../prayer/QuickPrayerStateChanged.html" title="class in me.ethan.osrs.api.event.prayer">QuickPrayerStateChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onRoutePlanned(java.util.function.Consumer)">onRoutePlanned</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../navigation/RoutePlanned.html" title="class in me.ethan.osrs.api.event.navigation">RoutePlanned</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onRunStateChanged(java.util.function.Consumer)">onRunStateChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../movement/RunStateChanged.html" title="class in me.ethan.osrs.api.event.movement">RunStateChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onSceneObjectChanged(java.util.function.Consumer)">onSceneObjectChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../scene/SceneObjectChanged.html" title="class in me.ethan.osrs.api.event.scene">SceneObjectChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onSceneObjectDespawned(java.util.function.Consumer)">onSceneObjectDespawned</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../scene/SceneObjectDespawned.html" title="class in me.ethan.osrs.api.event.scene">SceneObjectDespawned</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onSceneObjectSpawned(java.util.function.Consumer)">onSceneObjectSpawned</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../scene/SceneObjectSpawned.html" title="class in me.ethan.osrs.api.event.scene">SceneObjectSpawned</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onSkillLevelChanged(java.util.function.Consumer)">onSkillLevelChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../skill/SkillLevelChanged.html" title="class in me.ethan.osrs.api.event.skill">SkillLevelChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Subscribes to every real/base-level transition, including downward correction.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onTick(java.util.function.Consumer)">onTick</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../lifecycle/GameTick.html" title="class in me.ethan.osrs.api.event.lifecycle">GameTick</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Convenience subscription matching the conventional client <code>onTick</code> hook.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onTransportCompleted(java.util.function.Consumer)">onTransportCompleted</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../navigation/TransportCompleted.html" title="class in me.ethan.osrs.api.event.navigation">TransportCompleted</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onTransportFailed(java.util.function.Consumer)">onTransportFailed</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../navigation/TransportFailed.html" title="class in me.ethan.osrs.api.event.navigation">TransportFailed</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onTransportStarted(java.util.function.Consumer)">onTransportStarted</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../navigation/TransportStarted.html" title="class in me.ethan.osrs.api.event.navigation">TransportStarted</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onVarbitChanged(java.util.function.Consumer)">onVarbitChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../variable/VarbitChanged.html" title="class in me.ethan.osrs.api.event.variable">VarbitChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Subscribes to exact varbit changes derived from the revision definition index.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onVarpChanged(java.util.function.Consumer)">onVarpChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../variable/VarpChanged.html" title="class in me.ethan.osrs.api.event.variable">VarpChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">
 <div class="block">Subscribes to every changed backing varplayer observed after packet processing.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onWaypointSubmitted(java.util.function.Consumer)">onWaypointSubmitted</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../navigation/WaypointSubmitted.html" title="class in me.ethan.osrs.api.event.navigation">WaypointSubmitted</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onWebWalkStateChanged(java.util.function.Consumer)">onWebWalkStateChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../navigation/WebWalkStateChanged.html" title="class in me.ethan.osrs.api.event.navigation">WebWalkStateChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onWidgetChanged(java.util.function.Consumer)">onWidgetChanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../widget/WidgetChanged.html" title="class in me.ethan.osrs.api.event.widget">WidgetChanged</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onWidgetClosed(java.util.function.Consumer)">onWidgetClosed</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../widget/WidgetClosed.html" title="class in me.ethan.osrs.api.event.widget">WidgetClosed</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#onWidgetOpened(java.util.function.Consumer)">onWidgetOpened</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super <a href="../widget/WidgetOpened.html" title="class in me.ethan.osrs.api.event.widget">WidgetOpened</a>&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#register(java.lang.Object)">register</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true" title="class or interface in java.lang" class="externalLink">Object</a>&nbsp;listener)</code></th>
 <td class="colLast">
 <div class="block">Registers every <a href="../Subscribe.html" title="annotation in me.ethan.osrs.api.event"><code>Subscribe</code></a>-annotated one-argument method on a listener object.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code>&lt;T&gt;&nbsp;<a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#subscribe(java.lang.Class,int,java.util.function.Consumer)">subscribe</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html?is-external=true" title="class or interface in java.lang" class="externalLink">Class</a>&lt;T&gt;&nbsp;eventType,
          int&nbsp;priority,
          <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super T&gt;&nbsp;subscriber)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>&lt;T&gt;&nbsp;<a href="../Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">EventBus.</span><code><span class="memberNameLink"><a href="../EventBus.html#subscribe(java.lang.Class,java.util.function.Consumer)">subscribe</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html?is-external=true" title="class or interface in java.lang" class="externalLink">Class</a>&lt;T&gt;&nbsp;eventType,
          <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Consumer.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Consumer</a>&lt;? super T&gt;&nbsp;subscriber)</code></th>

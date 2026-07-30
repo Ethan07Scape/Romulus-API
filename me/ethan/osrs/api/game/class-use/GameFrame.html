@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -147,19 +142,35 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.account">me.ethan.osrs.api.game.account</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.action">me.ethan.osrs.api.game.action</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.bank">me.ethan.osrs.api.game.bank</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.combat">me.ethan.osrs.api.game.combat</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.definition">me.ethan.osrs.api.game.definition</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.deposit">me.ethan.osrs.api.game.deposit</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.exchange">me.ethan.osrs.api.game.exchange</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.house">me.ethan.osrs.api.game.house</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
@@ -167,16 +178,29 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items">me.ethan.osrs.api.game.items</a></th>
-<td class="colLast">&nbsp;</td>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.container">me.ethan.osrs.api.game.items.container</a></th>
+<td class="colLast">
+<div class="block">Stable item-container views and the facade joining inventory, equipment, bank, and specialized
+ storage.</div>
+</td>
 </tr>
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.equipment">me.ethan.osrs.api.game.items.equipment</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic">me.ethan.osrs.api.game.magic</a></th>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.lifecycle">me.ethan.osrs.api.game.lifecycle</a></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.loadout">me.ethan.osrs.api.game.loadout</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic.rune">me.ethan.osrs.api.game.magic.rune</a></th>
+<td class="colLast">
+<div class="block">Rune identities, requirements, and rune-pouch state.</div>
+</td>
 </tr>
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.movement">me.ethan.osrs.api.game.movement</a></th>
@@ -187,8 +211,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.prayer">me.ethan.osrs.api.game.prayer</a></th>
-<td class="colLast">&nbsp;</td>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.navigation.teleport">me.ethan.osrs.api.game.navigation.teleport</a></th>
+<td class="colLast">
+<div class="block">Public minigame-teleport state and control.</div>
+</td>
 </tr>
 <tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.production">me.ethan.osrs.api.game.production</a></th>
@@ -215,10 +241,22 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.tab">me.ethan.osrs.api.game.tab</a></th>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.shop">me.ethan.osrs.api.game.shop</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.tab">me.ethan.osrs.api.game.tab</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.trade">me.ethan.osrs.api.game.trade</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.world">me.ethan.osrs.api.game.world</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query">me.ethan.osrs.api.query</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -463,15 +501,20 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code><a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">GameTick.</span><code><span class="memberNameLink"><a href="../../event/lifecycle/GameTick.html#frame()">frame</a></span>()</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">GameStateChanged.</span><code><span class="memberNameLink"><a href="../../event/lifecycle/GameStateChanged.html#frame()">frame</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">RenderFrame.</span><code><span class="memberNameLink"><a href="../../event/lifecycle/RenderFrame.html#frame()">frame</a></span>()</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">GameTick.</span><code><span class="memberNameLink"><a href="../../event/lifecycle/GameTick.html#frame()">frame</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<td class="colFirst"><code><a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RenderFrame.</span><code><span class="memberNameLink"><a href="../../event/lifecycle/RenderFrame.html#frame()">frame</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">GameFrameChanged.</span><code><span class="memberNameLink"><a href="../../event/lifecycle/GameFrameChanged.html#previous()">previous</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
@@ -497,13 +540,19 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../event/lifecycle/GameStateChanged.html#%3Cinit%3E(me.ethan.osrs.api.game.lifecycle.GameState,me.ethan.osrs.api.game.lifecycle.GameState,me.ethan.osrs.api.game.GameFrame)">GameStateChanged</a></span>&#8203;(<a href="../lifecycle/GameState.html" title="enum in me.ethan.osrs.api.game.lifecycle">GameState</a>&nbsp;previous,
+                <a href="../lifecycle/GameState.html" title="enum in me.ethan.osrs.api.game.lifecycle">GameState</a>&nbsp;current,
+                <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../event/lifecycle/GameTick.html#%3Cinit%3E(long,long,me.ethan.osrs.api.game.GameFrame,me.ethan.osrs.api.event.lifecycle.TickSource)">GameTick</a></span>&#8203;(long&nbsp;tick,
         long&nbsp;nanoTime,
         <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame,
         <a href="../../event/lifecycle/TickSource.html" title="enum in me.ethan.osrs.api.event.lifecycle">TickSource</a>&nbsp;source)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../event/lifecycle/RenderFrame.html#%3Cinit%3E(long,long,me.ethan.osrs.api.game.GameFrame)">RenderFrame</a></span>&#8203;(long&nbsp;sequence,
            long&nbsp;nanoTime,
            <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
@@ -944,6 +993,28 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </section>
 </li>
 <li class="blockList">
+<section><a id="me.ethan.osrs.api.game.account">
+<!--   -->
+</a>
+<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../account/package-summary.html">me.ethan.osrs.api.game.account</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../account/package-summary.html">me.ethan.osrs.api.game.account</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code>static <a href="../account/AccountInfo.html" title="class in me.ethan.osrs.api.game.account">AccountInfo</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">AccountInfo.</span><code><span class="memberNameLink"><a href="../account/AccountInfo.html#from(me.ethan.osrs.api.game.GameFrame)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
 <section><a id="me.ethan.osrs.api.game.action">
 <!--   -->
 </a>
@@ -977,6 +1048,16 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
      <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Predicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Predicate</a>&lt;? super <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;&nbsp;effect,
      int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="../action/ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../action/ActionHandle.html#until(java.lang.String,java.util.function.Predicate,int,java.time.Duration)">until</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;expectation,
+     <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Predicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Predicate</a>&lt;? super <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;&nbsp;effect,
+     int&nbsp;timeoutTicks,
+     <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/Duration.html?is-external=true" title="class or interface in java.time" class="externalLink">Duration</a>&nbsp;wallTimeout)</code></th>
+<td class="colLast">
+<div class="block">Observes an effect until either the game-tick budget or wall-clock safety ceiling elapses.</div>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1040,9 +1121,22 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
+<td class="colFirst"><code>static <a href="../combat/Cannon.html" title="class in me.ethan.osrs.api.game.combat">Cannon</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Cannon.</span><code><span class="memberNameLink"><a href="../combat/Cannon.html#from(me.ethan.osrs.api.game.GameFrame)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <td class="colFirst"><code>static <a href="../combat/Combat.html" title="class in me.ethan.osrs.api.game.combat">Combat</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../combat/Combat.html#from(me.ethan.osrs.api.game.GameFrame)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>static <a href="../combat/Combat.html" title="class in me.ethan.osrs.api.game.combat">Combat</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../combat/Combat.html#from(me.ethan.osrs.api.game.GameFrame,java.util.function.IntFunction)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame,
+    <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/IntFunction.html?is-external=true" title="class or interface in java.util.function" class="externalLink">IntFunction</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt;&nbsp;itemNames)</code></th>
+<td class="colLast">
+<div class="block">Creates combat state with an optional revision-definition name resolver.</div>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1105,6 +1199,76 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </section>
 </li>
 <li class="blockList">
+<section><a id="me.ethan.osrs.api.game.deposit">
+<!--   -->
+</a>
+<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../deposit/package-summary.html">me.ethan.osrs.api.game.deposit</a></h3>
+<table class="useSummary">
+<caption><span>Constructors in <a href="../deposit/package-summary.html">me.ethan.osrs.api.game.deposit</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Constructor</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../deposit/DepositBox.html#%3Cinit%3E(me.ethan.osrs.api.game.GameFrame,me.ethan.osrs.api.game.input.EnterInput)">DepositBox</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame,
+          <a href="../input/EnterInput.html" title="class in me.ethan.osrs.api.game.input">EnterInput</a>&nbsp;input)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.exchange">
+<!--   -->
+</a>
+<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../exchange/package-summary.html">me.ethan.osrs.api.game.exchange</a></h3>
+<table class="useSummary">
+<caption><span>Constructors in <a href="../exchange/package-summary.html">me.ethan.osrs.api.game.exchange</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Constructor</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../exchange/GrandExchange.html#%3Cinit%3E(me.ethan.osrs.api.game.GameFrame,me.ethan.osrs.api.game.input.EnterInput)">GrandExchange</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame,
+             <a href="../input/EnterInput.html" title="class in me.ethan.osrs.api.game.input">EnterInput</a>&nbsp;input)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../exchange/GrandExchange.html#%3Cinit%3E(me.ethan.osrs.api.game.GameFrame,me.ethan.osrs.api.game.input.EnterInput,java.util.function.IntUnaryOperator)">GrandExchange</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame,
+             <a href="../input/EnterInput.html" title="class in me.ethan.osrs.api.game.input">EnterInput</a>&nbsp;input,
+             <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/IntUnaryOperator.html?is-external=true" title="class or interface in java.util.function" class="externalLink">IntUnaryOperator</a>&nbsp;canonicalizer)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.house">
+<!--   -->
+</a>
+<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../house/package-summary.html">me.ethan.osrs.api.game.house</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../house/package-summary.html">me.ethan.osrs.api.game.house</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code>static <a href="../house/House.html" title="class in me.ethan.osrs.api.game.house">House</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">House.</span><code><span class="memberNameLink"><a href="../house/House.html#from(me.ethan.osrs.api.game.GameFrame)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
 <section><a id="me.ethan.osrs.api.game.input">
 <!--   -->
 </a>
@@ -1122,17 +1286,24 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
           <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;me.ethan.osrs.input.Keystroke&gt;,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
+<tr class="rowColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../input/EnterInput.html#%3Cinit%3E(java.util.function.Supplier,me.ethan.osrs.api.game.action.Actions,java.util.function.Function,me.ethan.osrs.api.event.EventBus)">EnterInput</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;&nbsp;frames,
+          <a href="../action/Actions.html" title="class in me.ethan.osrs.api.game.action">Actions</a>&nbsp;actions,
+          <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;me.ethan.osrs.input.Keystroke&gt;,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher,
+          <a href="../../event/EventBus.html" title="class in me.ethan.osrs.api.event">EventBus</a>&nbsp;events)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
 </tbody>
 </table>
 </section>
 </li>
 <li class="blockList">
-<section><a id="me.ethan.osrs.api.game.items">
+<section><a id="me.ethan.osrs.api.game.items.container">
 <!--   -->
 </a>
-<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../items/package-summary.html">me.ethan.osrs.api.game.items</a></h3>
+<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../items/container/package-summary.html">me.ethan.osrs.api.game.items.container</a></h3>
 <table class="useSummary">
-<caption><span>Methods in <a href="../items/package-summary.html">me.ethan.osrs.api.game.items</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Methods in <a href="../items/container/package-summary.html">me.ethan.osrs.api.game.items.container</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
 <th class="colSecond" scope="col">Method</th>
@@ -1140,21 +1311,21 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
-<td class="colFirst"><code>static <a href="../items/ItemContainers.html" title="class in me.ethan.osrs.api.game.items">ItemContainers</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../items/ItemContainers.html#from(me.ethan.osrs.api.game.GameFrame)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
+<td class="colFirst"><code>static <a href="../items/container/ItemContainers.html" title="class in me.ethan.osrs.api.game.items.container">ItemContainers</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../items/container/ItemContainers.html#from(me.ethan.osrs.api.game.GameFrame)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
 </table>
 <table class="useSummary">
-<caption><span>Constructors in <a href="../items/package-summary.html">me.ethan.osrs.api.game.items</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Constructors in <a href="../items/container/package-summary.html">me.ethan.osrs.api.game.items.container</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Constructor</th>
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tbody>
 <tr class="altColor">
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../items/ItemContainers.html#%3Cinit%3E(me.ethan.osrs.api.game.GameFrame)">ItemContainers</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../items/container/ItemContainers.html#%3Cinit%3E(me.ethan.osrs.api.game.GameFrame)">ItemContainers</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -1181,25 +1352,95 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Frame-scoped equipment: prefers native container 94 (ring/ammo included), else appearance.</div>
 </td>
 </tr>
+<tr class="rowColor">
+<td class="colFirst"><code>static <a href="../items/equipment/Quiver.html" title="class in me.ethan.osrs.api.game.items.equipment">Quiver</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Quiver.</span><code><span class="memberNameLink"><a href="../items/equipment/Quiver.html#from(me.ethan.osrs.api.game.GameFrame)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>static <a href="../items/equipment/Quiver.html" title="class in me.ethan.osrs.api.game.items.equipment">Quiver</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Quiver.</span><code><span class="memberNameLink"><a href="../items/equipment/Quiver.html#from(me.ethan.osrs.api.game.GameFrame,java.util.function.IntFunction)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame,
+    <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/IntFunction.html?is-external=true" title="class or interface in java.util.function" class="externalLink">IntFunction</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt;&nbsp;itemNames)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
 </tbody>
 </table>
 </section>
 </li>
 <li class="blockList">
-<section><a id="me.ethan.osrs.api.game.magic">
+<section><a id="me.ethan.osrs.api.game.lifecycle">
 <!--   -->
 </a>
-<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../magic/package-summary.html">me.ethan.osrs.api.game.magic</a></h3>
+<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../lifecycle/package-summary.html">me.ethan.osrs.api.game.lifecycle</a></h3>
 <table class="useSummary">
-<caption><span>Constructor parameters in <a href="../magic/package-summary.html">me.ethan.osrs.api.game.magic</a> with type arguments of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Methods in <a href="../lifecycle/package-summary.html">me.ethan.osrs.api.game.lifecycle</a> that return types with arguments of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ClientLifecycle.</span><code><span class="memberNameLink"><a href="../lifecycle/ClientLifecycle.html#frame()">frame</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
+<caption><span>Methods in <a href="../lifecycle/package-summary.html">me.ethan.osrs.api.game.lifecycle</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code>static <a href="../lifecycle/ClientLifecycle.html" title="class in me.ethan.osrs.api.game.lifecycle">ClientLifecycle</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ClientLifecycle.</span><code><span class="memberNameLink"><a href="../lifecycle/ClientLifecycle.html#from(me.ethan.osrs.api.game.GameFrame)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.loadout">
+<!--   -->
+</a>
+<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../loadout/package-summary.html">me.ethan.osrs.api.game.loadout</a></h3>
+<table class="useSummary">
+<caption><span>Constructor parameters in <a href="../loadout/package-summary.html">me.ethan.osrs.api.game.loadout</a> with type arguments of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Constructor</th>
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tbody>
 <tr class="altColor">
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../magic/Magic.html#%3Cinit%3E(java.util.function.Supplier,me.ethan.osrs.internal.interaction.actor.ActorInteractions)">Magic</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;&nbsp;frames,
-     me.ethan.osrs.internal.interaction.actor.ActorInteractions&nbsp;actorInteractions)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../loadout/Restocking.html#%3Cinit%3E(java.util.function.Supplier,me.ethan.osrs.api.game.Definitions)">Restocking</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;&nbsp;frames,
+          <a href="../Definitions.html" title="class in me.ethan.osrs.api.game">Definitions</a>&nbsp;definitions)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.magic.rune">
+<!--   -->
+</a>
+<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../magic/rune/package-summary.html">me.ethan.osrs.api.game.magic.rune</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../magic/rune/package-summary.html">me.ethan.osrs.api.game.magic.rune</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code>static <a href="../magic/rune/RunePouch.html" title="class in me.ethan.osrs.api.game.magic.rune">RunePouch</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouch.</span><code><span class="memberNameLink"><a href="../magic/rune/RunePouch.html#from(me.ethan.osrs.api.game.GameFrame)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -1262,21 +1503,20 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </section>
 </li>
 <li class="blockList">
-<section><a id="me.ethan.osrs.api.game.prayer">
+<section><a id="me.ethan.osrs.api.game.navigation.teleport">
 <!--   -->
 </a>
-<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../prayer/package-summary.html">me.ethan.osrs.api.game.prayer</a></h3>
+<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../navigation/teleport/package-summary.html">me.ethan.osrs.api.game.navigation.teleport</a></h3>
 <table class="useSummary">
-<caption><span>Constructor parameters in <a href="../prayer/package-summary.html">me.ethan.osrs.api.game.prayer</a> with type arguments of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Constructor parameters in <a href="../navigation/teleport/package-summary.html">me.ethan.osrs.api.game.navigation.teleport</a> with type arguments of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Constructor</th>
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tbody>
 <tr class="altColor">
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../prayer/Prayers.html#%3Cinit%3E(java.util.function.Supplier,java.util.function.Supplier,me.ethan.osrs.internal.interaction.prayer.PrayerActionDispatcher)">Prayers</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;&nbsp;frames,
-       <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt;&nbsp;revisions,
-       me.ethan.osrs.internal.interaction.prayer.PrayerActionDispatcher&nbsp;dispatcher)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../navigation/teleport/MinigameTeleports.html#%3Cinit%3E(java.util.function.Supplier,me.ethan.osrs.api.game.tab.Tabs)">MinigameTeleports</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;&nbsp;frames,
+                 <a href="../tab/Tabs.html" title="class in me.ethan.osrs.api.game.tab">Tabs</a>&nbsp;tabs)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -1429,6 +1669,27 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </section>
 </li>
 <li class="blockList">
+<section><a id="me.ethan.osrs.api.game.shop">
+<!--   -->
+</a>
+<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../shop/package-summary.html">me.ethan.osrs.api.game.shop</a></h3>
+<table class="useSummary">
+<caption><span>Constructors in <a href="../shop/package-summary.html">me.ethan.osrs.api.game.shop</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Constructor</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../shop/Shop.html#%3Cinit%3E(me.ethan.osrs.api.game.GameFrame,me.ethan.osrs.api.game.input.EnterInput)">Shop</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame,
+    <a href="../input/EnterInput.html" title="class in me.ethan.osrs.api.game.input">EnterInput</a>&nbsp;input)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
 <section><a id="me.ethan.osrs.api.game.tab">
 <!--   -->
 </a>
@@ -1442,6 +1703,64 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../tab/Tabs.html#%3Cinit%3E(java.util.function.Supplier)">Tabs</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;&nbsp;frames)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.trade">
+<!--   -->
+</a>
+<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../trade/package-summary.html">me.ethan.osrs.api.game.trade</a></h3>
+<table class="useSummary">
+<caption><span>Constructors in <a href="../trade/package-summary.html">me.ethan.osrs.api.game.trade</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Constructor</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../trade/Trade.html#%3Cinit%3E(me.ethan.osrs.api.game.GameFrame,me.ethan.osrs.api.game.input.EnterInput)">Trade</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame,
+     <a href="../input/EnterInput.html" title="class in me.ethan.osrs.api.game.input">EnterInput</a>&nbsp;input)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.world">
+<!--   -->
+</a>
+<h3>Uses of <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a> in <a href="../world/package-summary.html">me.ethan.osrs.api.game.world</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../world/package-summary.html">me.ethan.osrs.api.game.world</a> with parameters of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code>static <a href="../world/Wilderness.html" title="class in me.ethan.osrs.api.game.world">Wilderness</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Wilderness.</span><code><span class="memberNameLink"><a href="../world/Wilderness.html#from(me.ethan.osrs.api.game.GameFrame)">from</a></span>&#8203;(<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
+<caption><span>Constructor parameters in <a href="../world/package-summary.html">me.ethan.osrs.api.game.world</a> with type arguments of type <a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Constructor</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../world/Worlds.html#%3Cinit%3E(java.util.function.Supplier,me.ethan.osrs.api.game.tab.Tabs,me.ethan.osrs.api.event.EventBus)">Worlds</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;&nbsp;frames,
+      <a href="../tab/Tabs.html" title="class in me.ethan.osrs.api.game.tab">Tabs</a>&nbsp;tabs,
+      <a href="../../event/EventBus.html" title="class in me.ethan.osrs.api.event">EventBus</a>&nbsp;events)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>

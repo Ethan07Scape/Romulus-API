@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":9};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":9,"i15":10};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -187,25 +182,46 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i2" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#available()">available</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i3" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#baseLevel(me.ethan.osrs.api.game.skills.Skill)">baseLevel</a></span>&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
 <td class="colLast">
 <div class="block">Base (unboosted) level, empty when skills are unavailable or the skill is missing.</div>
 </td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i4" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#boostedLevel(me.ethan.osrs.api.game.skills.Skill)">boostedLevel</a></span>&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
 <td class="colLast">
 <div class="block">Effective/boosted level, empty when skills are unavailable or the skill is missing.</div>
 </td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i5" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#experience(me.ethan.osrs.api.game.skills.Skill)">experience</a></span>&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i6" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#experienceToLevel(me.ethan.osrs.api.game.skills.Skill,int)">experienceToLevel</a></span>&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill,
+                 int&nbsp;targetLevel)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i7" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#experienceToNextLevel(me.ethan.osrs.api.game.skills.Skill)">experienceToNextLevel</a></span>&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i8" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="SkillState.html" title="class in me.ethan.osrs.api.game.skills">SkillState</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#get(me.ethan.osrs.api.game.skills.Skill)">get</a></span>&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#meetsBaseLevel(me.ethan.osrs.api.game.skills.Skill,int)">meetsBaseLevel</a></span>&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill,
               int&nbsp;minimum)</code></th>
@@ -213,7 +229,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">True when the base level is at least <code>minimum</code>.</div>
 </td>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i10" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#meetsLevel(me.ethan.osrs.api.game.skills.Skill,int)">meetsLevel</a></span>&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill,
           int&nbsp;minimum)</code></th>
@@ -221,9 +237,33 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">True when the effective (boosted) level is at least <code>minimum</code>.</div>
 </td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i11" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#percentToNextLevel(me.ethan.osrs.api.game.skills.Skill)">percentToNextLevel</a></span>&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i12" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalLong.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalLong</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#totalExperience()">totalExperience</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Sum of all captured skill experience, empty unless the complete skill table is available.</div>
+</td>
+</tr>
+<tr id="i13" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#totalLevel()">totalLevel</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Sum of all captured base levels, empty unless the complete skill table is available.</div>
+</td>
+</tr>
+<tr id="i14" class="altColor">
 <td class="colFirst"><code>static <a href="Skills.html" title="class in me.ethan.osrs.api.game.skills">Skills</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#unavailable(java.lang.String)">unavailable</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;detail)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i15" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#virtualLevel(me.ethan.osrs.api.game.skills.Skill)">virtualLevel</a></span>&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </table>
@@ -288,6 +328,15 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <pre class="methodSignature">public&nbsp;<a href="../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability()</pre>
 </li>
 </ul>
+<a id="available()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>available</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;available()</pre>
+</li>
+</ul>
 <a id="get(me.ethan.osrs.api.game.skills.Skill)">
 <!--   -->
 </a>
@@ -324,6 +373,72 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <h4>boostedLevel</h4>
 <pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a>&nbsp;boostedLevel&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</pre>
 <div class="block">Effective/boosted level, empty when skills are unavailable or the skill is missing.</div>
+</li>
+</ul>
+<a id="experience(me.ethan.osrs.api.game.skills.Skill)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>experience</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a>&nbsp;experience&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</pre>
+</li>
+</ul>
+<a id="virtualLevel(me.ethan.osrs.api.game.skills.Skill)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>virtualLevel</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a>&nbsp;virtualLevel&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</pre>
+</li>
+</ul>
+<a id="experienceToLevel(me.ethan.osrs.api.game.skills.Skill,int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>experienceToLevel</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a>&nbsp;experienceToLevel&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill,
+                                     int&nbsp;targetLevel)</pre>
+</li>
+</ul>
+<a id="experienceToNextLevel(me.ethan.osrs.api.game.skills.Skill)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>experienceToNextLevel</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a>&nbsp;experienceToNextLevel&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</pre>
+</li>
+</ul>
+<a id="percentToNextLevel(me.ethan.osrs.api.game.skills.Skill)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>percentToNextLevel</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a>&nbsp;percentToNextLevel&#8203;(<a href="Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a>&nbsp;skill)</pre>
+</li>
+</ul>
+<a id="totalLevel()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>totalLevel</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a>&nbsp;totalLevel()</pre>
+<div class="block">Sum of all captured base levels, empty unless the complete skill table is available.</div>
+</li>
+</ul>
+<a id="totalExperience()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>totalExperience</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalLong.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalLong</a>&nbsp;totalExperience()</pre>
+<div class="block">Sum of all captured skill experience, empty unless the complete skill table is available.</div>
 </li>
 </ul>
 <a id="meetsLevel(me.ethan.osrs.api.game.skills.Skill,int)">

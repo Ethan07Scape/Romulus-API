@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -111,10 +106,14 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.projectile">me.ethan.osrs.api.game.scene.projectile</a></th>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.combat">me.ethan.osrs.api.game.combat</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.projectile">me.ethan.osrs.api.game.scene.projectile</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.scene">me.ethan.osrs.api.query.scene</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -164,6 +163,58 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../../../event/scene/ProjectileSpawned.html#%3Cinit%3E(me.ethan.osrs.api.game.scene.projectile.Projectile,me.ethan.osrs.api.game.GameFrame)">ProjectileSpawned</a></span>&#8203;(<a href="../Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&nbsp;projectile,
                  <a href="../../../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.combat">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a> in <a href="../../../combat/package-summary.html">me.ethan.osrs.api.game.combat</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../../combat/package-summary.html">me.ethan.osrs.api.game.combat</a> that return types with arguments of type <a href="../Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../../combat/Combat.html#incomingProjectiles()">incomingProjectiles</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Same-frame active projectiles targeting the local player.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../../combat/Combat.html#incomingProjectilesWithin(int)">incomingProjectilesWithin</a></span>&#8203;(int&nbsp;cycles)</code></th>
+<td class="colLast">
+<div class="block">Incoming projectiles ending within the requested number of client cycles.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../../combat/Combat.html#nextIncomingProjectile()">nextIncomingProjectile</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Incoming projectile with the fewest remaining client cycles.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../../combat/Combat.html#outgoingProjectiles()">outgoingProjectiles</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Same-frame active projectiles whose resolved source is the local player.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Cannon.</span><code><span class="memberNameLink"><a href="../../../combat/Cannon.html#projectiles()">projectiles</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Cannon-origin projectiles in this same frame, independent of projectile id.</div>
+</td>
 </tr>
 </tbody>
 </table>

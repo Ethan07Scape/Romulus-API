@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":42,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10,"i28":10,"i29":10,"i30":10,"i31":10,"i32":10,"i33":10,"i34":10,"i35":10,"i36":10,"i37":10,"i38":10,"i39":10,"i40":10,"i41":10,"i42":10,"i43":10,"i44":10,"i45":10,"i46":10,"i47":10,"i48":10,"i49":10,"i50":10,"i51":10,"i52":10,"i53":10,"i54":10,"i55":10,"i56":10,"i57":10,"i58":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":42,"i28":10,"i29":10,"i30":10,"i31":10,"i32":10,"i33":10,"i34":10,"i35":10,"i36":10,"i37":10,"i38":10,"i39":10,"i40":10,"i41":10,"i42":10,"i43":10,"i44":10,"i45":10,"i46":10,"i47":10,"i48":10,"i49":10,"i50":10,"i51":10,"i52":10,"i53":10,"i54":10,"i55":10,"i56":10,"i57":10,"i58":10,"i59":10,"i60":10,"i61":10,"i62":10,"i63":10,"i64":10,"i65":10,"i66":10,"i67":10,"i68":10,"i69":10,"i70":10,"i71":10,"i72":10,"i73":10,"i74":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"],32:["t6","Deprecated Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -91,13 +86,13 @@ loadScripts(document, 'script');</script>
 <li>Summary:&nbsp;</li>
 <li>Nested&nbsp;|&nbsp;</li>
 <li>Field&nbsp;|&nbsp;</li>
-<li><a href="#constructor.summary">Constr</a>&nbsp;|&nbsp;</li>
+<li>Constr&nbsp;|&nbsp;</li>
 <li><a href="#method.summary">Method</a></li>
 </ul>
 <ul class="subNavList">
 <li>Detail:&nbsp;</li>
 <li>Field&nbsp;|&nbsp;</li>
-<li><a href="#constructor.detail">Constr</a>&nbsp;|&nbsp;</li>
+<li>Constr&nbsp;|&nbsp;</li>
 <li><a href="#method.detail">Method</a></li>
 </ul>
 </div>
@@ -147,27 +142,6 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <div class="summary">
 <ul class="blockList">
 <li class="blockList">
-<!-- ======== CONSTRUCTOR SUMMARY ======== -->
-<section>
-<ul class="blockList">
-<li class="blockList"><a id="constructor.summary">
-<!--   -->
-</a>
-<h3>Constructor Summary</h3>
-<table class="memberSummary">
-<caption><span>Constructors</span><span class="tabEnd">&nbsp;</span></caption>
-<tr>
-<th class="colFirst" scope="col">Constructor</th>
-<th class="colLast" scope="col">Description</th>
-</tr>
-<tr class="altColor">
-<th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a href="#%3Cinit%3E(me.ethan.osrs.runtime.game.GameContext)">BotClient</a></span>&#8203;(me.ethan.osrs.runtime.game.GameContext&nbsp;context)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-</table>
-</li>
-</ul>
-</section>
 <!-- ========== METHOD SUMMARY =========== -->
 <section>
 <ul class="blockList">
@@ -183,144 +157,179 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tr id="i0" class="altColor">
+<td class="colFirst"><code><a href="account/AccountInfo.html" title="class in me.ethan.osrs.api.game.account">AccountInfo</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#account()">account</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Account mode and membership state from the latest immutable frame.</div>
+</td>
+</tr>
+<tr id="i1" class="rowColor">
 <td class="colFirst"><code><a href="action/Actions.html" title="class in me.ethan.osrs.api.game.action">Actions</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#actions()">actions</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Effect-aware wrappers for packet submissions; accepted submission never implies game effect.</div>
 </td>
 </tr>
-<tr id="i1" class="rowColor">
+<tr id="i2" class="altColor">
 <td class="colFirst"><code><a href="bank/Bank.html" title="class in me.ethan.osrs.api.game.bank">Bank</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#bank()">bank</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Bank interface state and open/deposit/withdraw helpers for the latest frame.</div>
 </td>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i3" class="rowColor">
+<td class="colFirst"><code><a href="combat/Cannon.html" title="class in me.ethan.osrs.api.game.combat">Cannon</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#cannon()">cannon</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Authoritative Dwarf multicannon stage, ammunition, position, and projectile helpers.</div>
+</td>
+</tr>
+<tr id="i4" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Set.html?is-external=true" title="class or interface in java.util" class="externalLink">Set</a>&lt;<a href="GameCapability.html" title="enum in me.ethan.osrs.api.game">GameCapability</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#capabilities()">capabilities</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code><a href="chat/Chat.html" title="class in me.ethan.osrs.api.game.chat">Chat</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#chat()">chat</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Recent observed chat messages.</div>
 </td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i6" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#clearContainerWatch()">clearContainerWatch</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i7" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#clearScriptPaint()">clearScriptPaint</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Clears script-owned paint immediately without changing diagnostic overlay layers.</div>
 </td>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i8" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#clearVarbitWatch()">clearVarbitWatch</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#close()">close</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i10" class="altColor">
 <td class="colFirst"><code><a href="combat/Combat.html" title="class in me.ethan.osrs.api.game.combat">Combat</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#combat()">combat</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Combat helpers: special energy, HP gates, attack, and stand positions.</div>
 </td>
 </tr>
-<tr id="i9" class="rowColor">
-<td class="colFirst"><code><a href="items/ItemContainers.html" title="class in me.ethan.osrs.api.game.items">ItemContainers</a></code></td>
+<tr id="i11" class="rowColor">
+<td class="colFirst"><code><a href="items/container/ItemContainers.html" title="class in me.ethan.osrs.api.game.items.container">ItemContainers</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#containers()">containers</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Smart containers: backpack / bank / equipment (RSPeer + Microbot multi-container model).</div>
 </td>
 </tr>
-<tr id="i10" class="altColor">
+<tr id="i12" class="altColor">
 <td class="colFirst"><code><a href="Definitions.html" title="class in me.ethan.osrs.api.game">Definitions</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#definitions()">definitions</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Complete cache-backed item, object, and NPC definitions for the active revision.</div>
 </td>
 </tr>
-<tr id="i11" class="rowColor">
+<tr id="i13" class="rowColor">
+<td class="colFirst"><code><a href="deposit/DepositBox.html" title="class in me.ethan.osrs.api.game.deposit">DepositBox</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#depositBox()">depositBox</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Deposit-only storage interface with exact quantities.</div>
+</td>
+</tr>
+<tr id="i14" class="altColor">
 <td class="colFirst"><code><a href="dialogue/Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#dialogues()">dialogues</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Current dialogue text, speaker, continue prompt, and selectable options.</div>
 </td>
 </tr>
-<tr id="i12" class="altColor">
+<tr id="i15" class="rowColor">
 <td class="colFirst"><code><a href="input/EnterInput.html" title="class in me.ethan.osrs.api.game.input">EnterInput</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#enterInput()">enterInput</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Active chatbox amount/name/text entry, submitted through the client's keyboard handler.</div>
 </td>
 </tr>
-<tr id="i13" class="rowColor">
+<tr id="i16" class="altColor">
 <td class="colFirst"><code><a href="items/equipment/Equipment.html" title="class in me.ethan.osrs.api.game.items.equipment">Equipment</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#equipment()">equipment</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Local worn equipment from the latest player appearance composition.</div>
 </td>
 </tr>
-<tr id="i14" class="altColor">
+<tr id="i17" class="rowColor">
 <td class="colFirst"><code><a href="../event/EventBus.html" title="class in me.ethan.osrs.api.event">EventBus</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#events()">events</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i15" class="rowColor">
+<tr id="i18" class="altColor">
+<td class="colFirst"><code><a href="exchange/GrandExchange.html" title="class in me.ethan.osrs.api.game.exchange">GrandExchange</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#grandExchange()">grandExchange</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Grand Exchange state, collections, and resumable offer creation.</div>
+</td>
+</tr>
+<tr id="i19" class="rowColor">
 <td class="colFirst"><code><a href="scene/effect/GraphicsObjects.html" title="class in me.ethan.osrs.api.game.scene.effect">GraphicsObjects</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#graphicsObjects()">graphicsObjects</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Current transient spot-animation / graphics objects.</div>
 </td>
 </tr>
-<tr id="i16" class="altColor">
+<tr id="i20" class="altColor">
 <td class="colFirst"><code><a href="scene/item/GroundItems.html" title="class in me.ethan.osrs.api.game.scene.item">GroundItems</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#groundItems()">groundItems</a></span>()</code></th>
 <td class="colLast">
 <div class="block">All ground-item pile entries and their complete captured item definitions.</div>
 </td>
 </tr>
-<tr id="i17" class="rowColor">
+<tr id="i21" class="rowColor">
+<td class="colFirst"><code><a href="house/House.html" title="class in me.ethan.osrs.api.game.house">House</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#house()">house</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Player-owned-house state and scene conveniences.</div>
+</td>
+</tr>
+<tr id="i22" class="altColor">
 <td class="colFirst"><code><a href="items/inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#inventory()">inventory</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Backpack (container 93).</div>
 </td>
 </tr>
-<tr id="i18" class="altColor">
+<tr id="i23" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAgentLinked()">isAgentLinked</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i19" class="rowColor">
+<tr id="i24" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAttached()">isAttached</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i20" class="altColor">
+<tr id="i25" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isMoving()">isMoving</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i21" class="rowColor">
+<tr id="i26" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isRunEnabled()">isRunEnabled</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Run toggle only; use <a href="#isMoving()"><code>isMoving()</code></a> for actor waypoint movement.</div>
 </td>
 </tr>
-<tr id="i22" class="altColor">
+<tr id="i27" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isRunning()">isRunning</a></span>()</code></th>
 <td class="colLast">
@@ -329,218 +338,293 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 </div>
 </td>
 </tr>
-<tr id="i23" class="rowColor">
+<tr id="i28" class="altColor">
+<td class="colFirst"><code><a href="items/selection/ItemFamilies.html" title="class in me.ethan.osrs.api.game.items.selection">ItemFamilies</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#itemFamilies()">itemFamilies</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Revision-derived interchangeable item families (charges, doses and canonical variants).</div>
+</td>
+</tr>
+<tr id="i29" class="rowColor">
+<td class="colFirst"><code><a href="lifecycle/ClientLifecycle.html" title="class in me.ethan.osrs.api.game.lifecycle">ClientLifecycle</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#lifecycle()">lifecycle</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Current connection, death, bank-PIN, and random-event situation.</div>
+</td>
+</tr>
+<tr id="i30" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="scene/actor/Player.html" title="class in me.ethan.osrs.api.game.scene.actor">Player</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#localPlayer()">localPlayer</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i24" class="altColor">
+<tr id="i31" class="rowColor">
+<td class="colFirst"><code><a href="items/LootingBag.html" title="class in me.ethan.osrs.api.game.items">LootingBag</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#lootingBag()">lootingBag</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Typed looting-bag contents, capacity, slots, and queries.</div>
+</td>
+</tr>
+<tr id="i32" class="altColor">
 <td class="colFirst"><code><a href="magic/Magic.html" title="class in me.ethan.osrs.api.game.magic">Magic</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#magic()">magic</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Active spellbook, rich spell queries, direct casts, and actor-target casts.</div>
 </td>
 </tr>
-<tr id="i25" class="rowColor">
+<tr id="i33" class="rowColor">
+<td class="colFirst"><code><a href="navigation/teleport/MinigameTeleports.html" title="class in me.ethan.osrs.api.game.navigation.teleport">MinigameTeleports</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#minigameTeleports()">minigameTeleports</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i34" class="altColor">
 <td class="colFirst"><code><a href="movement/MovementState.html" title="class in me.ethan.osrs.api.game.movement">MovementState</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#movement()">movement</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Same-frame local route queue, movement flag, run toggle, and evidenced energy availability.</div>
 </td>
 </tr>
-<tr id="i26" class="altColor">
+<tr id="i35" class="rowColor">
 <td class="colFirst"><code><a href="scene/Npcs.html" title="class in me.ethan.osrs.api.game.scene">Npcs</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#npcs()">npcs</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i27" class="rowColor">
+<tr id="i36" class="altColor">
 <td class="colFirst"><code><a href="scene/Players.html" title="class in me.ethan.osrs.api.game.scene">Players</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#players()">players</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i28" class="altColor">
+<tr id="i37" class="rowColor">
 <td class="colFirst"><code><a href="prayer/Prayers.html" title="class in me.ethan.osrs.api.game.prayer">Prayers</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#prayers()">prayers</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Standard-book prayer state, quick-prayer configuration, and packet-only interactions.</div>
 </td>
 </tr>
-<tr id="i29" class="rowColor">
+<tr id="i38" class="altColor">
 <td class="colFirst"><code><a href="production/Production.html" title="class in me.ethan.osrs.api.game.production">Production</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#production()">production</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Multi-skill production options, named quantities, and asynchronous Make-X.</div>
 </td>
 </tr>
-<tr id="i30" class="altColor">
+<tr id="i39" class="rowColor">
 <td class="colFirst"><code><a href="scene/projectile/Projectiles.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectiles</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#projectiles()">projectiles</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Current same-frame projectile trajectories and lifecycle cycles.</div>
 </td>
 </tr>
-<tr id="i31" class="rowColor">
+<tr id="i40" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#publish(me.ethan.osrs.api.game.GameFrame)">publish</a></span>&#8203;(<a href="GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&nbsp;frame)</code></th>
 <td class="colLast">
 <div class="block">Called only by the session event pump after it has assembled a complete snapshot.</div>
 </td>
 </tr>
-<tr id="i32" class="altColor">
+<tr id="i41" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#publishScriptPaint(me.ethan.osrs.api.paint.ScriptPaintFrame)">publishScriptPaint</a></span>&#8203;(<a href="../paint/ScriptPaintFrame.html" title="class in me.ethan.osrs.api.paint">ScriptPaintFrame</a>&nbsp;frame)</code></th>
 <td class="colLast">
 <div class="block">Runtime bridge used to publish one validated script paint display list.</div>
 </td>
 </tr>
-<tr id="i33" class="rowColor">
+<tr id="i42" class="altColor">
 <td class="colFirst"><code><a href="quest/Quests.html" title="class in me.ethan.osrs.api.game.quest">Quests</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#quests()">quests</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Canonical quest states resolved by the active revision's official quest-status script.</div>
 </td>
 </tr>
-<tr id="i34" class="altColor">
+<tr id="i43" class="rowColor">
+<td class="colFirst"><code><a href="items/equipment/Quiver.html" title="class in me.ethan.osrs.api.game.items.equipment">Quiver</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#quiver()">quiver</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Dizana's quiver equipment and secondary-ammunition state.</div>
+</td>
+</tr>
+<tr id="i44" class="altColor">
 <td class="colFirst"><code><a href="movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#reachability()">reachability</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Reachability for the latest snapshot (local origin + collision flood).</div>
 </td>
 </tr>
-<tr id="i35" class="rowColor">
+<tr id="i45" class="rowColor">
+<td class="colFirst"><code><a href="loadout/Restocking.html" title="class in me.ethan.osrs.api.game.loadout">Restocking</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#restocking()">restocking</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Declarative loadout assessment and one-interaction-per-frame restocking plans.</div>
+</td>
+</tr>
+<tr id="i46" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#revision()">revision</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i36" class="altColor">
+<tr id="i47" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#runEnergy()">runEnergy</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i37" class="rowColor">
+<tr id="i48" class="altColor">
+<td class="colFirst"><code><a href="magic/rune/RunePouch.html" title="class in me.ethan.osrs.api.game.magic.rune">RunePouch</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#runePouch()">runePouch</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Current six-slot rune pouch, independent of whether its interface is open.</div>
+</td>
+</tr>
+<tr id="i49" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="scene/Scene.html" title="class in me.ethan.osrs.api.game.scene">Scene</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#scene()">scene</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i38" class="altColor">
+<tr id="i50" class="altColor">
 <td class="colFirst"><code><a href="scene/object/SceneObjects.html" title="class in me.ethan.osrs.api.game.scene.object">SceneObjects</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#sceneObjects()">sceneObjects</a></span>()</code></th>
 <td class="colLast">
 <div class="block">All wall, decorative, floor and multi-tile game objects in the current frame.</div>
 </td>
 </tr>
-<tr id="i39" class="rowColor">
+<tr id="i51" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setRunEnabled(boolean)">setRunEnabled</a></span>&#8203;(boolean&nbsp;enabled)</code></th>
 <td class="colLast">
 <div class="block">Desired-state run control; no packet is sent when the requested state is already active.</div>
 </td>
 </tr>
-<tr id="i40" class="altColor">
+<tr id="i52" class="altColor">
+<td class="colFirst"><code><a href="shop/Shop.html" title="class in me.ethan.osrs.api.game.shop">Shop</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#shop()">shop</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Current general-store stock and captured buy/sell operations.</div>
+</td>
+</tr>
+<tr id="i53" class="rowColor">
 <td class="colFirst"><code><a href="skills/Skills.html" title="class in me.ethan.osrs.api.game.skills">Skills</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#skills()">skills</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i41" class="rowColor">
+<tr id="i54" class="altColor">
 <td class="colFirst"><code><a href="GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#snapshot()">snapshot</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i42" class="altColor">
+<tr id="i55" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#supports(me.ethan.osrs.api.game.GameCapability)">supports</a></span>&#8203;(<a href="GameCapability.html" title="enum in me.ethan.osrs.api.game">GameCapability</a>&nbsp;capability)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i43" class="rowColor">
+<tr id="i56" class="altColor">
 <td class="colFirst"><code><a href="tab/Tabs.html" title="class in me.ethan.osrs.api.game.tab">Tabs</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#tabs()">tabs</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Main-view tab discovery and layout-independent opening.</div>
 </td>
 </tr>
-<tr id="i44" class="altColor">
+<tr id="i57" class="rowColor">
+<td class="colFirst"><code><a href="trade/Trade.html" title="class in me.ethan.osrs.api.game.trade">Trade</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#trade()">trade</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Current two-stage player trade and guarded acceptance.</div>
+</td>
+</tr>
+<tr id="i58" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#unwatchContainer(int)">unwatchContainer</a></span>&#8203;(int&nbsp;id)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i45" class="rowColor">
+<tr id="i59" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#unwatchVarbit(int)">unwatchVarbit</a></span>&#8203;(int&nbsp;id)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i46" class="altColor">
+<tr id="i60" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="vars/VarbitDefinition.html" title="class in me.ethan.osrs.api.game.vars">VarbitDefinition</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#varbitDefinition(int)">varbitDefinition</a></span>&#8203;(int&nbsp;id)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i47" class="rowColor">
+<tr id="i61" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="vars/VarbitDefinitions.html" title="class in me.ethan.osrs.api.game.vars">VarbitDefinitions</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#varbitDefinitions()">varbitDefinitions</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i48" class="altColor">
+<tr id="i62" class="altColor">
 <td class="colFirst"><code><a href="vars/Varbits.html" title="class in me.ethan.osrs.api.game.vars">Varbits</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#varbits()">varbits</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i49" class="rowColor">
+<tr id="i63" class="rowColor">
 <td class="colFirst"><code><a href="vars/Varps.html" title="class in me.ethan.osrs.api.game.vars">Varps</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#varps()">varps</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i50" class="altColor">
+<tr id="i64" class="altColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#viewportHeight()">viewportHeight</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Current native OpenGL viewport height in client-local pixels.</div>
 </td>
 </tr>
-<tr id="i51" class="rowColor">
+<tr id="i65" class="rowColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#viewportWidth()">viewportWidth</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Current native OpenGL viewport width in client-local pixels.</div>
 </td>
 </tr>
-<tr id="i52" class="altColor">
+<tr id="i66" class="altColor">
 <td class="colFirst"><code><a href="movement/Walking.html" title="class in me.ethan.osrs.api.game.movement">Walking</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#walking()">walking</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i53" class="rowColor">
+<tr id="i67" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#watchContainer(int)">watchContainer</a></span>&#8203;(int&nbsp;id)</code></th>
 <td class="colLast">
 <div class="block">Adds one live client item-container key to the bounded per-frame watch set.</div>
 </td>
 </tr>
-<tr id="i54" class="altColor">
+<tr id="i68" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#watchContainers(int...)">watchContainers</a></span>&#8203;(int...&nbsp;ids)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i55" class="rowColor">
+<tr id="i69" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#watchVarbit(int)">watchVarbit</a></span>&#8203;(int&nbsp;id)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i56" class="altColor">
+<tr id="i70" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#watchVarbits(int...)">watchVarbits</a></span>&#8203;(int...&nbsp;ids)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i57" class="rowColor">
+<tr id="i71" class="rowColor">
 <td class="colFirst"><code><a href="navigation/WebWalking.html" title="class in me.ethan.osrs.api.game.navigation">WebWalking</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#webWalking()">webWalking</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Global collision and simple object/NPC transports, executed asynchronously one step at a time.</div>
 </td>
 </tr>
-<tr id="i58" class="altColor">
+<tr id="i72" class="altColor">
 <td class="colFirst"><code><a href="widget/Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#widgets()">widgets</a></span>()</code></th>
 <td class="colLast">
 <div class="block">All loaded widget/component types, hierarchy identities, bounds, text and actions.</div>
+</td>
+</tr>
+<tr id="i73" class="rowColor">
+<td class="colFirst"><code><a href="world/Wilderness.html" title="class in me.ethan.osrs.api.game.world">Wilderness</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#wilderness()">wilderness</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Wilderness flag and coordinate-derived depth.</div>
+</td>
+</tr>
+<tr id="i74" class="altColor">
+<td class="colFirst"><code><a href="world/Worlds.html" title="class in me.ethan.osrs.api.game.world">Worlds</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#worlds()">worlds</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Current world, official list queries, filters, and observed in-game hopping.</div>
 </td>
 </tr>
 </table>
@@ -560,25 +644,6 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <div class="details">
 <ul class="blockList">
 <li class="blockList">
-<!-- ========= CONSTRUCTOR DETAIL ======== -->
-<section>
-<ul class="blockList">
-<li class="blockList"><a id="constructor.detail">
-<!--   -->
-</a>
-<h3>Constructor Detail</h3>
-<a id="&lt;init&gt;(me.ethan.osrs.runtime.game.GameContext)">
-<!--   -->
-</a>
-<ul class="blockListLast">
-<li class="blockList">
-<h4>BotClient</h4>
-<pre>public&nbsp;BotClient&#8203;(me.ethan.osrs.runtime.game.GameContext&nbsp;context)</pre>
-</li>
-</ul>
-</li>
-</ul>
-</section>
 <!-- ============ METHOD DETAIL ========== -->
 <section>
 <ul class="blockList">
@@ -635,6 +700,15 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <div class="block">Active spellbook, rich spell queries, direct casts, and actor-target casts.</div>
 </li>
 </ul>
+<a id="minigameTeleports()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>minigameTeleports</h4>
+<pre class="methodSignature">public&nbsp;<a href="navigation/teleport/MinigameTeleports.html" title="class in me.ethan.osrs.api.game.navigation.teleport">MinigameTeleports</a>&nbsp;minigameTeleports()</pre>
+</li>
+</ul>
 <a id="production()">
 <!--   -->
 </a>
@@ -680,6 +754,26 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <h4>definitions</h4>
 <pre class="methodSignature">public&nbsp;<a href="Definitions.html" title="class in me.ethan.osrs.api.game">Definitions</a>&nbsp;definitions()</pre>
 <div class="block">Complete cache-backed item, object, and NPC definitions for the active revision.</div>
+</li>
+</ul>
+<a id="itemFamilies()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>itemFamilies</h4>
+<pre class="methodSignature">public&nbsp;<a href="items/selection/ItemFamilies.html" title="class in me.ethan.osrs.api.game.items.selection">ItemFamilies</a>&nbsp;itemFamilies()</pre>
+<div class="block">Revision-derived interchangeable item families (charges, doses and canonical variants).</div>
+</li>
+</ul>
+<a id="restocking()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>restocking</h4>
+<pre class="methodSignature">public&nbsp;<a href="loadout/Restocking.html" title="class in me.ethan.osrs.api.game.loadout">Restocking</a>&nbsp;restocking()</pre>
+<div class="block">Declarative loadout assessment and one-interaction-per-frame restocking plans.</div>
 </li>
 </ul>
 <a id="capabilities()">
@@ -900,8 +994,78 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <ul class="blockList">
 <li class="blockList">
 <h4>containers</h4>
-<pre class="methodSignature">public&nbsp;<a href="items/ItemContainers.html" title="class in me.ethan.osrs.api.game.items">ItemContainers</a>&nbsp;containers()</pre>
+<pre class="methodSignature">public&nbsp;<a href="items/container/ItemContainers.html" title="class in me.ethan.osrs.api.game.items.container">ItemContainers</a>&nbsp;containers()</pre>
 <div class="block">Smart containers: backpack / bank / equipment (RSPeer + Microbot multi-container model).</div>
+</li>
+</ul>
+<a id="lootingBag()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>lootingBag</h4>
+<pre class="methodSignature">public&nbsp;<a href="items/LootingBag.html" title="class in me.ethan.osrs.api.game.items">LootingBag</a>&nbsp;lootingBag()</pre>
+<div class="block">Typed looting-bag contents, capacity, slots, and queries.</div>
+</li>
+</ul>
+<a id="runePouch()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>runePouch</h4>
+<pre class="methodSignature">public&nbsp;<a href="magic/rune/RunePouch.html" title="class in me.ethan.osrs.api.game.magic.rune">RunePouch</a>&nbsp;runePouch()</pre>
+<div class="block">Current six-slot rune pouch, independent of whether its interface is open.</div>
+</li>
+</ul>
+<a id="lifecycle()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>lifecycle</h4>
+<pre class="methodSignature">public&nbsp;<a href="lifecycle/ClientLifecycle.html" title="class in me.ethan.osrs.api.game.lifecycle">ClientLifecycle</a>&nbsp;lifecycle()</pre>
+<div class="block">Current connection, death, bank-PIN, and random-event situation.</div>
+</li>
+</ul>
+<a id="depositBox()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>depositBox</h4>
+<pre class="methodSignature">public&nbsp;<a href="deposit/DepositBox.html" title="class in me.ethan.osrs.api.game.deposit">DepositBox</a>&nbsp;depositBox()</pre>
+<div class="block">Deposit-only storage interface with exact quantities.</div>
+</li>
+</ul>
+<a id="shop()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>shop</h4>
+<pre class="methodSignature">public&nbsp;<a href="shop/Shop.html" title="class in me.ethan.osrs.api.game.shop">Shop</a>&nbsp;shop()</pre>
+<div class="block">Current general-store stock and captured buy/sell operations.</div>
+</li>
+</ul>
+<a id="trade()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>trade</h4>
+<pre class="methodSignature">public&nbsp;<a href="trade/Trade.html" title="class in me.ethan.osrs.api.game.trade">Trade</a>&nbsp;trade()</pre>
+<div class="block">Current two-stage player trade and guarded acceptance.</div>
+</li>
+</ul>
+<a id="grandExchange()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>grandExchange</h4>
+<pre class="methodSignature">public&nbsp;<a href="exchange/GrandExchange.html" title="class in me.ethan.osrs.api.game.exchange">GrandExchange</a>&nbsp;grandExchange()</pre>
+<div class="block">Grand Exchange state, collections, and resumable offer creation.</div>
 </li>
 </ul>
 <a id="equipment()">
@@ -932,6 +1096,66 @@ implements <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base
 <h4>combat</h4>
 <pre class="methodSignature">public&nbsp;<a href="combat/Combat.html" title="class in me.ethan.osrs.api.game.combat">Combat</a>&nbsp;combat()</pre>
 <div class="block">Combat helpers: special energy, HP gates, attack, and stand positions.</div>
+</li>
+</ul>
+<a id="cannon()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>cannon</h4>
+<pre class="methodSignature">public&nbsp;<a href="combat/Cannon.html" title="class in me.ethan.osrs.api.game.combat">Cannon</a>&nbsp;cannon()</pre>
+<div class="block">Authoritative Dwarf multicannon stage, ammunition, position, and projectile helpers.</div>
+</li>
+</ul>
+<a id="account()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>account</h4>
+<pre class="methodSignature">public&nbsp;<a href="account/AccountInfo.html" title="class in me.ethan.osrs.api.game.account">AccountInfo</a>&nbsp;account()</pre>
+<div class="block">Account mode and membership state from the latest immutable frame.</div>
+</li>
+</ul>
+<a id="wilderness()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>wilderness</h4>
+<pre class="methodSignature">public&nbsp;<a href="world/Wilderness.html" title="class in me.ethan.osrs.api.game.world">Wilderness</a>&nbsp;wilderness()</pre>
+<div class="block">Wilderness flag and coordinate-derived depth.</div>
+</li>
+</ul>
+<a id="quiver()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>quiver</h4>
+<pre class="methodSignature">public&nbsp;<a href="items/equipment/Quiver.html" title="class in me.ethan.osrs.api.game.items.equipment">Quiver</a>&nbsp;quiver()</pre>
+<div class="block">Dizana's quiver equipment and secondary-ammunition state.</div>
+</li>
+</ul>
+<a id="house()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>house</h4>
+<pre class="methodSignature">public&nbsp;<a href="house/House.html" title="class in me.ethan.osrs.api.game.house">House</a>&nbsp;house()</pre>
+<div class="block">Player-owned-house state and scene conveniences.</div>
+</li>
+</ul>
+<a id="worlds()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>worlds</h4>
+<pre class="methodSignature">public&nbsp;<a href="world/Worlds.html" title="class in me.ethan.osrs.api.game.world">Worlds</a>&nbsp;worlds()</pre>
+<div class="block">Current world, official list queries, filters, and observed in-game hopping.</div>
 </li>
 </ul>
 <a id="sceneObjects()">
@@ -1213,13 +1437,13 @@ public&nbsp;boolean&nbsp;isRunning()</pre>
 <li>Summary:&nbsp;</li>
 <li>Nested&nbsp;|&nbsp;</li>
 <li>Field&nbsp;|&nbsp;</li>
-<li><a href="#constructor.summary">Constr</a>&nbsp;|&nbsp;</li>
+<li>Constr&nbsp;|&nbsp;</li>
 <li><a href="#method.summary">Method</a></li>
 </ul>
 <ul class="subNavList">
 <li>Detail:&nbsp;</li>
 <li>Field&nbsp;|&nbsp;</li>
-<li><a href="#constructor.detail">Constr</a>&nbsp;|&nbsp;</li>
+<li>Constr&nbsp;|&nbsp;</li>
 <li><a href="#method.detail">Method</a></li>
 </ul>
 </div>

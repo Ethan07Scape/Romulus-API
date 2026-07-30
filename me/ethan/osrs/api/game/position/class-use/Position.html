@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -123,28 +118,40 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic">me.ethan.osrs.api.game.magic</a></th>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.house">me.ethan.osrs.api.game.house</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic.spell">me.ethan.osrs.api.game.magic.spell</a></th>
+<td class="colLast">
+<div class="block">Spell metadata, requirements, catalog lookup, and castability diagnostics.</div>
+</td>
+</tr>
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.movement">me.ethan.osrs.api.game.movement</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.movement.reachability">me.ethan.osrs.api.game.movement.reachability</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.navigation">me.ethan.osrs.api.game.navigation</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.navigation.door">me.ethan.osrs.api.game.navigation.door</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.navigation.route">me.ethan.osrs.api.game.navigation.route</a></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.navigation.teleport">me.ethan.osrs.api.game.navigation.teleport</a></th>
+<td class="colLast">
+<div class="block">Public minigame-teleport state and control.</div>
+</td>
 </tr>
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.position">me.ethan.osrs.api.game.position</a></th>
@@ -175,22 +182,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.world">me.ethan.osrs.api.game.world</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.paint">me.ethan.osrs.api.paint</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query">me.ethan.osrs.api.query</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.actor">me.ethan.osrs.api.query.actor</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.scene">me.ethan.osrs.api.query.scene</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.script">me.ethan.osrs.api.script</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -363,22 +374,67 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../combat/Combat.html#meleeStandTiles(me.ethan.osrs.api.game.scene.actor.Actor)">meleeStandTiles</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../combat/Combat.html#attackStandTiles(me.ethan.osrs.api.game.scene.actor.Actor)">attackStandTiles</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../combat/Combat.html#attackStandTiles(me.ethan.osrs.api.game.scene.actor.Actor,int,int)">attackStandTiles</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                int&nbsp;minDistance,
+                int&nbsp;maxDistance)</code></th>
+<td class="colLast">
+<div class="block">Reachable stand tiles in range that have projectile line of sight to the target.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">CombatPositions.</span><code><span class="memberNameLink"><a href="../../combat/CombatPositions.html#attackStandTiles(me.ethan.osrs.api.game.scene.actor.Actor,int,int,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">attackStandTiles</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                int&nbsp;minDistance,
+                int&nbsp;maxDistance,
+                <a href="../../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</code></th>
+<td class="colLast">
+<div class="block">Reachable ranged/magic stand tiles that also have projectile line of sight to the target
+ footprint.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../combat/Combat.html#meleeStandTiles(me.ethan.osrs.api.game.scene.actor.Actor)">meleeStandTiles</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
 <td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">CombatPositions.</span><code><span class="memberNameLink"><a href="../../combat/CombatPositions.html#meleeStandTiles(me.ethan.osrs.api.game.position.Area,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">meleeStandTiles</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint,
                <a href="../../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">CombatPositions.</span><code><span class="memberNameLink"><a href="../../combat/CombatPositions.html#meleeStandTiles(me.ethan.osrs.api.game.scene.actor.Actor,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">meleeStandTiles</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                <a href="../../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</code></th>
 <td class="colLast">
 <div class="block">Path-reachable tiles adjacent to (or on) the target footprint — typical melee stand positions.</div>
 </td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../combat/Combat.html#nearestAttackStand(me.ethan.osrs.api.game.scene.actor.Actor)">nearestAttackStand</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../combat/Combat.html#nearestAttackStand(me.ethan.osrs.api.game.scene.actor.Actor,int,int)">nearestAttackStand</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                  int&nbsp;minDistance,
+                  int&nbsp;maxDistance)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">CombatPositions.</span><code><span class="memberNameLink"><a href="../../combat/CombatPositions.html#nearestAttackStand(me.ethan.osrs.api.game.scene.actor.Actor,int,int,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">nearestAttackStand</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                  int&nbsp;minDistance,
+                  int&nbsp;maxDistance,
+                  <a href="../../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</code></th>
+<td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
@@ -417,13 +473,20 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Cannon.</span><code><span class="memberNameLink"><a href="../../combat/Cannon.html#position()">position</a></span>()</code></th>
+<td class="colLast">
+<div class="block">South-west tile encoded by the client for the owned cannon.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../combat/Combat.html#standTilesInRange(me.ethan.osrs.api.game.scene.actor.Actor,int,int)">standTilesInRange</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                  int&nbsp;minDistance,
                  int&nbsp;maxDistance)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">CombatPositions.</span><code><span class="memberNameLink"><a href="../../combat/CombatPositions.html#standTilesInRange(me.ethan.osrs.api.game.position.Area,int,int,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">standTilesInRange</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint,
                  int&nbsp;minDistance,
@@ -431,7 +494,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
                  <a href="../../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">CombatPositions.</span><code><span class="memberNameLink"><a href="../../combat/CombatPositions.html#standTilesInRange(me.ethan.osrs.api.game.scene.actor.Actor,int,int,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">standTilesInRange</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                  int&nbsp;minDistance,
@@ -467,6 +530,11 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/OptionalInt.html?is-external=true" title="class or interface in java.util" class="externalLink">OptionalInt</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Cannon.</span><code><span class="memberNameLink"><a href="../../combat/Cannon.html#distanceTo(me.ethan.osrs.api.game.position.Position)">distanceTo</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;position)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">AttackRanges.</span><code><span class="memberNameLink"><a href="../../combat/AttackRanges.html#inRange(me.ethan.osrs.api.game.position.Position,me.ethan.osrs.api.game.scene.actor.Actor,int)">inRange</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;from,
        <a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
@@ -475,13 +543,13 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">True when <code>from</code> is within <code>range</code> tiles of the target footprint.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">CombatPositions.</span><code><span class="memberNameLink"><a href="../../combat/CombatPositions.html#isUnder(me.ethan.osrs.api.game.position.Position,me.ethan.osrs.api.game.position.Area)">isUnder</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;tile,
        <a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">CombatPositions.</span><code><span class="memberNameLink"><a href="../../combat/CombatPositions.html#isUnder(me.ethan.osrs.api.game.position.Position,me.ethan.osrs.api.game.scene.actor.Actor)">isUnder</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;tile,
        <a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
@@ -494,12 +562,12 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </section>
 </li>
 <li class="blockList">
-<section><a id="me.ethan.osrs.api.game.magic">
+<section><a id="me.ethan.osrs.api.game.house">
 <!--   -->
 </a>
-<h3>Uses of <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a> in <a href="../../magic/package-summary.html">me.ethan.osrs.api.game.magic</a></h3>
+<h3>Uses of <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a> in <a href="../../house/package-summary.html">me.ethan.osrs.api.game.house</a></h3>
 <table class="useSummary">
-<caption><span>Methods in <a href="../../magic/package-summary.html">me.ethan.osrs.api.game.magic</a> that return <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Methods in <a href="../../house/package-summary.html">me.ethan.osrs.api.game.house</a> that return <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
 <th class="colSecond" scope="col">Method</th>
@@ -508,13 +576,35 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">SpellLanding.</span><code><span class="memberNameLink"><a href="../../magic/SpellLanding.html#position()">position</a></span>()</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">HouseLocation.</span><code><span class="memberNameLink"><a href="../../house/HouseLocation.html#teleportDestination()">teleportDestination</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.magic.spell">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a> in <a href="../../magic/spell/package-summary.html">me.ethan.osrs.api.game.magic.spell</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../magic/spell/package-summary.html">me.ethan.osrs.api.game.magic.spell</a> that return <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">SpellLanding.</span><code><span class="memberNameLink"><a href="../../magic/spell/SpellLanding.html#position()">position</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
 </table>
 <table class="useSummary">
-<caption><span>Methods in <a href="../../magic/package-summary.html">me.ethan.osrs.api.game.magic</a> that return types with arguments of type <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Methods in <a href="../../magic/spell/package-summary.html">me.ethan.osrs.api.game.magic.spell</a> that return types with arguments of type <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
 <th class="colSecond" scope="col">Method</th>
@@ -523,7 +613,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">SpellDefinition.</span><code><span class="memberNameLink"><a href="../../magic/SpellDefinition.html#destination()">destination</a></span>()</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">SpellDefinition.</span><code><span class="memberNameLink"><a href="../../magic/spell/SpellDefinition.html#destination()">destination</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Primary/default landing retained for simple script inspection.</div>
 </td>
@@ -553,7 +643,9 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="rowColor">
 <td class="colFirst"><code><a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">MovementState.</span><code><span class="memberNameLink"><a href="../../movement/MovementState.html#position()">position</a></span>()</code></th>
-<td class="colLast">&nbsp;</td>
+<td class="colLast">
+<div class="block">Last captured local position, or <code>null</code> when movement state is unavailable.</div>
+</td>
 </tr>
 </tbody>
 </table>
@@ -568,6 +660,11 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">WalkPlan.</span><code><span class="memberNameLink"><a href="../../movement/WalkPlan.html#path()">path</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">MovementState.</span><code><span class="memberNameLink"><a href="../../movement/MovementState.html#positionOptional()">positionOptional</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -844,8 +941,37 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#nearestInteractionTile(me.ethan.osrs.api.game.position.Area)">nearestInteractionTile</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint)</code></th>
+<td class="colLast">
+<div class="block">Nearest interaction tile by collision-path distance rather than straight-line distance.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#origin()">origin</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#pathTo(me.ethan.osrs.api.game.position.Position)">pathTo</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;destination)</code></th>
+<td class="colLast">
+<div class="block">One shortest collision path from the local player to <code>destination</code>.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Reachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/Reachability.html#pathTo(me.ethan.osrs.api.game.position.Position)">pathTo</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;destination)</code></th>
+<td class="colLast">
+<div class="block">Reconstructs one shortest path from the flood origin without running a second breadth-first
+ search.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#pathToInteraction(me.ethan.osrs.api.game.position.Area)">pathToInteraction</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint)</code></th>
+<td class="colLast">
+<div class="block">One shortest path to the nearest reachable stand tile for an entity footprint.</div>
+</td>
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
@@ -926,6 +1052,21 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#hasLineOfSight(me.ethan.osrs.api.game.position.Position)">hasLineOfSight</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;destination)</code></th>
+<td class="colLast">
+<div class="block">Projectile/line-of-sight clipping from the local player's tile to <code>destination</code>.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#hasLineOfSight(me.ethan.osrs.api.game.position.Position,me.ethan.osrs.api.game.position.Area)">hasLineOfSight</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;from,
+              <a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint)</code></th>
+<td class="colLast">
+<div class="block">True when at least one tile of <code>footprint</code> is visible from an arbitrary captured tile.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Reachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/Reachability.html#intersects(me.ethan.osrs.api.game.position.Position,me.ethan.osrs.api.game.position.Position)">intersects</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;minimum,
           <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;maximum)</code></th>
 <td class="colLast">
@@ -946,6 +1087,21 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">
 <div class="block">Path length in steps from the flood origin to <code>position</code>, or empty when unreachable /
  outside the capture.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#pathTo(me.ethan.osrs.api.game.position.Position)">pathTo</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;destination)</code></th>
+<td class="colLast">
+<div class="block">One shortest collision path from the local player to <code>destination</code>.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Reachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/Reachability.html#pathTo(me.ethan.osrs.api.game.position.Position)">pathTo</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;destination)</code></th>
+<td class="colLast">
+<div class="block">Reconstructs one shortest path from the flood origin without running a second breadth-first
+ search.</div>
 </td>
 </tr>
 </tbody>
@@ -1200,6 +1356,28 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../navigation/route/WalkRouteStep.html#%3Cinit%3E(java.util.List)">WalkRouteStep</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&nbsp;path)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.navigation.teleport">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a> in <a href="../../navigation/teleport/package-summary.html">me.ethan.osrs.api.game.navigation.teleport</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../navigation/teleport/package-summary.html">me.ethan.osrs.api.game.navigation.teleport</a> that return <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">MinigameTeleport.</span><code><span class="memberNameLink"><a href="../../navigation/teleport/MinigameTeleport.html#destination()">destination</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -1641,6 +1819,30 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colSecond" scope="row"><span class="typeNameLabel">Projectile.</span><code><span class="memberNameLink"><a href="../../scene/projectile/Projectile.html#targetPosition()">targetPosition</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Current effective destination; follows a resolved actor target in this same frame.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.world">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a> in <a href="../../world/package-summary.html">me.ethan.osrs.api.game.world</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../world/package-summary.html">me.ethan.osrs.api.game.world</a> with parameters of type <a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code>static int</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Wilderness.</span><code><span class="memberNameLink"><a href="../../world/Wilderness.html#level(me.ethan.osrs.api.game.position.Position)">level</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;position)</code></th>
+<td class="colLast">
+<div class="block">Returns zero outside all wilderness regions.</div>
 </td>
 </tr>
 </tbody>

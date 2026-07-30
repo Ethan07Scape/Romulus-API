@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -147,27 +142,43 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.account">me.ethan.osrs.api.game.account</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.action">me.ethan.osrs.api.game.action</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.bank">me.ethan.osrs.api.game.bank</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.chat">me.ethan.osrs.api.game.chat</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.combat">me.ethan.osrs.api.game.combat</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.definition">me.ethan.osrs.api.game.definition</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.deposit">me.ethan.osrs.api.game.deposit</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.dialogue">me.ethan.osrs.api.game.dialogue</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.exchange">me.ethan.osrs.api.game.exchange</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.house">me.ethan.osrs.api.game.house</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
@@ -179,24 +190,47 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.container">me.ethan.osrs.api.game.items.container</a></th>
+<td class="colLast">
+<div class="block">Stable item-container views and the facade joining inventory, equipment, bank, and specialized
+ storage.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.equipment">me.ethan.osrs.api.game.items.equipment</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.inventory">me.ethan.osrs.api.game.items.inventory</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.lifecycle">me.ethan.osrs.api.game.lifecycle</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic">me.ethan.osrs.api.game.magic</a></th>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.loadout">me.ethan.osrs.api.game.loadout</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic.rune">me.ethan.osrs.api.game.magic.rune</a></th>
+<td class="colLast">
+<div class="block">Rune identities, requirements, and rune-pouch state.</div>
+</td>
+</tr>
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.movement">me.ethan.osrs.api.game.movement</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.movement.reachability">me.ethan.osrs.api.game.movement.reachability</a></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.navigation.teleport">me.ethan.osrs.api.game.navigation.teleport</a></th>
+<td class="colLast">
+<div class="block">Public minigame-teleport state and control.</div>
+</td>
 </tr>
 <tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.prayer">me.ethan.osrs.api.game.prayer</a></th>
@@ -211,19 +245,27 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.actor">me.ethan.osrs.api.game.scene.actor</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.effect">me.ethan.osrs.api.game.scene.effect</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.item">me.ethan.osrs.api.game.scene.item</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.object">me.ethan.osrs.api.game.scene.object</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.projectile">me.ethan.osrs.api.game.scene.projectile</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.shop">me.ethan.osrs.api.game.shop</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
@@ -235,11 +277,19 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.vars">me.ethan.osrs.api.game.vars</a></th>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.trade">me.ethan.osrs.api.game.trade</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.vars">me.ethan.osrs.api.game.vars</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.widget">me.ethan.osrs.api.game.widget</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.world">me.ethan.osrs.api.game.world</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
@@ -483,6 +533,32 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tbody>
 </table>
 </li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.account">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="account/package-summary.html">me.ethan.osrs.api.game.account</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.account">GameFrame</a></th>
+<td class="colLast">
+<div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
+ and revision-gated state from the latest native frame.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="class-use/WorldMembership.html#me.ethan.osrs.api.game.account">WorldMembership</a></th>
+<td class="colLast">
+<div class="block">Membership classification of the currently selected world.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
 <li class="blockList"><a id="me.ethan.osrs.api.game.action">
 <!--   -->
 </a>
@@ -594,6 +670,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tbody>
 </table>
 </li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.deposit">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="deposit/package-summary.html">me.ethan.osrs.api.game.deposit</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.deposit">GameFrame</a></th>
+<td class="colLast">
+<div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
+ and revision-gated state from the latest native frame.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
 <li class="blockList"><a id="me.ethan.osrs.api.game.dialogue">
 <!--   -->
 </a>
@@ -608,6 +704,46 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colFirst" scope="row"><a href="class-use/Availability.html#me.ethan.osrs.api.game.dialogue">Availability</a></th>
 <td class="colLast">
 <div class="block">Explicit capability state; unsupported revision data never masquerades as an empty live value.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.exchange">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="exchange/package-summary.html">me.ethan.osrs.api.game.exchange</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.exchange">GameFrame</a></th>
+<td class="colLast">
+<div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
+ and revision-gated state from the latest native frame.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.house">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="house/package-summary.html">me.ethan.osrs.api.game.house</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.house">GameFrame</a></th>
+<td class="colLast">
+<div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
+ and revision-gated state from the latest native frame.</div>
 </td>
 </tr>
 </tbody>
@@ -649,8 +785,27 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Explicit capability state; unsupported revision data never masquerades as an empty live value.</div>
 </td>
 </tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.items.container">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="items/container/package-summary.html">me.ethan.osrs.api.game.items.container</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/Availability.html#me.ethan.osrs.api.game.items.container">Availability</a></th>
+<td class="colLast">
+<div class="block">Explicit capability state; unsupported revision data never masquerades as an empty live value.</div>
+</td>
+</tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.items">GameFrame</a></th>
+<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.items.container">GameFrame</a></th>
 <td class="colLast">
 <div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
  and revision-gated state from the latest native frame.</div>
@@ -704,18 +859,70 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tbody>
 </table>
 </li>
-<li class="blockList"><a id="me.ethan.osrs.api.game.magic">
+<li class="blockList"><a id="me.ethan.osrs.api.game.lifecycle">
 <!--   -->
 </a>
 <table class="useSummary">
-<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="magic/package-summary.html">me.ethan.osrs.api.game.magic</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="lifecycle/package-summary.html">me.ethan.osrs.api.game.lifecycle</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Class</th>
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tbody>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.magic">GameFrame</a></th>
+<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.lifecycle">GameFrame</a></th>
+<td class="colLast">
+<div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
+ and revision-gated state from the latest native frame.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.loadout">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="loadout/package-summary.html">me.ethan.osrs.api.game.loadout</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/Definitions.html#me.ethan.osrs.api.game.loadout">Definitions</a></th>
+<td class="colLast">
+<div class="block">Complete revision-owned definition API.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.loadout">GameFrame</a></th>
+<td class="colLast">
+<div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
+ and revision-gated state from the latest native frame.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.magic.rune">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="magic/rune/package-summary.html">me.ethan.osrs.api.game.magic.rune</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/Availability.html#me.ethan.osrs.api.game.magic.rune">Availability</a></th>
+<td class="colLast">
+<div class="block">Explicit capability state; unsupported revision data never masquerades as an empty live value.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.magic.rune">GameFrame</a></th>
 <td class="colLast">
 <div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
  and revision-gated state from the latest native frame.</div>
@@ -770,6 +977,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tbody>
 </table>
 </li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.navigation.teleport">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="navigation/teleport/package-summary.html">me.ethan.osrs.api.game.navigation.teleport</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.navigation.teleport">GameFrame</a></th>
+<td class="colLast">
+<div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
+ and revision-gated state from the latest native frame.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
 <li class="blockList"><a id="me.ethan.osrs.api.game.prayer">
 <!--   -->
 </a>
@@ -784,13 +1011,6 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colFirst" scope="row"><a href="class-use/Availability.html#me.ethan.osrs.api.game.prayer">Availability</a></th>
 <td class="colLast">
 <div class="block">Explicit capability state; unsupported revision data never masquerades as an empty live value.</div>
-</td>
-</tr>
-<tr class="rowColor">
-<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.prayer">GameFrame</a></th>
-<td class="colLast">
-<div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
- and revision-gated state from the latest native frame.</div>
 </td>
 </tr>
 </tbody>
@@ -827,10 +1047,35 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/Availability.html#me.ethan.osrs.api.game.scene">Availability</a></th>
+<td class="colLast">
+<div class="block">Explicit capability state; unsupported revision data never masquerades as an empty live value.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.scene">GameFrame</a></th>
 <td class="colLast">
 <div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
  and revision-gated state from the latest native frame.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.scene.actor">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="scene/actor/package-summary.html">me.ethan.osrs.api.game.scene.actor</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/Availability.html#me.ethan.osrs.api.game.scene.actor">Availability</a></th>
+<td class="colLast">
+<div class="block">Explicit capability state; unsupported revision data never masquerades as an empty live value.</div>
 </td>
 </tr>
 </tbody>
@@ -940,6 +1185,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tbody>
 </table>
 </li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.shop">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="shop/package-summary.html">me.ethan.osrs.api.game.shop</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.shop">GameFrame</a></th>
+<td class="colLast">
+<div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
+ and revision-gated state from the latest native frame.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
 <li class="blockList"><a id="me.ethan.osrs.api.game.skills">
 <!--   -->
 </a>
@@ -971,6 +1236,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.tab">GameFrame</a></th>
+<td class="colLast">
+<div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
+ and revision-gated state from the latest native frame.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.trade">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="trade/package-summary.html">me.ethan.osrs.api.game.trade</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.trade">GameFrame</a></th>
 <td class="colLast">
 <div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
  and revision-gated state from the latest native frame.</div>
@@ -1012,6 +1297,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colFirst" scope="row"><a href="class-use/Availability.html#me.ethan.osrs.api.game.widget">Availability</a></th>
 <td class="colLast">
 <div class="block">Explicit capability state; unsupported revision data never masquerades as an empty live value.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.world">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game</a> used by <a href="world/package-summary.html">me.ethan.osrs.api.game.world</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/GameFrame.html#me.ethan.osrs.api.game.world">GameFrame</a></th>
+<td class="colLast">
+<div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
+ and revision-gated state from the latest native frame.</div>
 </td>
 </tr>
 </tbody>

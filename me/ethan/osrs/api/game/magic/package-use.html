@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -115,6 +110,12 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic.spell">me.ethan.osrs.api.game.magic.spell</a></th>
+<td class="colLast">
+<div class="block">Spell metadata, requirements, catalog lookup, and castability diagnostics.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.magic">me.ethan.osrs.api.query.magic</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -151,18 +152,6 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/Rune.html#me.ethan.osrs.api.game.magic">Rune</a></th>
-<td class="colLast">
-<div class="block">Rune families, including combination-rune and elemental equipment substitutions.</div>
-</td>
-</tr>
-<tr class="rowColor">
-<th class="colFirst" scope="row"><a href="class-use/RuneRequirement.html#me.ethan.osrs.api.game.magic">RuneRequirement</a></th>
-<td class="colLast">
-<div class="block">One immutable rune cost.</div>
-</td>
-</tr>
-<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/Spell.html#me.ethan.osrs.api.game.magic">Spell</a></th>
 <td class="colLast">
 <div class="block">Immutable, frame-bound spell discovered from the active spellbook component tree.</div>
@@ -173,28 +162,27 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/SpellCastability.html#me.ethan.osrs.api.game.magic">SpellCastability</a></th>
+<th class="colFirst" scope="row"><a href="class-use/SpellbookFilter.html#me.ethan.osrs.api.game.magic">SpellbookFilter</a></th>
 <td class="colLast">
-<div class="block">Complete, same-frame explanation of whether a catalogued spell can be cast.</div>
+<div class="block">Client spellbook filters.</div>
 </td>
 </tr>
-<tr class="rowColor">
-<th class="colFirst" scope="row"><a href="class-use/SpellCastFailure.html#me.ethan.osrs.api.game.magic">SpellCastFailure</a></th>
-<td class="colLast">
-<div class="block">Fail-closed reasons returned by <a href="Magic.html#castability(java.lang.String)"><code>Magic.castability(String)</code></a>.</div>
-</td>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.magic.spell">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.magic</a> used by <a href="spell/package-summary.html">me.ethan.osrs.api.game.magic.spell</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
 </tr>
+<tbody>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/SpellDefinition.html#me.ethan.osrs.api.game.magic">SpellDefinition</a></th>
-<td class="colLast">
-<div class="block">Revision-neutral spell requirements plus optional fixed teleport landing metadata.</div>
-</td>
-</tr>
-<tr class="rowColor">
-<th class="colFirst" scope="row"><a href="class-use/SpellLanding.html#me.ethan.osrs.api.game.magic">SpellLanding</a></th>
-<td class="colLast">
-<div class="block">One fixed spell landing, optionally selected by an exact live varbit value.</div>
-</td>
+<th class="colFirst" scope="row"><a href="class-use/Spellbook.html#me.ethan.osrs.api.game.magic.spell">Spellbook</a></th>
+<td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
 </table>
@@ -214,6 +202,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">
 <div class="block">Immutable, frame-bound spell discovered from the active spellbook component tree.</div>
 </td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="class-use/Spellbook.html#me.ethan.osrs.api.query.magic">Spellbook</a></th>
+<td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
 </table>

@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -113,13 +108,19 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="Cannon.html" title="class in me.ethan.osrs.api.game.combat">Cannon</a></th>
+<td class="colLast">
+<div class="block">Immutable Dwarf multicannon state derived from the current frame's ordinary player variables.</div>
+</td>
+</tr>
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="Combat.html" title="class in me.ethan.osrs.api.game.combat">Combat</a></th>
 <td class="colLast">
 <div class="block">Frame-scoped combat helpers for bossing and PvM: HP gates, special energy, attack, and stand
  positions around targets.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="CombatPositions.html" title="class in me.ethan.osrs.api.game.combat">CombatPositions</a></th>
 <td class="colLast">
 <div class="block">Pure geometry helpers for combat stand tiles.</div>
@@ -137,12 +138,18 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="AttackStyle.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyle</a></th>
+<td class="colLast">
+<div class="block">Semantic combat training style.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="AttackStyleSlot.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyleSlot</a></th>
 <td class="colLast">
 <div class="block">Selected combat-button slot.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="PoisonStatus.html" title="enum in me.ethan.osrs.api.game.combat">PoisonStatus</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>

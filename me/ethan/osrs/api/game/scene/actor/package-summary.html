@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -120,33 +115,21 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="ActorSpotAnimation.html" title="class in me.ethan.osrs.api.game.scene.actor">ActorSpotAnimation</a></th>
-<td class="colLast">
-<div class="block">One active actor-attached graphic with its live client animation state.</div>
-</td>
-</tr>
-<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="InteractionTarget.html" title="class in me.ethan.osrs.api.game.scene.actor">InteractionTarget</a></th>
 <td class="colLast">
 <div class="block">Immutable target identity; scene entities remain identifiable before the scene-object API lands.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a></th>
 <td class="colLast">
 <div class="block">An NPC actor: adds the definition id, combat level, and footprint size.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="NpcDefinition.html" title="class in me.ethan.osrs.api.game.scene.actor">NpcDefinition</a></th>
 <td class="colLast">
 <div class="block">Immutable NPC composition.</div>
-</td>
-</tr>
-<tr class="altColor">
-<th class="colFirst" scope="row"><a href="NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor">NpcOverheadIcon</a></th>
-<td class="colLast">
-<div class="block">Sparse NPC head-icon reference: sprite archive plus index within that archive.</div>
 </td>
 </tr>
 <tr class="rowColor">
@@ -156,12 +139,6 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="PlayerAppearance.html" title="class in me.ethan.osrs.api.game.scene.actor">PlayerAppearance</a></th>
-<td class="colLast">
-<div class="block">Immutable decoded player composition captured with its actor frame.</div>
-</td>
-</tr>
-<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="SceneActors.html" title="class in me.ethan.osrs.api.game.scene.actor">SceneActors</a></th>
 <td class="colLast">
 <div class="block">Turns a raw native <code>ActorSnapshot</code> into typed, immutable <a href="Player.html" title="class in me.ethan.osrs.api.game.scene.actor"><code>Player</code></a> and <a href="Npc.html" title="class in me.ethan.osrs.api.game.scene.actor"><code>Npc</code></a>
@@ -183,18 +160,6 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colFirst" scope="row"><a href="ActorType.html" title="enum in me.ethan.osrs.api.game.scene.actor">ActorType</a></th>
 <td class="colLast">
 <div class="block">Stable public actor category; native wire enums do not leak into the bot API.</div>
-</td>
-</tr>
-<tr class="rowColor">
-<th class="colFirst" scope="row"><a href="EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a></th>
-<td class="colLast">
-<div class="block">Equipment / appearance slot identity.</div>
-</td>
-</tr>
-<tr class="altColor">
-<th class="colFirst" scope="row"><a href="HeadIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor">HeadIcon</a></th>
-<td class="colLast">
-<div class="block">Semantic prayer/head-icon sprite indexes used by RuneLite and SimpleBotOSRS.</div>
 </td>
 </tr>
 <tr class="rowColor">

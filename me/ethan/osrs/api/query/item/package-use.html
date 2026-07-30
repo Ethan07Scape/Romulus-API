@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -107,12 +102,46 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items">me.ethan.osrs.api.game.items</a></th>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.bank">me.ethan.osrs.api.game.bank</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items">me.ethan.osrs.api.game.items</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.container">me.ethan.osrs.api.game.items.container</a></th>
+<td class="colLast">
+<div class="block">Stable item-container views and the facade joining inventory, equipment, bank, and specialized
+ storage.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.equipment">me.ethan.osrs.api.game.items.equipment</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.item">me.ethan.osrs.api.query.item</a></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.bank">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.query.item</a> used by <a href="../../game/bank/package-summary.html">me.ethan.osrs.api.game.bank</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/BankItemQuery.html#me.ethan.osrs.api.game.bank">BankItemQuery</a></th>
+<td class="colLast">
+<div class="block">Immutable query over bank rows captured from one frame.</div>
+</td>
 </tr>
 </tbody>
 </table>
@@ -136,6 +165,44 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tbody>
 </table>
 </li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.items.container">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.query.item</a> used by <a href="../../game/items/container/package-summary.html">me.ethan.osrs.api.game.items.container</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/ItemQuery.html#me.ethan.osrs.api.game.items.container">ItemQuery</a></th>
+<td class="colLast">
+<div class="block">Fluent query over items from one immutable container snapshot.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.items.equipment">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.query.item</a> used by <a href="../../game/items/equipment/package-summary.html">me.ethan.osrs.api.game.items.equipment</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/EquippedItemQuery.html#me.ethan.osrs.api.game.items.equipment">EquippedItemQuery</a></th>
+<td class="colLast">
+<div class="block">Immutable query over equipped items captured from one frame.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
 <li class="blockList"><a id="me.ethan.osrs.api.query.item">
 <!--   -->
 </a>
@@ -146,6 +213,18 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/BankItemQuery.html#me.ethan.osrs.api.query.item">BankItemQuery</a></th>
+<td class="colLast">
+<div class="block">Immutable query over bank rows captured from one frame.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="class-use/EquippedItemQuery.html#me.ethan.osrs.api.query.item">EquippedItemQuery</a></th>
+<td class="colLast">
+<div class="block">Immutable query over equipped items captured from one frame.</div>
+</td>
+</tr>
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ItemQuery.html#me.ethan.osrs.api.query.item">ItemQuery</a></th>
 <td class="colLast">

@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -111,7 +106,15 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.loadout">me.ethan.osrs.api.game.loadout</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.actor">me.ethan.osrs.api.game.scene.actor</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.item">me.ethan.osrs.api.query.item</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -210,6 +213,78 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </section>
 </li>
 <li class="blockList">
+<section><a id="me.ethan.osrs.api.game.loadout">
+<!--   -->
+</a>
+<h3>Uses of <a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a> in <a href="../../../loadout/package-summary.html">me.ethan.osrs.api.game.loadout</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../../loadout/package-summary.html">me.ethan.osrs.api.game.loadout</a> that return <a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">EquipmentRequirement.</span><code><span class="memberNameLink"><a href="../../../loadout/EquipmentRequirement.html#slot()">slot</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../../loadout/package-summary.html">me.ethan.osrs.api.game.loadout</a> that return types with arguments of type <a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Map.html?is-external=true" title="class or interface in java.util" class="externalLink">Map</a>&lt;<a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a>,&#8203;<a href="../../../loadout/EquipmentRequirement.html" title="class in me.ethan.osrs.api.game.loadout">EquipmentRequirement</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Loadout.</span><code><span class="memberNameLink"><a href="../../../loadout/Loadout.html#equipment()">equipment</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">LoadoutIssue.</span><code><span class="memberNameLink"><a href="../../../loadout/LoadoutIssue.html#slot()">slot</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../../loadout/package-summary.html">me.ethan.osrs.api.game.loadout</a> with parameters of type <a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../../../loadout/Loadout.Builder.html" title="class in me.ethan.osrs.api.game.loadout">Loadout.Builder</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Loadout.Builder.</span><code><span class="memberNameLink"><a href="../../../loadout/Loadout.Builder.html#equipment(me.ethan.osrs.api.game.scene.actor.EquipmentSlot,me.ethan.osrs.api.game.items.ItemSelector)">equipment</a></span>&#8203;(<a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a>&nbsp;slot,
+         <a href="../../../items/ItemSelector.html" title="class in me.ethan.osrs.api.game.items">ItemSelector</a>&nbsp;items)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
+<caption><span>Constructors in <a href="../../../loadout/package-summary.html">me.ethan.osrs.api.game.loadout</a> with parameters of type <a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Constructor</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../../loadout/EquipmentRequirement.html#%3Cinit%3E(me.ethan.osrs.api.game.scene.actor.EquipmentSlot,me.ethan.osrs.api.game.items.ItemSelector)">EquipmentRequirement</a></span>&#8203;(<a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a>&nbsp;slot,
+                    <a href="../../../items/ItemSelector.html" title="class in me.ethan.osrs.api.game.items">ItemSelector</a>&nbsp;items)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
 <section><a id="me.ethan.osrs.api.game.scene.actor">
 <!--   -->
 </a>
@@ -260,6 +335,28 @@ the order they are declared.</div>
 <tr class="altColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">PlayerAppearance.</span><code><span class="memberNameLink"><a href="../PlayerAppearance.html#rawEquipment(me.ethan.osrs.api.game.scene.actor.EquipmentSlot)">rawEquipment</a></span>&#8203;(<a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a>&nbsp;slot)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.query.item">
+<!--   -->
+</a>
+<h3>Uses of <a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a> in <a href="../../../../query/item/package-summary.html">me.ethan.osrs.api.query.item</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../../../query/item/package-summary.html">me.ethan.osrs.api.query.item</a> with parameters of type <a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../../../../query/item/EquippedItemQuery.html" title="class in me.ethan.osrs.api.query.item">EquippedItemQuery</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">EquippedItemQuery.</span><code><span class="memberNameLink"><a href="../../../../query/item/EquippedItemQuery.html#slots(me.ethan.osrs.api.game.scene.actor.EquipmentSlot...)">slots</a></span>&#8203;(<a href="../EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a>...&nbsp;slots)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>

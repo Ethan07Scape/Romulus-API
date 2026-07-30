@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -115,8 +110,11 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items">me.ethan.osrs.api.game.items</a></th>
-<td class="colLast">&nbsp;</td>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.container">me.ethan.osrs.api.game.items.container</a></th>
+<td class="colLast">
+<div class="block">Stable item-container views and the facade joining inventory, equipment, bank, and specialized
+ storage.</div>
+</td>
 </tr>
 </tbody>
 </table>
@@ -190,12 +188,12 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </section>
 </li>
 <li class="blockList">
-<section><a id="me.ethan.osrs.api.game.items">
+<section><a id="me.ethan.osrs.api.game.items.container">
 <!--   -->
 </a>
-<h3>Uses of <a href="../Bank.html" title="class in me.ethan.osrs.api.game.bank">Bank</a> in <a href="../../items/package-summary.html">me.ethan.osrs.api.game.items</a></h3>
+<h3>Uses of <a href="../Bank.html" title="class in me.ethan.osrs.api.game.bank">Bank</a> in <a href="../../items/container/package-summary.html">me.ethan.osrs.api.game.items.container</a></h3>
 <table class="useSummary">
-<caption><span>Methods in <a href="../../items/package-summary.html">me.ethan.osrs.api.game.items</a> that return <a href="../Bank.html" title="class in me.ethan.osrs.api.game.bank">Bank</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Methods in <a href="../../items/container/package-summary.html">me.ethan.osrs.api.game.items.container</a> that return <a href="../Bank.html" title="class in me.ethan.osrs.api.game.bank">Bank</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
 <th class="colSecond" scope="col">Method</th>
@@ -204,7 +202,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="../Bank.html" title="class in me.ethan.osrs.api.game.bank">Bank</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../../items/ItemContainers.html#bank()">bank</a></span>()</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../../items/container/ItemContainers.html#bank()">bank</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Bank storage view while the bank UI is open.</div>
 </td>

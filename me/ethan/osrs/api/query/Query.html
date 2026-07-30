@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -138,13 +133,13 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </dl>
 <dl>
 <dt>Direct Known Subclasses:</dt>
-<dd><code><a href="definition/ItemDefinitionQuery.html" title="class in me.ethan.osrs.api.query.definition">ItemDefinitionQuery</a></code>, <code><a href="item/ItemQuery.html" title="class in me.ethan.osrs.api.query.item">ItemQuery</a></code>, <code><a href="LocatableQuery.html" title="class in me.ethan.osrs.api.query">LocatableQuery</a></code>, <code><a href="definition/NpcDefinitionQuery.html" title="class in me.ethan.osrs.api.query.definition">NpcDefinitionQuery</a></code>, <code><a href="definition/ObjectDefinitionQuery.html" title="class in me.ethan.osrs.api.query.definition">ObjectDefinitionQuery</a></code>, <code><a href="magic/SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a></code>, <code><a href="widget/WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code></dd>
+<dd><code><a href="item/BankItemQuery.html" title="class in me.ethan.osrs.api.query.item">BankItemQuery</a></code>, <code><a href="item/EquippedItemQuery.html" title="class in me.ethan.osrs.api.query.item">EquippedItemQuery</a></code>, <code><a href="definition/ItemDefinitionQuery.html" title="class in me.ethan.osrs.api.query.definition">ItemDefinitionQuery</a></code>, <code><a href="item/ItemQuery.html" title="class in me.ethan.osrs.api.query.item">ItemQuery</a></code>, <code><a href="LocatableQuery.html" title="class in me.ethan.osrs.api.query">LocatableQuery</a></code>, <code><a href="definition/NpcDefinitionQuery.html" title="class in me.ethan.osrs.api.query.definition">NpcDefinitionQuery</a></code>, <code><a href="definition/ObjectDefinitionQuery.html" title="class in me.ethan.osrs.api.query.definition">ObjectDefinitionQuery</a></code>, <code><a href="magic/SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a></code>, <code><a href="widget/WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></code>, <code><a href="../game/world/WorldQuery.html" title="class in me.ethan.osrs.api.game.world">WorldQuery</a></code></dd>
 </dl>
 <hr>
 <pre>public abstract class <span class="typeNameLabel">Query&lt;T,&#8203;Q extends Query&lt;T,&#8203;Q&gt;&gt;</span>
 extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true" title="class or interface in java.lang" class="externalLink">Object</a></pre>
 <div class="block">Immutable, self-typed query over one already-coherent game snapshot. Subclasses keep fluent return
- types through <code>recreate(java.util.List&lt;T&gt;, java.util.List&lt;java.util.function.Predicate&lt;? super T&gt;&gt;, java.util.Comparator&lt;? super T&gt;, int, int, me.ethan.osrs.api.query.QueryScope)</code>.</div>
+ types through <a href="#recreate(java.util.List,java.util.List,java.util.Comparator,int,int,me.ethan.osrs.api.query.QueryScope)"><code>recreate(java.util.List&lt;T&gt;, java.util.List&lt;java.util.function.Predicate&lt;? super T&gt;&gt;, java.util.Comparator&lt;? super T&gt;, int, int, me.ethan.osrs.api.query.QueryScope)</code></a>.</div>
 </li>
 </ul>
 </div>

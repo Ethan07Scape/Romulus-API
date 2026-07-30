@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -159,16 +154,6 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
     int&nbsp;slot)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
-<th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a href="#%3Cinit%3E(int,int,int,me.ethan.osrs.api.game.items.ItemDefinition,me.ethan.osrs.internal.interaction.item.ItemInteractionHandle)">Item</a></span>&#8203;(int&nbsp;id,
-    int&nbsp;quantity,
-    int&nbsp;slot,
-    <a href="ItemDefinition.html" title="class in me.ethan.osrs.api.game.items">ItemDefinition</a>&nbsp;definition,
-    me.ethan.osrs.internal.interaction.item.ItemInteractionHandle&nbsp;interactions)</code></th>
-<td class="colLast">
-<div class="block">Frame construction: definition + interaction handle for this slot row.</div>
-</td>
-</tr>
 </table>
 </li>
 </ul>
@@ -265,6 +250,13 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#slot()">slot</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
+<tr id="i14" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#useOn(me.ethan.osrs.api.game.scene.object.TileObject)">useOn</a></span>&#8203;(<a href="../scene/object/TileObject.html" title="class in me.ethan.osrs.api.game.scene.object">TileObject</a>&nbsp;target)</code></th>
+<td class="colLast">
+<div class="block">Uses this exact backpack item on an exact same-frame scene object.</div>
+</td>
+</tr>
 </table>
 <ul class="blockList">
 <li class="blockList"><a id="methods.inherited.from.class.java.lang.Object">
@@ -292,26 +284,12 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <a id="&lt;init&gt;(int,int,int)">
 <!--   -->
 </a>
-<ul class="blockList">
-<li class="blockList">
-<h4>Item</h4>
-<pre>public&nbsp;Item&#8203;(int&nbsp;id,
-            int&nbsp;quantity,
-            int&nbsp;slot)</pre>
-</li>
-</ul>
-<a id="&lt;init&gt;(int,int,int,me.ethan.osrs.api.game.items.ItemDefinition,me.ethan.osrs.internal.interaction.item.ItemInteractionHandle)">
-<!--   -->
-</a>
 <ul class="blockListLast">
 <li class="blockList">
 <h4>Item</h4>
 <pre>public&nbsp;Item&#8203;(int&nbsp;id,
             int&nbsp;quantity,
-            int&nbsp;slot,
-            <a href="ItemDefinition.html" title="class in me.ethan.osrs.api.game.items">ItemDefinition</a>&nbsp;definition,
-            me.ethan.osrs.internal.interaction.item.ItemInteractionHandle&nbsp;interactions)</pre>
-<div class="block">Frame construction: definition + interaction handle for this slot row.</div>
+            int&nbsp;slot)</pre>
 </li>
 </ul>
 </li>
@@ -433,6 +411,16 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <h4>interact</h4>
 <pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&nbsp;interact&#8203;(int&nbsp;operation)</pre>
 <div class="block">Dispatches an exact JSON-defined component operation. Prefer named interactions in scripts.</div>
+</li>
+</ul>
+<a id="useOn(me.ethan.osrs.api.game.scene.object.TileObject)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>useOn</h4>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&nbsp;useOn&#8203;(<a href="../scene/object/TileObject.html" title="class in me.ethan.osrs.api.game.scene.object">TileObject</a>&nbsp;target)</pre>
+<div class="block">Uses this exact backpack item on an exact same-frame scene object.</div>
 </li>
 </ul>
 <a id="consume()">

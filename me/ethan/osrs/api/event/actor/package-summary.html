@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -106,6 +101,30 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="ActorAnimationChanged.html" title="class in me.ethan.osrs.api.event.actor">ActorAnimationChanged</a></th>
+<td class="colLast">
+<div class="block">Edge-triggered action-animation change for a stable actor index.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="ActorDied.html" title="class in me.ethan.osrs.api.event.actor">ActorDied</a></th>
+<td class="colLast">
+<div class="block">Health-gauge transition from alive to zero for a stable actor.</div>
+</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="ActorTargetChanged.html" title="class in me.ethan.osrs.api.event.actor">ActorTargetChanged</a></th>
+<td class="colLast">
+<div class="block">Edge-triggered interaction-target transition for a stable actor index.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="HitsplatApplied.html" title="class in me.ethan.osrs.api.event.actor">HitsplatApplied</a></th>
+<td class="colLast">
+<div class="block">Edge-triggered event for a newly observed active hitsplat on a stable actor.</div>
+</td>
+</tr>
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="NpcChanged.html" title="class in me.ethan.osrs.api.event.actor">NpcChanged</a></th>
 <td class="colLast">

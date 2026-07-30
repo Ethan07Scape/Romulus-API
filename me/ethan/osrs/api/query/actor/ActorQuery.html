@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10,"i28":10,"i29":10,"i30":10,"i31":10,"i32":10,"i33":10,"i34":10,"i35":10,"i36":10,"i37":10,"i38":10,"i39":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -195,100 +190,189 @@ extends <a href="../LocatableQuery.html" title="class in me.ethan.osrs.api.query
 </tr>
 <tr id="i4" class="altColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#animations(int...)">animations</a></span>&#8203;(int...&nbsp;ids)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#animating(boolean)">animating</a></span>&#8203;(boolean&nbsp;expected)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i5" class="rowColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#at(me.ethan.osrs.api.game.position.Position)">at</a></span>&#8203;(<a href="../../game/position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;position)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#animations(int...)">animations</a></span>&#8203;(int...&nbsp;ids)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i6" class="altColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#dead()">dead</a></span>()</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#at(me.ethan.osrs.api.game.position.Position)">at</a></span>&#8203;(<a href="../../game/position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;position)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i7" class="rowColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#healthBelow(int)">healthBelow</a></span>&#8203;(int&nbsp;percent)</code></th>
-<td class="colLast">&nbsp;</td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attackable(int)">attackable</a></span>&#8203;(int&nbsp;maximumRange)</code></th>
+<td class="colLast">
+<div class="block">Keep living actors within <code>maximumRange</code> whose footprint has projectile line of sight
+ from the local player.</div>
+</td>
 </tr>
 <tr id="i8" class="altColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#inArea(me.ethan.osrs.api.game.position.Area)">inArea</a></span>&#8203;(<a href="../../game/position/Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;area)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#dead()">dead</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i9" class="rowColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#inCombat()">inCombat</a></span>()</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#health(int)">health</a></span>&#8203;(int&nbsp;percent)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i10" class="altColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#indexes(int...)">indexes</a></span>&#8203;(int...&nbsp;indexes)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#health(int,int)">health</a></span>&#8203;(int&nbsp;minimum,
+      int&nbsp;maximum)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i11" class="rowColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#interacting()">interacting</a></span>()</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#healthBelow(int)">healthBelow</a></span>&#8203;(int&nbsp;percent)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i12" class="altColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#movingAnimations(int...)">movingAnimations</a></span>&#8203;(int...&nbsp;ids)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#idle()">idle</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i13" class="rowColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nameContains(java.lang.String)">nameContains</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;value)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#inArea(me.ethan.osrs.api.game.position.Area)">inArea</a></span>&#8203;(<a href="../../game/position/Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;area)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i14" class="altColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#names(java.lang.String...)">names</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>...&nbsp;names)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#inCombat()">inCombat</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i15" class="rowColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#onPlane(int)">onPlane</a></span>&#8203;(int&nbsp;plane)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#indexes(int...)">indexes</a></span>&#8203;(int...&nbsp;indexes)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i16" class="altColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#onScreen()">onScreen</a></span>()</code></th>
-<td class="colLast">&nbsp;</td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#interactable()">interactable</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Keep actors that have at least one path-reachable adjacent interaction tile.</div>
+</td>
 </tr>
 <tr id="i17" class="rowColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#spotAnimationFrames(int...)">spotAnimationFrames</a></span>&#8203;(int...&nbsp;frames)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#interacting()">interacting</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i18" class="altColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#spotAnimationIds(int...)">spotAnimationIds</a></span>&#8203;(int...&nbsp;ids)</code></th>
-<td class="colLast">&nbsp;</td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#lineOfSight()">lineOfSight</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Keep actors with projectile line of sight from the bound frame's local player.</div>
+</td>
 </tr>
 <tr id="i19" class="rowColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#spotAnimationSlots(int...)">spotAnimationSlots</a></span>&#8203;(int...&nbsp;slots)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#moving()">moving</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i20" class="altColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#targeted()">targeted</a></span>()</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#moving(boolean)">moving</a></span>&#8203;(boolean&nbsp;expected)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i21" class="rowColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#targeting(me.ethan.osrs.api.game.scene.actor.Actor)">targeting</a></span>&#8203;(<a href="../../game/scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#movingAnimations(int...)">movingAnimations</a></span>&#8203;(int...&nbsp;ids)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i22" class="altColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#visible()">visible</a></span>()</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nameContains(java.lang.String)">nameContains</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;value)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i23" class="rowColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#names(java.lang.String...)">names</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>...&nbsp;names)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i24" class="altColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#onPlane(int)">onPlane</a></span>&#8203;(int&nbsp;plane)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i25" class="rowColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#onScreen()">onScreen</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i26" class="altColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#overheadText(java.lang.String...)">overheadText</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>...&nbsp;values)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i27" class="rowColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#overheadTextContains(java.lang.String)">overheadTextContains</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;value)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i28" class="altColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#routeLength(int,int)">routeLength</a></span>&#8203;(int&nbsp;minimum,
+           int&nbsp;maximum)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i29" class="rowColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#spotAnimationFrames(int...)">spotAnimationFrames</a></span>&#8203;(int...&nbsp;frames)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i30" class="altColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#spotAnimationIds(int...)">spotAnimationIds</a></span>&#8203;(int...&nbsp;ids)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i31" class="rowColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#spotAnimationSlots(int...)">spotAnimationSlots</a></span>&#8203;(int...&nbsp;slots)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i32" class="altColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stationary()">stationary</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i33" class="rowColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#targeted()">targeted</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i34" class="altColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#targetedBy(me.ethan.osrs.api.game.scene.actor.Actor...)">targetedBy</a></span>&#8203;(<a href="../../game/scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>...&nbsp;sources)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i35" class="rowColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#targeting(me.ethan.osrs.api.game.scene.actor.Actor)">targeting</a></span>&#8203;(<a href="../../game/scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i36" class="altColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#targetingAny(me.ethan.osrs.api.game.scene.actor.Actor...)">targetingAny</a></span>&#8203;(<a href="../../game/scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>...&nbsp;targets)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i37" class="rowColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#visible()">visible</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i38" class="altColor">
+<td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#withHealthBar()">withHealthBar</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i39" class="rowColor">
 <td class="colFirst"><code><a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#withSpotAnimations()">withSpotAnimations</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
@@ -432,6 +516,61 @@ extends <a href="../LocatableQuery.html" title="class in me.ethan.osrs.api.query
 <pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;animating()</pre>
 </li>
 </ul>
+<a id="animating(boolean)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>animating</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;animating&#8203;(boolean&nbsp;expected)</pre>
+</li>
+</ul>
+<a id="moving()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>moving</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;moving()</pre>
+</li>
+</ul>
+<a id="moving(boolean)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>moving</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;moving&#8203;(boolean&nbsp;expected)</pre>
+</li>
+</ul>
+<a id="stationary()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>stationary</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;stationary()</pre>
+</li>
+</ul>
+<a id="idle()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>idle</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;idle()</pre>
+</li>
+</ul>
+<a id="routeLength(int,int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>routeLength</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;routeLength&#8203;(int&nbsp;minimum,
+                     int&nbsp;maximum)</pre>
+</li>
+</ul>
 <a id="animations(int...)">
 <!--   -->
 </a>
@@ -540,13 +679,110 @@ extends <a href="../LocatableQuery.html" title="class in me.ethan.osrs.api.query
 <pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;targeting&#8203;(<a href="../../game/scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</pre>
 </li>
 </ul>
+<a id="targetingAny(me.ethan.osrs.api.game.scene.actor.Actor...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>targetingAny</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;targetingAny&#8203;(<a href="../../game/scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>...&nbsp;targets)</pre>
+</li>
+</ul>
+<a id="targetedBy(me.ethan.osrs.api.game.scene.actor.Actor...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>targetedBy</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;targetedBy&#8203;(<a href="../../game/scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>...&nbsp;sources)</pre>
+</li>
+</ul>
+<a id="withHealthBar()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>withHealthBar</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;withHealthBar()</pre>
+</li>
+</ul>
+<a id="health(int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>health</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;health&#8203;(int&nbsp;percent)</pre>
+</li>
+</ul>
+<a id="health(int,int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>health</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;health&#8203;(int&nbsp;minimum,
+                int&nbsp;maximum)</pre>
+</li>
+</ul>
+<a id="overheadText(java.lang.String...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>overheadText</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;overheadText&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>...&nbsp;values)</pre>
+</li>
+</ul>
+<a id="overheadTextContains(java.lang.String)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>overheadTextContains</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;overheadTextContains&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;value)</pre>
+</li>
+</ul>
 <a id="healthBelow(int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>healthBelow</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;healthBelow&#8203;(int&nbsp;percent)</pre>
+</li>
+</ul>
+<a id="lineOfSight()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>lineOfSight</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;lineOfSight()</pre>
+<div class="block">Keep actors with projectile line of sight from the bound frame's local player. Missing scope
+ or collision capture fails closed.</div>
+</li>
+</ul>
+<a id="attackable(int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>attackable</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;attackable&#8203;(int&nbsp;maximumRange)</pre>
+<div class="block">Keep living actors within <code>maximumRange</code> whose footprint has projectile line of sight
+ from the local player.</div>
+</li>
+</ul>
+<a id="interactable()">
 <!--   -->
 </a>
 <ul class="blockListLast">
 <li class="blockList">
-<h4>healthBelow</h4>
-<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;healthBelow&#8203;(int&nbsp;percent)</pre>
+<h4>interactable</h4>
+<pre class="methodSignature">public&nbsp;<a href="ActorQuery.html" title="type parameter in ActorQuery">Q</a>&nbsp;interactable()</pre>
+<div class="block">Keep actors that have at least one path-reachable adjacent interaction tile. This is stronger
+ than checking whether the actor's occupied tile itself belongs to the collision flood.</div>
 </li>
 </ul>
 </li>

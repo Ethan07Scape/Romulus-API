@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -208,6 +203,23 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </a>
 <h3>Uses of <a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a> in <a href="../../combat/package-summary.html">me.ethan.osrs.api.game.combat</a></h3>
 <table class="useSummary">
+<caption><span>Methods in <a href="../../combat/package-summary.html">me.ethan.osrs.api.game.combat</a> that return types with arguments of type <a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Cannon.</span><code><span class="memberNameLink"><a href="../../combat/Cannon.html#area()">area</a></span>()</code></th>
+<td class="colLast">
+<div class="block">The cannon's 3x3 occupied/rotation footprint.</div>
+</td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
 <caption><span>Methods in <a href="../../combat/package-summary.html">me.ethan.osrs.api.game.combat</a> with parameters of type <a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
@@ -324,12 +336,20 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#canAttack(me.ethan.osrs.api.game.position.Area,int)">canAttack</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint,
+         int&nbsp;maximumRange)</code></th>
+<td class="colLast">
+<div class="block">Combat reachability gate: target footprint is within range and has projectile line of sight.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#canInteract(me.ethan.osrs.api.game.position.Area)">canInteract</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint)</code></th>
 <td class="colLast">
 <div class="block">True when the local player can path to a stand tile adjacent to (or on) <code>footprint</code>.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#canInteract(me.ethan.osrs.api.game.position.Area,int)">canInteract</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint,
            int&nbsp;maxChebyshev)</code></th>
@@ -338,25 +358,47 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
  <code>maxChebyshev</code> of the local origin (cheap range gate before pathing matters).</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#canReach(me.ethan.osrs.api.game.position.Area)">canReach</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;area)</code></th>
 <td class="colLast">
 <div class="block">True when any tile of <code>area</code> is path-reachable from the local player.</div>
 </td>
 </tr>
+<tr class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#hasLineOfSight(me.ethan.osrs.api.game.position.Area)">hasLineOfSight</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint)</code></th>
+<td class="colLast">
+<div class="block">True when at least one tile of the target footprint is visible from the local player.</div>
+</td>
+</tr>
 <tr class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#hasLineOfSight(me.ethan.osrs.api.game.position.Position,me.ethan.osrs.api.game.position.Area)">hasLineOfSight</a></span>&#8203;(<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;from,
+              <a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint)</code></th>
+<td class="colLast">
+<div class="block">True when at least one tile of <code>footprint</code> is visible from an arbitrary captured tile.</div>
+</td>
+</tr>
+<tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Reachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/Reachability.html#interactionTiles(me.ethan.osrs.api.game.position.Area)">interactionTiles</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint)</code></th>
 <td class="colLast">
 <div class="block">Reachable tiles in or adjacent to <code>footprint</code> (Chebyshev expand 1).</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Reachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/Reachability.html#intersects(me.ethan.osrs.api.game.position.Area)">intersects</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;area)</code></th>
 <td class="colLast">
 <div class="block">True when any tile of the footprint is path-reachable from the flood origin.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#nearestInteractionTile(me.ethan.osrs.api.game.position.Area)">nearestInteractionTile</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint)</code></th>
+<td class="colLast">
+<div class="block">Nearest interaction tile by collision-path distance rather than straight-line distance.</div>
 </td>
 </tr>
 <tr class="rowColor">
@@ -368,6 +410,13 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#pathToInteraction(me.ethan.osrs.api.game.position.Area)">pathToInteraction</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint)</code></th>
+<td class="colLast">
+<div class="block">One shortest path to the nearest reachable stand tile for an entity footprint.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">FrameReachability.</span><code><span class="memberNameLink"><a href="../../movement/reachability/FrameReachability.html#reachableInteractionTiles(me.ethan.osrs.api.game.position.Area)">reachableInteractionTiles</a></span>&#8203;(<a href="../Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint)</code></th>
 <td class="colLast">

@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -161,55 +156,91 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </tr>
 <tr id="i0" class="altColor">
 <td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#allowExtendedPortableTeleports(boolean)">allowExtendedPortableTeleports</a></span>&#8203;(boolean&nbsp;allowed)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i1" class="rowColor">
+<td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#allowNetworkTransports(boolean)">allowNetworkTransports</a></span>&#8203;(boolean&nbsp;allowed)</code></th>
+<td class="colLast">
+<div class="block">Controls menu-driven travel networks without changing legacy object/NPC transport policy.</div>
+</td>
+</tr>
+<tr id="i2" class="altColor">
+<td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#allowPortableTeleports(boolean)">allowPortableTeleports</a></span>&#8203;(boolean&nbsp;allowed)</code></th>
 <td class="colLast">
 <div class="block">Controls both tablet/item teleports and inventory/equipment jewellery teleports.</div>
 </td>
 </tr>
-<tr id="i1" class="rowColor">
+<tr id="i3" class="rowColor">
+<td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#allowSpecialTransports(boolean)">allowSpecialTransports</a></span>&#8203;(boolean&nbsp;allowed)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i4" class="altColor">
 <td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#allowSpellTeleports(boolean)">allowSpellTeleports</a></span>&#8203;(boolean&nbsp;allowed)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#allowTransport(me.ethan.osrs.api.game.navigation.TransportClass,boolean)">allowTransport</a></span>&#8203;(<a href="TransportClass.html" title="enum in me.ethan.osrs.api.game.navigation">TransportClass</a>&nbsp;transportClass,
               boolean&nbsp;allowed)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i6" class="altColor">
 <td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#allowTransports(boolean)">allowTransports</a></span>&#8203;(boolean&nbsp;allowed)</code></th>
 <td class="colLast">
 <div class="block">Enables or disables every non-walking edge.</div>
 </td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i7" class="rowColor">
+<td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#avoidWilderness(boolean)">avoidWilderness</a></span>&#8203;(boolean&nbsp;avoid)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i8" class="altColor">
 <td class="colFirst"><code><a href="WebWalkOptions.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#build()">build</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#maximumReplans(int)">maximumReplans</a></span>&#8203;(int&nbsp;value)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i10" class="altColor">
+<td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#maximumWildernessLevel(int)">maximumWildernessLevel</a></span>&#8203;(int&nbsp;value)</code></th>
+<td class="colLast">
+<div class="block">Limits routes and teleport landings to a coordinate-derived Wilderness depth.</div>
+</td>
+</tr>
+<tr id="i11" class="rowColor">
 <td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stallMillis(long)">stallMillis</a></span>&#8203;(long&nbsp;value)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i12" class="altColor">
 <td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#transportClasses(java.util.Set)">transportClasses</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Set.html?is-external=true" title="class or interface in java.util" class="externalLink">Set</a>&lt;<a href="TransportClass.html" title="enum in me.ethan.osrs.api.game.navigation">TransportClass</a>&gt;&nbsp;values)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i13" class="rowColor">
+<td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#transportCostPolicy(me.ethan.osrs.api.game.navigation.TransportCostPolicy)">transportCostPolicy</a></span>&#8203;(<a href="TransportCostPolicy.html" title="class in me.ethan.osrs.api.game.navigation">TransportCostPolicy</a>&nbsp;value)</code></th>
+<td class="colLast">
+<div class="block">Controls resource/reliability preference without enabling or disabling any transport.</div>
+</td>
+</tr>
+<tr id="i14" class="altColor">
 <td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#transportTimeoutMillis(long)">transportTimeoutMillis</a></span>&#8203;(long&nbsp;value)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i9" class="rowColor">
+<tr id="i15" class="rowColor">
 <td class="colFirst"><code><a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waypointDistance(int)">waypointDistance</a></span>&#8203;(int&nbsp;value)</code></th>
 <td class="colLast">&nbsp;</td>
@@ -283,6 +314,37 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <pre class="methodSignature">public&nbsp;<a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a>&nbsp;transportClasses&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Set.html?is-external=true" title="class or interface in java.util" class="externalLink">Set</a>&lt;<a href="TransportClass.html" title="enum in me.ethan.osrs.api.game.navigation">TransportClass</a>&gt;&nbsp;values)</pre>
 </li>
 </ul>
+<a id="transportCostPolicy(me.ethan.osrs.api.game.navigation.TransportCostPolicy)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>transportCostPolicy</h4>
+<pre class="methodSignature">public&nbsp;<a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a>&nbsp;transportCostPolicy&#8203;(<a href="TransportCostPolicy.html" title="class in me.ethan.osrs.api.game.navigation">TransportCostPolicy</a>&nbsp;value)</pre>
+<div class="block">Controls resource/reliability preference without enabling or disabling any transport.</div>
+</li>
+</ul>
+<a id="maximumWildernessLevel(int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>maximumWildernessLevel</h4>
+<pre class="methodSignature">public&nbsp;<a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a>&nbsp;maximumWildernessLevel&#8203;(int&nbsp;value)</pre>
+<div class="block">Limits routes and teleport landings to a coordinate-derived Wilderness depth.
+
+ <p>If the player begins above this depth, planning still permits an outward route.</div>
+</li>
+</ul>
+<a id="avoidWilderness(boolean)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>avoidWilderness</h4>
+<pre class="methodSignature">public&nbsp;<a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a>&nbsp;avoidWilderness&#8203;(boolean&nbsp;avoid)</pre>
+</li>
+</ul>
 <a id="allowTransport(me.ethan.osrs.api.game.navigation.TransportClass,boolean)">
 <!--   -->
 </a>
@@ -320,6 +382,34 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <li class="blockList">
 <h4>allowSpellTeleports</h4>
 <pre class="methodSignature">public&nbsp;<a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a>&nbsp;allowSpellTeleports&#8203;(boolean&nbsp;allowed)</pre>
+</li>
+</ul>
+<a id="allowNetworkTransports(boolean)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>allowNetworkTransports</h4>
+<pre class="methodSignature">public&nbsp;<a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a>&nbsp;allowNetworkTransports&#8203;(boolean&nbsp;allowed)</pre>
+<div class="block">Controls menu-driven travel networks without changing legacy object/NPC transport policy.</div>
+</li>
+</ul>
+<a id="allowExtendedPortableTeleports(boolean)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>allowExtendedPortableTeleports</h4>
+<pre class="methodSignature">public&nbsp;<a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a>&nbsp;allowExtendedPortableTeleports&#8203;(boolean&nbsp;allowed)</pre>
+</li>
+</ul>
+<a id="allowSpecialTransports(boolean)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>allowSpecialTransports</h4>
+<pre class="methodSignature">public&nbsp;<a href="WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a>&nbsp;allowSpecialTransports&#8203;(boolean&nbsp;allowed)</pre>
 </li>
 </ul>
 <a id="build()">

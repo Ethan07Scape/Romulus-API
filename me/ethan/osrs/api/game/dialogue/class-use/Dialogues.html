@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -116,10 +111,6 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.dialogue">me.ethan.osrs.api.game.dialogue</a></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr class="rowColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.inventory">me.ethan.osrs.api.game.items.inventory</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -290,46 +281,13 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code>static <a href="../Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Dialogues.</span><code><span class="memberNameLink"><a href="../Dialogues.html#fromRevision(java.lang.String,me.ethan.osrs.api.game.widget.Widgets,me.ethan.osrs.internal.interaction.dialogue.DialogueActionDispatcher)">fromRevision</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;revision,
-            <a href="../../widget/Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a>&nbsp;widgets,
-            me.ethan.osrs.internal.interaction.dialogue.DialogueActionDispatcher&nbsp;dispatcher)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Dialogues.</span><code><span class="memberNameLink"><a href="../Dialogues.html#unavailable(long)">unavailable</a></span>&#8203;(long&nbsp;frameSequence)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code>static <a href="../Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Dialogues.</span><code><span class="memberNameLink"><a href="../Dialogues.html#unavailable(long)">unavailable</a></span>&#8203;(long&nbsp;frameSequence)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr class="altColor">
-<td class="colFirst"><code>static <a href="../Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Dialogues.</span><code><span class="memberNameLink"><a href="../Dialogues.html#unavailable(long,java.lang.String)">unavailable</a></span>&#8203;(long&nbsp;frameSequence,
            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;detail)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-</tbody>
-</table>
-</section>
-</li>
-<li class="blockList">
-<section><a id="me.ethan.osrs.api.game.items.inventory">
-<!--   -->
-</a>
-<h3>Uses of <a href="../Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a> in <a href="../../items/inventory/package-summary.html">me.ethan.osrs.api.game.items.inventory</a></h3>
-<table class="useSummary">
-<caption><span>Method parameters in <a href="../../items/inventory/package-summary.html">me.ethan.osrs.api.game.items.inventory</a> with type arguments of type <a href="../Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a></span><span class="tabEnd">&nbsp;</span></caption>
-<tr>
-<th class="colFirst" scope="col">Modifier and Type</th>
-<th class="colSecond" scope="col">Method</th>
-<th class="colLast" scope="col">Description</th>
-</tr>
-<tbody>
-<tr class="altColor">
-<td class="colFirst"><code>static <a href="../../items/inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Inventory.</span><code><span class="memberNameLink"><a href="../../items/inventory/Inventory.html#fromSnapshot(me.ethan.osrs.agent.snapshot.item.InventorySnapshot,long,me.ethan.osrs.internal.interaction.item.InventoryActionOperations,java.util.function.Function,java.util.function.Supplier)">fromSnapshot</a></span>&#8203;(me.ethan.osrs.agent.snapshot.item.InventorySnapshot&nbsp;snapshot,
-            long&nbsp;clientCycle,
-            me.ethan.osrs.internal.interaction.item.InventoryActionOperations&nbsp;operations,
-            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;me.ethan.osrs.internal.interaction.item.ItemInteractionPlan,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher,
-            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a>&gt;&nbsp;dialogues)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>

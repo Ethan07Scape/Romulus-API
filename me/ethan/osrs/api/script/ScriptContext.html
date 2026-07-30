@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -219,13 +214,20 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </td>
 </tr>
 <tr id="i7" class="rowColor">
+<td class="colFirst"><code><a href="../event/lifecycle/GameTick.html" title="class in me.ethan.osrs.api.event.lifecycle">GameTick</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitTick(java.time.Duration)">waitTick</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/Duration.html?is-external=true" title="class or interface in java.time" class="externalLink">Duration</a>&nbsp;wallTimeout)</code></th>
+<td class="colLast">
+<div class="block">Block until the next proven game tick with an explicit wall-clock safety ceiling.</div>
+</td>
+</tr>
+<tr id="i8" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitTicks(int)">waitTicks</a></span>&#8203;(int&nbsp;count)</code></th>
 <td class="colLast">
 <div class="block">Block for <code>count</code> consecutive game ticks.</div>
 </td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitUntil(java.util.function.BooleanSupplier,int)">waitUntil</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/BooleanSupplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">BooleanSupplier</a>&nbsp;condition,
          int&nbsp;maxTicks)</code></th>
@@ -233,36 +235,45 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Poll <code>condition</code> each game tick until true or <code>maxTicks</code> elapse.</div>
 </td>
 </tr>
-<tr id="i9" class="rowColor">
+<tr id="i10" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitUntil(java.util.function.BooleanSupplier,int,java.time.Duration)">waitUntil</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/BooleanSupplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">BooleanSupplier</a>&nbsp;condition,
+         int&nbsp;maxTicks,
+         <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/Duration.html?is-external=true" title="class or interface in java.time" class="externalLink">Duration</a>&nbsp;wallTimeout)</code></th>
+<td class="colLast">
+<div class="block">Poll each game tick, additionally bounded by an explicit wall-clock ceiling.</div>
+</td>
+</tr>
+<tr id="i11" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitUntilAt(me.ethan.osrs.api.game.position.Position,int)">waitUntilAt</a></span>&#8203;(<a href="../game/position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;tile,
            int&nbsp;maxTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i10" class="altColor">
+<tr id="i12" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitUntilDialogueClosed(int)">waitUntilDialogueClosed</a></span>&#8203;(int&nbsp;maxTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i11" class="rowColor">
+<tr id="i13" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitUntilDialogueOpen(int)">waitUntilDialogueOpen</a></span>&#8203;(int&nbsp;maxTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i12" class="altColor">
+<tr id="i14" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitUntilIdle(int)">waitUntilIdle</a></span>&#8203;(int&nbsp;maxTicks)</code></th>
 <td class="colLast">
 <div class="block">Wait until the local player <a href="../game/scene/actor/Actor.html#appearsIdle()"><code>appears idle</code></a>.</div>
 </td>
 </tr>
-<tr id="i13" class="rowColor">
+<tr id="i15" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitUntilInArea(me.ethan.osrs.api.game.position.Area,int)">waitUntilInArea</a></span>&#8203;(<a href="../game/position/Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;area,
                int&nbsp;maxTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i14" class="altColor">
+<tr id="i16" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitUntilInventoryQuantity(java.lang.String,java.util.function.IntPredicate,int)">waitUntilInventoryQuantity</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;itemName,
                           <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/IntPredicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">IntPredicate</a>&nbsp;quantity,
@@ -271,11 +282,11 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Wait until inventory total quantity for <code>itemName</code> satisfies <code>quantity</code>.</div>
 </td>
 </tr>
-<tr id="i15" class="rowColor">
+<tr id="i17" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#waitUntilNotAnimating(int)">waitUntilNotAnimating</a></span>&#8203;(int&nbsp;maxTicks)</code></th>
 <td class="colLast">
-<div class="block">Wait until the local player is not action-animating (or missing).</div>
+<div class="block">Wait until the present local player is not action-animating.</div>
 </td>
 </tr>
 </table>
@@ -394,6 +405,21 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </dl>
 </li>
 </ul>
+<a id="waitTick(java.time.Duration)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>waitTick</h4>
+<pre class="methodSignature">public&nbsp;<a href="../event/lifecycle/GameTick.html" title="class in me.ethan.osrs.api.event.lifecycle">GameTick</a>&nbsp;waitTick&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/Duration.html?is-external=true" title="class or interface in java.time" class="externalLink">Duration</a>&nbsp;wallTimeout)
+                  throws <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/InterruptedException.html?is-external=true" title="class or interface in java.lang" class="externalLink">InterruptedException</a></pre>
+<div class="block">Block until the next proven game tick with an explicit wall-clock safety ceiling.</div>
+<dl>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/InterruptedException.html?is-external=true" title="class or interface in java.lang" class="externalLink">InterruptedException</a></code></dd>
+</dl>
+</li>
+</ul>
 <a id="waitTicks(int)">
 <!--   -->
 </a>
@@ -426,6 +452,23 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </dl>
 </li>
 </ul>
+<a id="waitUntil(java.util.function.BooleanSupplier,int,java.time.Duration)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>waitUntil</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;waitUntil&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/BooleanSupplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">BooleanSupplier</a>&nbsp;condition,
+                         int&nbsp;maxTicks,
+                         <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/Duration.html?is-external=true" title="class or interface in java.time" class="externalLink">Duration</a>&nbsp;wallTimeout)
+                  throws <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/InterruptedException.html?is-external=true" title="class or interface in java.lang" class="externalLink">InterruptedException</a></pre>
+<div class="block">Poll each game tick, additionally bounded by an explicit wall-clock ceiling.</div>
+<dl>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/InterruptedException.html?is-external=true" title="class or interface in java.lang" class="externalLink">InterruptedException</a></code></dd>
+</dl>
+</li>
+</ul>
 <a id="waitUntilNotAnimating(int)">
 <!--   -->
 </a>
@@ -434,7 +477,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <h4>waitUntilNotAnimating</h4>
 <pre class="methodSignature">public&nbsp;boolean&nbsp;waitUntilNotAnimating&#8203;(int&nbsp;maxTicks)
                               throws <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/InterruptedException.html?is-external=true" title="class or interface in java.lang" class="externalLink">InterruptedException</a></pre>
-<div class="block">Wait until the local player is not action-animating (or missing).</div>
+<div class="block">Wait until the present local player is not action-animating. Missing player state is not idle.</div>
 <dl>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/InterruptedException.html?is-external=true" title="class or interface in java.lang" class="externalLink">InterruptedException</a></code></dd>

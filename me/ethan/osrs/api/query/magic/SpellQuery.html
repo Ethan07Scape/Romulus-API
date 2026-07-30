@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":10,"i3":10};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10};
 var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -188,15 +183,41 @@ extends <a href="../Query.html" title="class in me.ethan.osrs.api.query">Query</
 </tr>
 <tr id="i1" class="rowColor">
 <td class="colFirst"><code><a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nameContains(java.lang.String)">nameContains</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;text)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#castable()">castable</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i2" class="altColor">
 <td class="colFirst"><code><a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#named(java.lang.String)">named</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#levels(int,int)">levels</a></span>&#8203;(int&nbsp;minimum,
+      int&nbsp;maximum)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i3" class="rowColor">
+<td class="colFirst"><code><a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#membersOnly()">membersOnly</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i4" class="altColor">
+<td class="colFirst"><code><a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nameContains(java.lang.String)">nameContains</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;text)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i5" class="rowColor">
+<td class="colFirst"><code><a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#named(java.lang.String)">named</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i6" class="altColor">
+<td class="colFirst"><code><a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#spellbooks(me.ethan.osrs.api.game.magic.Spellbook...)">spellbooks</a></span>&#8203;(<a href="../../game/magic/Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a>...&nbsp;spellbooks)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i7" class="rowColor">
+<td class="colFirst"><code><a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a></code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#teleports()">teleports</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i8" class="altColor">
 <td class="colFirst"><code><a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#visible()">visible</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
@@ -281,10 +302,56 @@ extends <a href="../Query.html" title="class in me.ethan.osrs.api.query">Query</
 <a id="visible()">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>visible</h4>
 <pre class="methodSignature">public&nbsp;<a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a>&nbsp;visible()</pre>
+</li>
+</ul>
+<a id="castable()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>castable</h4>
+<pre class="methodSignature">public&nbsp;<a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a>&nbsp;castable()</pre>
+</li>
+</ul>
+<a id="spellbooks(me.ethan.osrs.api.game.magic.Spellbook...)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>spellbooks</h4>
+<pre class="methodSignature">public&nbsp;<a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a>&nbsp;spellbooks&#8203;(<a href="../../game/magic/Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a>...&nbsp;spellbooks)</pre>
+</li>
+</ul>
+<a id="levels(int,int)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>levels</h4>
+<pre class="methodSignature">public&nbsp;<a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a>&nbsp;levels&#8203;(int&nbsp;minimum,
+                         int&nbsp;maximum)</pre>
+</li>
+</ul>
+<a id="teleports()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>teleports</h4>
+<pre class="methodSignature">public&nbsp;<a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a>&nbsp;teleports()</pre>
+</li>
+</ul>
+<a id="membersOnly()">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>membersOnly</h4>
+<pre class="methodSignature">public&nbsp;<a href="SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a>&nbsp;membersOnly()</pre>
 </li>
 </ul>
 </li>

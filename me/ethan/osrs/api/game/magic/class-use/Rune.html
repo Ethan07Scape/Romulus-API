@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -164,6 +159,64 @@ the order they are declared.</div>
 <td class="colLast">
 <div class="block">Missing quantity by rune family after inventory, equipment, and rune-pouch substitutions.</div>
 </td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Rune.html" title="enum in me.ethan.osrs.api.game.magic">Rune</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouchSlot.</span><code><span class="memberNameLink"><a href="../RunePouchSlot.html#rune()">rune</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Primary rune for ordinary slots; combination runes expose both through <a href="../RunePouchSlot.html#supplies(me.ethan.osrs.api.game.magic.Rune)"><code>RunePouchSlot.supplies(me.ethan.osrs.api.game.magic.Rune)</code></a>.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Set.html?is-external=true" title="class or interface in java.util" class="externalLink">Set</a>&lt;<a href="../Rune.html" title="enum in me.ethan.osrs.api.game.magic">Rune</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouchSlot.</span><code><span class="memberNameLink"><a href="../RunePouchSlot.html#suppliedRunes()">suppliedRunes</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
+<caption><span>Methods in <a href="../package-summary.html">me.ethan.osrs.api.game.magic</a> with parameters of type <a href="../Rune.html" title="enum in me.ethan.osrs.api.game.magic">Rune</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouch.</span><code><span class="memberNameLink"><a href="../RunePouch.html#canFit(me.ethan.osrs.api.game.magic.Rune)">canFit</a></span>&#8203;(<a href="../Rune.html" title="enum in me.ethan.osrs.api.game.magic">Rune</a>&nbsp;rune)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouch.</span><code><span class="memberNameLink"><a href="../RunePouch.html#contains(me.ethan.osrs.api.game.magic.Rune)">contains</a></span>&#8203;(<a href="../Rune.html" title="enum in me.ethan.osrs.api.game.magic">Rune</a>&nbsp;rune)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>int</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouch.</span><code><span class="memberNameLink"><a href="../RunePouch.html#quantity(me.ethan.osrs.api.game.magic.Rune)">quantity</a></span>&#8203;(<a href="../Rune.html" title="enum in me.ethan.osrs.api.game.magic">Rune</a>&nbsp;rune)</code></th>
+<td class="colLast">
+<div class="block">Quantity supplied to a spell, including combination-rune slots.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>int</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../Magic.html#runeQuantity(me.ethan.osrs.api.game.magic.Rune)">runeQuantity</a></span>&#8203;(<a href="../Rune.html" title="enum in me.ethan.osrs.api.game.magic">Rune</a>&nbsp;rune)</code></th>
+<td class="colLast">
+<div class="block">Same-frame rune quantity including rune pouch and equipped infinite-rune sources.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouch.</span><code><span class="memberNameLink"><a href="../RunePouch.html#store(me.ethan.osrs.api.game.magic.Rune)">store</a></span>&#8203;(<a href="../Rune.html" title="enum in me.ethan.osrs.api.game.magic">Rune</a>&nbsp;rune)</code></th>
+<td class="colLast">
+<div class="block">Stores all inventory quantity for <code>rune</code> through the open pouch interface.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouchSlot.</span><code><span class="memberNameLink"><a href="../RunePouchSlot.html#supplies(me.ethan.osrs.api.game.magic.Rune)">supplies</a></span>&#8203;(<a href="../Rune.html" title="enum in me.ethan.osrs.api.game.magic">Rune</a>&nbsp;rune)</code></th>
+<td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
 </table>

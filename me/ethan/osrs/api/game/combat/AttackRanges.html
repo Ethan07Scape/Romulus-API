@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":9,"i1":9,"i2":9,"i3":9,"i4":9,"i5":9};
+var data = {"i0":9,"i1":9,"i2":9,"i3":9,"i4":9,"i5":9,"i6":9};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -164,6 +159,11 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#MELEE">MELEE</a></span></code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
+<tr class="rowColor">
+<td class="colFirst"><code>static int</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#STANDARD_COMBAT_SPELL">STANDARD_COMBAT_SPELL</a></span></code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
 </table>
 </li>
 </ul>
@@ -217,6 +217,13 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </td>
 </tr>
 <tr id="i5" class="rowColor">
+<td class="colFirst"><code>static int</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#forWeapon(int,java.lang.String,me.ethan.osrs.api.game.combat.AttackStyle)">forWeapon</a></span>&#8203;(int&nbsp;itemId,
+         <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;itemName,
+         <a href="AttackStyle.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyle</a>&nbsp;style)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i6" class="altColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#inRange(me.ethan.osrs.api.game.position.Position,me.ethan.osrs.api.game.scene.actor.Actor,int)">inRange</a></span>&#8203;(<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;from,
        <a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
@@ -252,13 +259,26 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <a id="MELEE">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>MELEE</h4>
 <pre>public static final&nbsp;int MELEE</pre>
 <dl>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="../../../../../../constant-values.html#me.ethan.osrs.api.game.combat.AttackRanges.MELEE">Constant Field Values</a></dd>
+</dl>
+</li>
+</ul>
+<a id="STANDARD_COMBAT_SPELL">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>STANDARD_COMBAT_SPELL</h4>
+<pre>public static final&nbsp;int STANDARD_COMBAT_SPELL</pre>
+<dl>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="../../../../../../constant-values.html#me.ethan.osrs.api.game.combat.AttackRanges.STANDARD_COMBAT_SPELL">Constant Field Values</a></dd>
 </dl>
 </li>
 </ul>
@@ -293,6 +313,17 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <h4>forWeapon</h4>
 <pre class="methodSignature">public static&nbsp;int&nbsp;forWeapon&#8203;(int&nbsp;itemId,
                             <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;itemName)</pre>
+</li>
+</ul>
+<a id="forWeapon(int,java.lang.String,me.ethan.osrs.api.game.combat.AttackStyle)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>forWeapon</h4>
+<pre class="methodSignature">public static&nbsp;int&nbsp;forWeapon&#8203;(int&nbsp;itemId,
+                            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;itemName,
+                            <a href="AttackStyle.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyle</a>&nbsp;style)</pre>
 </li>
 </ul>
 <a id="forWeapon(int)">

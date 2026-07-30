@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="script.js"></script>
-<script type="text/javascript" src="jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":2,"i1":2,"i2":2,"i3":4,"i4":4,"i5":2,"i6":2,"i7":2,"i8":2,"i9":2,"i10":4,"i11":2,"i12":2,"i13":4,"i14":2,"i15":2,"i16":2,"i17":4,"i18":2,"i19":2,"i20":2,"i21":2,"i22":2,"i23":2,"i24":2,"i25":2,"i26":4,"i27":4,"i28":2,"i29":2,"i30":2,"i31":2,"i32":2,"i33":2,"i34":2,"i35":2,"i36":4,"i37":2,"i38":2,"i39":2,"i40":4,"i41":2,"i42":2,"i43":2,"i44":4,"i45":2,"i46":2,"i47":2,"i48":2,"i49":2,"i50":2,"i51":4,"i52":2,"i53":2,"i54":2,"i55":4,"i56":2,"i57":4,"i58":2,"i59":2,"i60":2,"i61":2,"i62":2,"i63":2,"i64":4,"i65":2,"i66":2,"i67":2,"i68":2,"i69":2,"i70":2,"i71":2,"i72":2,"i73":2,"i74":2,"i75":2,"i76":2,"i77":2,"i78":2,"i79":2,"i80":2,"i81":2,"i82":4,"i83":4,"i84":2,"i85":4,"i86":2,"i87":2,"i88":2,"i89":4,"i90":4,"i91":4,"i92":4,"i93":2,"i94":2,"i95":2,"i96":2,"i97":4,"i98":2,"i99":4,"i100":2,"i101":1,"i102":2,"i103":2,"i104":2,"i105":2,"i106":2,"i107":2,"i108":2,"i109":2,"i110":2,"i111":2,"i112":2,"i113":2,"i114":2,"i115":2,"i116":2,"i117":2,"i118":4,"i119":2,"i120":4,"i121":2,"i122":4,"i123":2,"i124":2,"i125":2,"i126":2,"i127":2,"i128":2,"i129":2,"i130":2,"i131":2,"i132":2,"i133":2,"i134":2,"i135":2,"i136":2,"i137":2,"i138":4,"i139":2,"i140":4,"i141":2,"i142":2,"i143":2,"i144":2,"i145":2,"i146":2,"i147":2,"i148":2,"i149":2,"i150":2,"i151":4,"i152":2,"i153":4,"i154":2,"i155":4,"i156":2,"i157":2,"i158":2,"i159":2,"i160":2,"i161":2,"i162":4,"i163":2,"i164":2,"i165":2,"i166":2,"i167":2,"i168":2,"i169":2,"i170":2,"i171":2,"i172":2,"i173":2,"i174":4,"i175":2,"i176":4,"i177":2,"i178":2,"i179":1,"i180":2,"i181":2,"i182":2,"i183":2,"i184":2,"i185":1,"i186":4,"i187":2,"i188":4,"i189":2,"i190":2,"i191":2,"i192":2,"i193":2,"i194":2,"i195":2,"i196":2,"i197":2,"i198":2,"i199":4,"i200":2,"i201":2,"i202":2,"i203":32,"i204":1,"i205":2,"i206":2,"i207":4,"i208":4,"i209":4,"i210":2,"i211":2,"i212":2,"i213":2,"i214":4,"i215":2,"i216":4,"i217":2,"i218":2,"i219":2,"i220":2,"i221":32,"i222":1,"i223":4,"i224":2,"i225":1,"i226":2,"i227":4,"i228":2,"i229":2,"i230":4,"i231":2,"i232":2,"i233":2,"i234":2,"i235":2,"i236":2,"i237":2,"i238":2,"i239":2,"i240":2,"i241":2,"i242":2,"i243":2,"i244":2,"i245":4,"i246":4,"i247":2,"i248":2,"i249":2,"i250":2,"i251":2,"i252":2,"i253":2,"i254":4,"i255":2,"i256":4,"i257":2,"i258":2,"i259":2,"i260":2,"i261":2,"i262":2,"i263":2,"i264":2,"i265":2,"i266":2,"i267":4,"i268":4,"i269":4,"i270":4,"i271":2};
+var data = {"i0":2,"i1":4,"i2":2,"i3":2,"i4":2,"i5":4,"i6":4,"i7":2,"i8":2,"i9":2,"i10":2,"i11":2,"i12":2,"i13":2,"i14":2,"i15":4,"i16":2,"i17":2,"i18":4,"i19":4,"i20":2,"i21":2,"i22":2,"i23":2,"i24":4,"i25":2,"i26":2,"i27":2,"i28":2,"i29":2,"i30":2,"i31":2,"i32":2,"i33":2,"i34":4,"i35":4,"i36":2,"i37":2,"i38":2,"i39":2,"i40":2,"i41":2,"i42":2,"i43":2,"i44":2,"i45":2,"i46":4,"i47":2,"i48":2,"i49":2,"i50":2,"i51":4,"i52":2,"i53":2,"i54":2,"i55":4,"i56":2,"i57":2,"i58":2,"i59":2,"i60":2,"i61":2,"i62":4,"i63":2,"i64":2,"i65":2,"i66":4,"i67":2,"i68":2,"i69":4,"i70":2,"i71":2,"i72":2,"i73":2,"i74":4,"i75":2,"i76":4,"i77":2,"i78":2,"i79":2,"i80":2,"i81":2,"i82":4,"i83":2,"i84":2,"i85":2,"i86":2,"i87":4,"i88":2,"i89":2,"i90":2,"i91":2,"i92":2,"i93":2,"i94":4,"i95":2,"i96":2,"i97":2,"i98":2,"i99":2,"i100":2,"i101":2,"i102":2,"i103":2,"i104":2,"i105":2,"i106":4,"i107":2,"i108":2,"i109":2,"i110":4,"i111":4,"i112":2,"i113":4,"i114":2,"i115":2,"i116":2,"i117":4,"i118":4,"i119":4,"i120":4,"i121":2,"i122":2,"i123":2,"i124":2,"i125":2,"i126":2,"i127":4,"i128":2,"i129":4,"i130":2,"i131":1,"i132":2,"i133":2,"i134":2,"i135":2,"i136":2,"i137":2,"i138":2,"i139":2,"i140":2,"i141":2,"i142":2,"i143":2,"i144":4,"i145":2,"i146":2,"i147":2,"i148":2,"i149":4,"i150":2,"i151":2,"i152":2,"i153":2,"i154":2,"i155":2,"i156":2,"i157":4,"i158":2,"i159":4,"i160":2,"i161":4,"i162":2,"i163":4,"i164":2,"i165":4,"i166":2,"i167":2,"i168":2,"i169":2,"i170":2,"i171":2,"i172":2,"i173":2,"i174":2,"i175":2,"i176":2,"i177":2,"i178":2,"i179":2,"i180":2,"i181":4,"i182":2,"i183":4,"i184":2,"i185":2,"i186":2,"i187":2,"i188":2,"i189":2,"i190":2,"i191":2,"i192":2,"i193":2,"i194":4,"i195":2,"i196":4,"i197":2,"i198":4,"i199":2,"i200":2,"i201":2,"i202":2,"i203":2,"i204":2,"i205":4,"i206":2,"i207":2,"i208":2,"i209":2,"i210":2,"i211":2,"i212":2,"i213":2,"i214":2,"i215":2,"i216":2,"i217":4,"i218":2,"i219":4,"i220":2,"i221":2,"i222":2,"i223":1,"i224":2,"i225":2,"i226":2,"i227":2,"i228":2,"i229":4,"i230":2,"i231":2,"i232":1,"i233":4,"i234":2,"i235":4,"i236":2,"i237":2,"i238":2,"i239":2,"i240":2,"i241":2,"i242":2,"i243":2,"i244":2,"i245":2,"i246":2,"i247":2,"i248":4,"i249":2,"i250":2,"i251":2,"i252":32,"i253":1,"i254":2,"i255":2,"i256":4,"i257":4,"i258":2,"i259":2,"i260":4,"i261":2,"i262":2,"i263":2,"i264":4,"i265":2,"i266":4,"i267":4,"i268":2,"i269":4,"i270":2,"i271":4,"i272":2,"i273":2,"i274":2,"i275":2,"i276":2,"i277":2,"i278":32,"i279":1,"i280":4,"i281":2,"i282":1,"i283":2,"i284":4,"i285":2,"i286":2,"i287":2,"i288":4,"i289":4,"i290":2,"i291":2,"i292":2,"i293":2,"i294":2,"i295":2,"i296":2,"i297":2,"i298":2,"i299":2,"i300":2,"i301":2,"i302":2,"i303":2,"i304":2,"i305":2,"i306":4,"i307":4,"i308":2,"i309":2,"i310":2,"i311":2,"i312":2,"i313":2,"i314":2,"i315":4,"i316":2,"i317":4,"i318":2,"i319":2,"i320":2,"i321":2,"i322":2,"i323":2,"i324":2,"i325":2,"i326":2,"i327":2,"i328":4,"i329":2,"i330":4,"i331":4,"i332":2,"i333":4,"i334":4,"i335":2,"i336":4,"i337":2,"i338":2,"i339":4};
 var tabs = {65535:["t0","All Classes"],1:["t1","Interface Summary"],2:["t2","Class Summary"],4:["t3","Enum Summary"],32:["t6","Annotation Types Summary"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -112,1466 +107,1858 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tr id="i0" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/account/AccountInfo.html" title="class in me.ethan.osrs.api.game.account">AccountInfo</a></td>
+<th class="colLast" scope="row">
+<div class="block">Immutable account-mode and membership state from one game frame.</div>
+</th>
+</tr>
+<tr id="i1" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/account/AccountType.html" title="enum in me.ethan.osrs.api.game.account">AccountType</a></td>
+<th class="colLast" scope="row">
+<div class="block">Current Old School account mode reported by the official account-type varbit.</div>
+</th>
+</tr>
+<tr id="i2" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/action/ActionHandle.html" title="class in me.ethan.osrs.api.game.action">ActionHandle</a></td>
 <th class="colLast" scope="row">
 <div class="block">One interaction submission plus independently attachable, tick-bounded effect expectations.</div>
 </th>
 </tr>
-<tr id="i1" class="rowColor">
+<tr id="i3" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/action/ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></td>
 <th class="colLast" scope="row">
 <div class="block">Cancellable, non-blocking observation of an expected game effect.</div>
 </th>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i4" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/action/ActionObservationResult.html" title="class in me.ethan.osrs.api.game.action">ActionObservationResult</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable terminal result for one effect expectation attached to an <a href="me/ethan/osrs/api/game/action/ActionHandle.html" title="class in me.ethan.osrs.api.game.action"><code>ActionHandle</code></a>.</div>
 </th>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i5" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/action/ActionObservationStatus.html" title="enum in me.ethan.osrs.api.game.action">ActionObservationStatus</a></td>
 <th class="colLast" scope="row">
 <div class="block">Terminal result of observing the game effect expected after an interaction submission.</div>
 </th>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i6" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a></td>
 <th class="colLast" scope="row">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </th>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i7" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/action/Actions.html" title="class in me.ethan.osrs.api.game.action">Actions</a></td>
 <th class="colLast" scope="row">
 <div class="block">Creates effect-aware handles without changing the return type of existing entity interactions.</div>
 </th>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i8" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a></td>
 <th class="colLast" scope="row">
 <div class="block">An immutable, same-frame view of a rendered actor (player or NPC), backed by the native agent's
  render-thread snapshot.</div>
 </th>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i9" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/event/actor/ActorAnimationChanged.html" title="class in me.ethan.osrs.api.event.actor">ActorAnimationChanged</a></td>
+<th class="colLast" scope="row">
+<div class="block">Edge-triggered action-animation change for a stable actor index.</div>
+</th>
+</tr>
+<tr id="i10" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/event/actor/ActorDied.html" title="class in me.ethan.osrs.api.event.actor">ActorDied</a></td>
+<th class="colLast" scope="row">
+<div class="block">Health-gauge transition from alive to zero for a stable actor.</div>
+</th>
+</tr>
+<tr id="i11" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/ActorOption.html" title="class in me.ethan.osrs.api.game.scene.actor">ActorOption</a></td>
 <th class="colLast" scope="row">
 <div class="block">A named client option with its one-based packet variant preserved.</div>
 </th>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i12" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/actor/ActorQuery.html" title="class in me.ethan.osrs.api.query.actor">ActorQuery</a>&lt;<a href="me/ethan/osrs/api/query/actor/ActorQuery.html" title="type parameter in ActorQuery">T</a> extends <a href="me/ethan/osrs/api/game/scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>,&#8203;<a href="me/ethan/osrs/api/query/actor/ActorQuery.html" title="type parameter in ActorQuery">Q</a> extends <a href="me/ethan/osrs/api/query/actor/ActorQuery.html" title="class in me.ethan.osrs.api.query.actor">ActorQuery</a>&lt;<a href="me/ethan/osrs/api/query/actor/ActorQuery.html" title="type parameter in ActorQuery">T</a>,&#8203;<a href="me/ethan/osrs/api/query/actor/ActorQuery.html" title="type parameter in ActorQuery">Q</a>&gt;&gt;</td>
 <th class="colLast" scope="row">
 <div class="block">Shared fluent filters for player and NPC snapshot queries.</div>
 </th>
 </tr>
-<tr id="i9" class="rowColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/ActorSpotAnimation.html" title="class in me.ethan.osrs.api.game.scene.actor">ActorSpotAnimation</a></td>
+<tr id="i13" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/status/ActorSpotAnimation.html" title="class in me.ethan.osrs.api.game.scene.actor.status">ActorSpotAnimation</a></td>
 <th class="colLast" scope="row">
 <div class="block">One active actor-attached graphic with its live client animation state.</div>
 </th>
 </tr>
-<tr id="i10" class="altColor">
+<tr id="i14" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/event/actor/ActorTargetChanged.html" title="class in me.ethan.osrs.api.event.actor">ActorTargetChanged</a></td>
+<th class="colLast" scope="row">
+<div class="block">Edge-triggered interaction-target transition for a stable actor index.</div>
+</th>
+</tr>
+<tr id="i15" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/ActorType.html" title="enum in me.ethan.osrs.api.game.scene.actor">ActorType</a></td>
 <th class="colLast" scope="row">
 <div class="block">Stable public actor category; native wire enums do not leak into the bot API.</div>
 </th>
 </tr>
-<tr id="i11" class="rowColor">
+<tr id="i16" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/position/Area.html" title="class in me.ethan.osrs.api.game.position">Area</a></td>
 <th class="colLast" scope="row">
 <div class="block">An immutable rectangular block of world tiles on a single plane, inclusive of both corners.</div>
 </th>
 </tr>
-<tr id="i12" class="altColor">
+<tr id="i17" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/combat/AttackRanges.html" title="class in me.ethan.osrs.api.game.combat">AttackRanges</a></td>
 <th class="colLast" scope="row">
 <div class="block">Attack range in tiles (Chebyshev, from stand tile to target footprint).</div>
 </th>
 </tr>
-<tr id="i13" class="rowColor">
+<tr id="i18" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/combat/AttackStyle.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyle</a></td>
+<th class="colLast" scope="row">
+<div class="block">Semantic combat training style.</div>
+</th>
+</tr>
+<tr id="i19" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/combat/AttackStyleSlot.html" title="enum in me.ethan.osrs.api.game.combat">AttackStyleSlot</a></td>
 <th class="colLast" scope="row">
 <div class="block">Selected combat-button slot.</div>
 </th>
 </tr>
-<tr id="i14" class="altColor">
+<tr id="i20" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/Availability.html" title="class in me.ethan.osrs.api.game">Availability</a></td>
 <th class="colLast" scope="row">
 <div class="block">Explicit capability state; unsupported revision data never masquerades as an empty live value.</div>
 </th>
 </tr>
-<tr id="i15" class="rowColor">
+<tr id="i21" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/bank/Bank.html" title="class in me.ethan.osrs.api.game.bank">Bank</a></td>
 <th class="colLast" scope="row">
 <div class="block">Frame-scoped bank view (Ferox / RSPeer <code>Inventory.bank()</code>, Microbot <code>Rs2Bank</code>).</div>
 </th>
 </tr>
-<tr id="i16" class="altColor">
+<tr id="i22" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/bank/BankItem.html" title="class in me.ethan.osrs.api.game.bank">BankItem</a></td>
 <th class="colLast" scope="row">
 <div class="block">One bank storage row.</div>
 </th>
 </tr>
-<tr id="i17" class="rowColor">
+<tr id="i23" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/query/item/BankItemQuery.html" title="class in me.ethan.osrs.api.query.item">BankItemQuery</a></td>
+<th class="colLast" scope="row">
+<div class="block">Immutable query over bank rows captured from one frame.</div>
+</th>
+</tr>
+<tr id="i24" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/bank/BankLocation.html" title="enum in me.ethan.osrs.api.game.bank">BankLocation</a></td>
 <th class="colLast" scope="row">
 <div class="block">Fixed full-bank access points known to the global walker.</div>
 </th>
 </tr>
-<tr id="i18" class="altColor">
+<tr id="i25" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/BankRoutePreview.html" title="class in me.ethan.osrs.api.game.navigation">BankRoutePreview</a></td>
 <th class="colLast" scope="row">
 <div class="block">Result of selecting and route-planning the nearest reachable fixed bank.</div>
 </th>
 </tr>
-<tr id="i19" class="rowColor">
+<tr id="i26" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/skill/BoostedLevelChanged.html" title="class in me.ethan.osrs.api.event.skill">BoostedLevelChanged</a></td>
 <th class="colLast" scope="row">
 <div class="block">A skill's current boosted/drained level changed.</div>
 </th>
 </tr>
-<tr id="i20" class="altColor">
+<tr id="i27" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/BotClient.html" title="class in me.ethan.osrs.api.game">BotClient</a></td>
 <th class="colLast" scope="row">
 <div class="block">Stable script-facing client facade.</div>
 </th>
 </tr>
-<tr id="i21" class="rowColor">
+<tr id="i28" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/combat/Cannon.html" title="class in me.ethan.osrs.api.game.combat">Cannon</a></td>
+<th class="colLast" scope="row">
+<div class="block">Immutable Dwarf multicannon state derived from the current frame's ordinary player variables.</div>
+</th>
+</tr>
+<tr id="i29" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/chat/Chat.html" title="class in me.ethan.osrs.api.game.chat">Chat</a></td>
 <th class="colLast" scope="row">
 <div class="block">Recent chat messages for one frame (Devious MessageNode / ChatChannel parity).</div>
 </th>
 </tr>
-<tr id="i22" class="altColor">
+<tr id="i30" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/chat/ChatboxConstants.html" title="class in me.ethan.osrs.api.game.chat">ChatboxConstants</a></td>
 <th class="colLast" scope="row">
 <div class="block">Chatbox <em>display</em> layout from RuneLite/Devious <code>InterfaceID.Chatbox</code> (group 162).</div>
 </th>
 </tr>
-<tr id="i23" class="rowColor">
+<tr id="i31" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/chat/ChatLine.html" title="class in me.ethan.osrs.api.game.chat">ChatLine</a></td>
 <th class="colLast" scope="row">
 <div class="block">One message retained from the native chat-insert stream.</div>
 </th>
 </tr>
-<tr id="i24" class="altColor">
+<tr id="i32" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/chat/ChatLineParser.html" title="class in me.ethan.osrs.api.game.chat">ChatLineParser</a></td>
 <th class="colLast" scope="row">
 <div class="block">Helpers for stripping Jagex color tags and light name/message splits.</div>
 </th>
 </tr>
-<tr id="i25" class="rowColor">
+<tr id="i33" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/chat/ChatMessage.html" title="class in me.ethan.osrs.api.event.chat">ChatMessage</a></td>
 <th class="colLast" scope="row">
 <div class="block">A newly observed chat message.</div>
 </th>
 </tr>
-<tr id="i26" class="altColor">
+<tr id="i34" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/chat/ChatMessageSource.html" title="enum in me.ethan.osrs.api.event.chat">ChatMessageSource</a></td>
 <th class="colLast" scope="row">
 <div class="block">Provenance of a <a href="me/ethan/osrs/api/event/chat/ChatMessage.html" title="class in me.ethan.osrs.api.event.chat"><code>ChatMessage</code></a>.</div>
 </th>
 </tr>
-<tr id="i27" class="rowColor">
+<tr id="i35" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/chat/ChatMessageType.html" title="enum in me.ethan.osrs.api.game.chat">ChatMessageType</a></td>
 <th class="colLast" scope="row">
 <div class="block">Chat message kinds aligned with Devious/RuneLite <code>ChatMessageType</code> type ids.</div>
 </th>
 </tr>
-<tr id="i28" class="altColor">
+<tr id="i36" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/lifecycle/ClientLifecycle.html" title="class in me.ethan.osrs.api.game.lifecycle">ClientLifecycle</a></td>
+<th class="colLast" scope="row">
+<div class="block">Same-frame connection, death, PIN and random-event situation resolver.</div>
+</th>
+</tr>
+<tr id="i37" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/lifecycle/ClientTick.html" title="class in me.ethan.osrs.api.event.lifecycle">ClientTick</a></td>
 <th class="colLast" scope="row">
 <div class="block">A real approximately 20 ms client-loop callback; it is not a render-frame notification.</div>
 </th>
 </tr>
-<tr id="i29" class="rowColor">
+<tr id="i38" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/CollisionFlag.html" title="class in me.ethan.osrs.api.game.movement">CollisionFlag</a></td>
 <th class="colLast" scope="row">
 <div class="block">Client collision bit masks for movement and projectile/line-of-sight clipping.</div>
 </th>
 </tr>
-<tr id="i30" class="altColor">
+<tr id="i39" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/CollisionMap.html" title="class in me.ethan.osrs.api.game.movement">CollisionMap</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable collision flags for one plane of one captured scene.</div>
 </th>
 </tr>
-<tr id="i31" class="rowColor">
+<tr id="i40" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/CollisionRules.html" title="class in me.ethan.osrs.api.game.movement">CollisionRules</a></td>
 <th class="colLast" scope="row">
 <div class="block">Revision-owned masks used by the native client's <code>CollisionMap.lineOfWalk</code> implementation.</div>
 </th>
 </tr>
-<tr id="i32" class="altColor">
+<tr id="i41" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/combat/Combat.html" title="class in me.ethan.osrs.api.game.combat">Combat</a></td>
 <th class="colLast" scope="row">
 <div class="block">Frame-scoped combat helpers for bossing and PvM: HP gates, special energy, attack, and stand
  positions around targets.</div>
 </th>
 </tr>
-<tr id="i33" class="rowColor">
+<tr id="i42" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/status/CombatGauge.html" title="class in me.ethan.osrs.api.game.scene.actor.status">CombatGauge</a></td>
+<th class="colLast" scope="row">
+<div class="block">Exact same-frame health-bar ratio and scale exposed by the client.</div>
+</th>
+</tr>
+<tr id="i43" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/combat/CombatPositions.html" title="class in me.ethan.osrs.api.game.combat">CombatPositions</a></td>
 <th class="colLast" scope="row">
 <div class="block">Pure geometry helpers for combat stand tiles.</div>
 </th>
 </tr>
-<tr id="i34" class="altColor">
+<tr id="i44" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/object/DecorativeObject.html" title="class in me.ethan.osrs.api.game.scene.object">DecorativeObject</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i35" class="rowColor">
+<tr id="i45" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/Definitions.html" title="class in me.ethan.osrs.api.game">Definitions</a></td>
 <th class="colLast" scope="row">
 <div class="block">Complete revision-owned definition API.</div>
 </th>
 </tr>
-<tr id="i36" class="altColor">
+<tr id="i46" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/bank/DepositAmount.html" title="enum in me.ethan.osrs.api.game.bank">DepositAmount</a></td>
 <th class="colLast" scope="row">
 <div class="block">Named deposit amounts on the bank-inventory (backpack) side of the bank UI.</div>
 </th>
 </tr>
-<tr id="i37" class="rowColor">
+<tr id="i47" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/deposit/DepositBox.html" title="class in me.ethan.osrs.api.game.deposit">DepositBox</a></td>
+<th class="colLast" scope="row">
+<div class="block">Deposit-only interface (group 192), including exact X quantities and worn-item controls.</div>
+</th>
+</tr>
+<tr id="i48" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/navigation/DestinationReached.html" title="class in me.ethan.osrs.api.event.navigation">DestinationReached</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i38" class="altColor">
+<tr id="i49" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/dialogue/DialogueChanged.html" title="class in me.ethan.osrs.api.event.dialogue">DialogueChanged</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i39" class="rowColor">
+<tr id="i50" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/dialogue/DialogueClosed.html" title="class in me.ethan.osrs.api.event.dialogue">DialogueClosed</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i40" class="altColor">
+<tr id="i51" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/dialogue/DialogueKind.html" title="enum in me.ethan.osrs.api.game.dialogue">DialogueKind</a></td>
 <th class="colLast" scope="row">
 <div class="block">Revision-neutral presentation family of the currently visible dialogue.</div>
 </th>
 </tr>
-<tr id="i41" class="rowColor">
+<tr id="i52" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/dialogue/DialogueOpened.html" title="class in me.ethan.osrs.api.event.dialogue">DialogueOpened</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i42" class="altColor">
+<tr id="i53" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/dialogue/DialogueOption.html" title="class in me.ethan.osrs.api.game.dialogue">DialogueOption</a></td>
 <th class="colLast" scope="row">
 <div class="block">One visible option.</div>
 </th>
 </tr>
-<tr id="i43" class="rowColor">
+<tr id="i54" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/dialogue/Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable dialogue state derived from the complete widget snapshot for one frame.</div>
 </th>
 </tr>
-<tr id="i44" class="altColor">
+<tr id="i55" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/position/Direction.html" title="enum in me.ethan.osrs.api.game.position">Direction</a></td>
 <th class="colLast" scope="row">
 <div class="block">One of the eight tile movement directions used by pathing and collision queries.</div>
 </th>
 </tr>
-<tr id="i45" class="rowColor">
+<tr id="i56" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/navigation/DoorDetected.html" title="class in me.ethan.osrs.api.event.navigation">DoorDetected</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i46" class="altColor">
+<tr id="i57" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/navigation/DoorFailed.html" title="class in me.ethan.osrs.api.event.navigation">DoorFailed</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i47" class="rowColor">
+<tr id="i58" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/navigation/DoorInteractionStarted.html" title="class in me.ethan.osrs.api.event.navigation">DoorInteractionStarted</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i48" class="altColor">
+<tr id="i59" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/navigation/DoorOpened.html" title="class in me.ethan.osrs.api.event.navigation">DoorOpened</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i49" class="rowColor">
+<tr id="i60" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/door/DoorTraversal.html" title="class in me.ethan.osrs.api.game.navigation.door">DoorTraversal</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable description of one live door or gate blocking a route edge.</div>
 </th>
 </tr>
-<tr id="i50" class="altColor">
+<tr id="i61" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/input/EnterInput.html" title="class in me.ethan.osrs.api.game.input">EnterInput</a></td>
 <th class="colLast" scope="row">
 <div class="block">Chatbox amount/name/text input with client-owned validation and Enter submission.</div>
 </th>
 </tr>
-<tr id="i51" class="rowColor">
+<tr id="i62" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/input/EnterInputKind.html" title="enum in me.ethan.osrs.api.game.input">EnterInputKind</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i52" class="altColor">
+<tr id="i63" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/equipment/Equipment.html" title="class in me.ethan.osrs.api.game.items.equipment">Equipment</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable worn-equipment view with optional UI binding to the worn equipment pane (group 387).</div>
 </th>
 </tr>
-<tr id="i53" class="rowColor">
+<tr id="i64" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/jewellery/EquipmentJewellery.html" title="class in me.ethan.osrs.api.game.items.jewellery">EquipmentJewellery</a></td>
 <th class="colLast" scope="row">
 <div class="block">Teleport jewellery catalogs and default worn-pane operation maps.</div>
 </th>
 </tr>
-<tr id="i54" class="altColor">
+<tr id="i65" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/jewellery/EquipmentJewellery.Destination.html" title="class in me.ethan.osrs.api.game.items.jewellery">EquipmentJewellery.Destination</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i55" class="rowColor">
+<tr id="i66" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/jewellery/EquipmentJewellery.Family.html" title="enum in me.ethan.osrs.api.game.items.jewellery">EquipmentJewellery.Family</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i56" class="altColor">
+<tr id="i67" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/jewellery/EquipmentJewellery.FamilySpec.html" title="class in me.ethan.osrs.api.game.items.jewellery">EquipmentJewellery.FamilySpec</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i57" class="rowColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a></td>
+<tr id="i68" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/loadout/EquipmentRequirement.html" title="class in me.ethan.osrs.api.game.loadout">EquipmentRequirement</a></td>
+<th class="colLast" scope="row">
+<div class="block">Accepted item family for one worn-equipment slot.</div>
+</th>
+</tr>
+<tr id="i69" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/appearance/EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor.appearance">EquipmentSlot</a></td>
 <th class="colLast" scope="row">
 <div class="block">Equipment / appearance slot identity.</div>
 </th>
 </tr>
-<tr id="i58" class="altColor">
+<tr id="i70" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/equipment/EquippedItem.html" title="class in me.ethan.osrs.api.game.items.equipment">EquippedItem</a></td>
 <th class="colLast" scope="row">
 <div class="block">One worn item bound to the worn equipment pane (group 387).</div>
 </th>
 </tr>
-<tr id="i59" class="rowColor">
+<tr id="i71" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/query/item/EquippedItemQuery.html" title="class in me.ethan.osrs.api.query.item">EquippedItemQuery</a></td>
+<th class="colLast" scope="row">
+<div class="block">Immutable query over equipped items captured from one frame.</div>
+</th>
+</tr>
+<tr id="i72" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/EventBus.html" title="class in me.ethan.osrs.api.event">EventBus</a></td>
 <th class="colLast" scope="row">
 <div class="block">Thread-safe typed event bus.</div>
 </th>
 </tr>
-<tr id="i60" class="altColor">
+<tr id="i73" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/exchange/ExchangeOfferRequest.html" title="class in me.ethan.osrs.api.game.exchange">ExchangeOfferRequest</a></td>
+<th class="colLast" scope="row">
+<div class="block">Immutable requested Grand Exchange order.</div>
+</th>
+</tr>
+<tr id="i74" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/exchange/ExchangeOfferRequest.Type.html" title="enum in me.ethan.osrs.api.game.exchange">ExchangeOfferRequest.Type</a></td>
+<th class="colLast" scope="row">&nbsp;</th>
+</tr>
+<tr id="i75" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/exchange/ExchangeStep.html" title="class in me.ethan.osrs.api.game.exchange">ExchangeStep</a></td>
+<th class="colLast" scope="row">
+<div class="block">One current-frame action in a Grand Exchange offer state machine.</div>
+</th>
+</tr>
+<tr id="i76" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/exchange/ExchangeStep.Kind.html" title="enum in me.ethan.osrs.api.game.exchange">ExchangeStep.Kind</a></td>
+<th class="colLast" scope="row">&nbsp;</th>
+</tr>
+<tr id="i77" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/skills/Experience.html" title="class in me.ethan.osrs.api.game.skills">Experience</a></td>
+<th class="colLast" scope="row">
+<div class="block">Exact Old School level/experience conversions, including virtual levels through 126.</div>
+</th>
+</tr>
+<tr id="i78" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/skill/ExperienceChanged.html" title="class in me.ethan.osrs.api.event.skill">ExperienceChanged</a></td>
 <th class="colLast" scope="row">
 <div class="block">A skill's exact experience value changed.</div>
 </th>
 </tr>
-<tr id="i61" class="rowColor">
+<tr id="i79" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/object/FloorObject.html" title="class in me.ethan.osrs.api.game.scene.object">FloorObject</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i62" class="altColor">
+<tr id="i80" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/FoodPolicy.html" title="class in me.ethan.osrs.api.game.items">FoodPolicy</a></td>
 <th class="colLast" scope="row">
 <div class="block">Pure eat/drink decision policy for inventory food.</div>
 </th>
 </tr>
-<tr id="i63" class="rowColor">
+<tr id="i81" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a></td>
 <th class="colLast" scope="row">
 <div class="block">Read-only reachability over one immutable <a href="me/ethan/osrs/api/game/GameFrame.html" title="class in me.ethan.osrs.api.game"><code>GameFrame</code></a>: local origin, plane collision, flood
  component, path distance, and interaction tiles.</div>
 </th>
 </tr>
-<tr id="i64" class="altColor">
+<tr id="i82" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/GameCapability.html" title="enum in me.ethan.osrs.api.game">GameCapability</a></td>
 <th class="colLast" scope="row">
 <div class="block">Stable, revision-neutral API features available in the current client session.</div>
 </th>
 </tr>
-<tr id="i65" class="rowColor">
+<tr id="i83" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/GameDomains.html" title="class in me.ethan.osrs.api.game">GameDomains</a></td>
 <th class="colLast" scope="row">
 <div class="block">Revision-gated immutable domain repositories belonging to one <a href="me/ethan/osrs/api/game/GameFrame.html" title="class in me.ethan.osrs.api.game"><code>GameFrame</code></a>.</div>
 </th>
 </tr>
-<tr id="i66" class="altColor">
+<tr id="i84" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a></td>
 <th class="colLast" scope="row">
 <div class="block">An immutable, internally-consistent view of the game world for one poll: players, NPCs, world,
  and revision-gated state from the latest native frame.</div>
 </th>
 </tr>
-<tr id="i67" class="rowColor">
+<tr id="i85" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/lifecycle/GameFrameChanged.html" title="class in me.ethan.osrs.api.event.lifecycle">GameFrameChanged</a></td>
 <th class="colLast" scope="row">
 <div class="block">Published once for each newly observed native render snapshot.</div>
 </th>
 </tr>
-<tr id="i68" class="altColor">
+<tr id="i86" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/object/GameObject.html" title="class in me.ethan.osrs.api.game.scene.object">GameObject</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i69" class="rowColor">
+<tr id="i87" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/lifecycle/GameState.html" title="enum in me.ethan.osrs.api.game.lifecycle">GameState</a></td>
+<th class="colLast" scope="row">
+<div class="block">Stable names for the native client's connection-state integer.</div>
+</th>
+</tr>
+<tr id="i88" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/event/lifecycle/GameStateChanged.html" title="class in me.ethan.osrs.api.event.lifecycle">GameStateChanged</a></td>
+<th class="colLast" scope="row">
+<div class="block">Edge-triggered native connection-state transition.</div>
+</th>
+</tr>
+<tr id="i89" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/text/GameText.html" title="class in me.ethan.osrs.api.game.text">GameText</a></td>
 <th class="colLast" scope="row">
 <div class="block">Normalizes client-rendered game text while preserving raw values at the domain boundary.</div>
 </th>
 </tr>
-<tr id="i70" class="altColor">
+<tr id="i90" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/lifecycle/GameTick.html" title="class in me.ethan.osrs.api.event.lifecycle">GameTick</a></td>
 <th class="colLast" scope="row">
 <div class="block">A server-synchronized game cycle.</div>
 </th>
 </tr>
-<tr id="i71" class="rowColor">
+<tr id="i91" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/exchange/GEPrice.html" title="class in me.ethan.osrs.api.game.exchange">GEPrice</a></td>
+<th class="colLast" scope="row">
+<div class="block">Immutable OSRS Wiki real-time Grand Exchange observation.</div>
+</th>
+</tr>
+<tr id="i92" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/exchange/GEPrices.html" title="class in me.ethan.osrs.api.game.exchange">GEPrices</a></td>
+<th class="colLast" scope="row">
+<div class="block">Process-wide, non-blocking cache of OSRS Wiki real-time Grand Exchange prices.</div>
+</th>
+</tr>
+<tr id="i93" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/exchange/GrandExchange.html" title="class in me.ethan.osrs.api.game.exchange">GrandExchange</a></td>
+<th class="colLast" scope="row">
+<div class="block">Widget/varbit-backed Grand Exchange facade and one-action-per-frame offer planner.</div>
+</th>
+</tr>
+<tr id="i94" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/exchange/GrandExchangeScreen.html" title="enum in me.ethan.osrs.api.game.exchange">GrandExchangeScreen</a></td>
+<th class="colLast" scope="row">&nbsp;</th>
+</tr>
+<tr id="i95" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/effect/GraphicsObject.html" title="class in me.ethan.osrs.api.game.scene.effect">GraphicsObject</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable same-frame view of a transient spot-animation/graphics object.</div>
 </th>
 </tr>
-<tr id="i72" class="altColor">
+<tr id="i96" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/scene/GraphicsObjectDespawned.html" title="class in me.ethan.osrs.api.event.scene">GraphicsObjectDespawned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i73" class="rowColor">
+<tr id="i97" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/scene/GraphicsObjectQuery.html" title="class in me.ethan.osrs.api.query.scene">GraphicsObjectQuery</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i74" class="altColor">
+<tr id="i98" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/effect/GraphicsObjects.html" title="class in me.ethan.osrs.api.game.scene.effect">GraphicsObjects</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i75" class="rowColor">
+<tr id="i99" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/scene/GraphicsObjectSpawned.html" title="class in me.ethan.osrs.api.event.scene">GraphicsObjectSpawned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i76" class="altColor">
+<tr id="i100" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/item/GroundItem.html" title="class in me.ethan.osrs.api.game.scene.item">GroundItem</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i77" class="rowColor">
+<tr id="i101" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/scene/GroundItemDespawned.html" title="class in me.ethan.osrs.api.event.scene">GroundItemDespawned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i78" class="altColor">
+<tr id="i102" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/scene/GroundItemQuantityChanged.html" title="class in me.ethan.osrs.api.event.scene">GroundItemQuantityChanged</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i79" class="rowColor">
+<tr id="i103" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/scene/GroundItemQuery.html" title="class in me.ethan.osrs.api.query.scene">GroundItemQuery</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i80" class="altColor">
+<tr id="i104" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/item/GroundItems.html" title="class in me.ethan.osrs.api.game.scene.item">GroundItems</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i81" class="rowColor">
+<tr id="i105" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/scene/GroundItemSpawned.html" title="class in me.ethan.osrs.api.event.scene">GroundItemSpawned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i82" class="altColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/HeadIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor">HeadIcon</a></td>
+<tr id="i106" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/status/HeadIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor.status">HeadIcon</a></td>
 <th class="colLast" scope="row">
 <div class="block">Semantic prayer/head-icon sprite indexes used by RuneLite and SimpleBotOSRS.</div>
 </th>
 </tr>
-<tr id="i83" class="rowColor">
+<tr id="i107" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/status/Hitsplat.html" title="class in me.ethan.osrs.api.game.scene.actor.status">Hitsplat</a></td>
+<th class="colLast" scope="row">
+<div class="block">An active damage splat, including its client definition id and absolute expiry cycle.</div>
+</th>
+</tr>
+<tr id="i108" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/event/actor/HitsplatApplied.html" title="class in me.ethan.osrs.api.event.actor">HitsplatApplied</a></td>
+<th class="colLast" scope="row">
+<div class="block">Edge-triggered event for a newly observed active hitsplat on a stable actor.</div>
+</th>
+</tr>
+<tr id="i109" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/house/House.html" title="class in me.ethan.osrs.api.game.house">House</a></td>
+<th class="colLast" scope="row">
+<div class="block">Player-owned-house location, options, and same-frame scene conveniences.</div>
+</th>
+</tr>
+<tr id="i110" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/house/HouseLocation.html" title="enum in me.ethan.osrs.api.game.house">HouseLocation</a></td>
+<th class="colLast" scope="row">
+<div class="block">Player-owned-house portal location and its house-location game value.</div>
+</th>
+</tr>
+<tr id="i111" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/interaction/InteractionCompletion.html" title="enum in me.ethan.osrs.api.event.interaction">InteractionCompletion</a></td>
 <th class="colLast" scope="row">
 <div class="block">Stable script-visible completion state for the native atomic interaction queue.</div>
 </th>
 </tr>
-<tr id="i84" class="altColor">
+<tr id="i112" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/interaction/InteractionLifecycle.html" title="class in me.ethan.osrs.api.event.interaction">InteractionLifecycle</a></td>
 <th class="colLast" scope="row">
 <div class="block">Script-visible lifecycle for an atomic interaction without transport implementation leakage.</div>
 </th>
 </tr>
-<tr id="i85" class="rowColor">
+<tr id="i113" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/interaction/InteractionLifecycle.Stage.html" title="enum in me.ethan.osrs.api.event.interaction">InteractionLifecycle.Stage</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i86" class="altColor">
+<tr id="i114" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/interaction/InteractionPacketTrace.html" title="class in me.ethan.osrs.api.event.interaction">InteractionPacketTrace</a></td>
 <th class="colLast" scope="row">
 <div class="block">Non-owning packet identity included for diagnostics; it cannot construct or inject packets.</div>
 </th>
 </tr>
-<tr id="i87" class="rowColor">
+<tr id="i115" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/InteractionTarget.html" title="class in me.ethan.osrs.api.game.scene.actor">InteractionTarget</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable target identity; scene entities remain identifiable before the scene-object API lands.</div>
 </th>
 </tr>
-<tr id="i88" class="altColor">
+<tr id="i116" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/interaction/InteractionTrace.html" title="class in me.ethan.osrs.api.event.interaction">InteractionTrace</a></td>
 <th class="colLast" scope="row">
 <div class="block">Diagnostic metadata for an interaction, deliberately excluding packets and transport patches.</div>
 </th>
 </tr>
-<tr id="i89" class="rowColor">
+<tr id="i117" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/interaction/InteractionTrace.Direction.html" title="enum in me.ethan.osrs.api.event.interaction">InteractionTrace.Direction</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i90" class="altColor">
+<tr id="i118" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/interaction/InteractionTrace.MotionMode.html" title="enum in me.ethan.osrs.api.event.interaction">InteractionTrace.MotionMode</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i91" class="rowColor">
+<tr id="i119" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/interaction/InteractionTrace.TargetKind.html" title="enum in me.ethan.osrs.api.event.interaction">InteractionTrace.TargetKind</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i92" class="altColor">
+<tr id="i120" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/InteractionType.html" title="enum in me.ethan.osrs.api.game.scene.actor">InteractionType</a></td>
 <th class="colLast" scope="row">
 <div class="block">Registry type carried by the client's same-frame actor interaction reference.</div>
 </th>
 </tr>
-<tr id="i93" class="rowColor">
+<tr id="i121" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/items/InterfaceItem.html" title="class in me.ethan.osrs.api.game.items">InterfaceItem</a></td>
+<th class="colLast" scope="row">
+<div class="block">Item identity and quantity bound to its exact current interface component.</div>
+</th>
+</tr>
+<tr id="i122" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></td>
 <th class="colLast" scope="row">
 <div class="block">Backpack (container 93) and generic container-row projection.</div>
 </th>
 </tr>
-<tr id="i94" class="altColor">
+<tr id="i123" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/inventory/InventoryChanged.html" title="class in me.ethan.osrs.api.event.inventory">InventoryChanged</a></td>
 <th class="colLast" scope="row">
 <div class="block">An available inventory changed between two coherent game frames.</div>
 </th>
 </tr>
-<tr id="i95" class="rowColor">
+<tr id="i124" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/loadout/InventoryRequirement.html" title="class in me.ethan.osrs.api.game.loadout">InventoryRequirement</a></td>
+<th class="colLast" scope="row">
+<div class="block">Quantity bounds for one interchangeable family of backpack items.</div>
+</th>
+</tr>
+<tr id="i125" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/Item.html" title="class in me.ethan.osrs.api.game.items">Item</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i96" class="altColor">
+<tr id="i126" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/inventory/ItemAdded.html" title="class in me.ethan.osrs.api.event.inventory">ItemAdded</a></td>
 <th class="colLast" scope="row">
 <div class="block">An item appeared in an inventory slot.</div>
 </th>
 </tr>
-<tr id="i97" class="rowColor">
+<tr id="i127" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/ItemBinding.html" title="enum in me.ethan.osrs.api.game.items">ItemBinding</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i98" class="altColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/items/ItemContainer.html" title="class in me.ethan.osrs.api.game.items">ItemContainer</a></td>
+<tr id="i128" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/items/container/ItemContainer.html" title="class in me.ethan.osrs.api.game.items.container">ItemContainer</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i99" class="rowColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/items/ItemContainerId.html" title="enum in me.ethan.osrs.api.game.items">ItemContainerId</a></td>
+<tr id="i129" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/items/container/ItemContainerId.html" title="enum in me.ethan.osrs.api.game.items.container">ItemContainerId</a></td>
 <th class="colLast" scope="row">
 <div class="block">Official client item-container table keys (same as RuneLite / RSPeer / Microbot).</div>
 </th>
 </tr>
-<tr id="i100" class="altColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/items/ItemContainers.html" title="class in me.ethan.osrs.api.game.items">ItemContainers</a></td>
+<tr id="i130" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/items/container/ItemContainers.html" title="class in me.ethan.osrs.api.game.items.container">ItemContainers</a></td>
 <th class="colLast" scope="row">
 <div class="block">Smart multi-container facade (RSPeer <code>Inventory.backpack/bank/equipment</code>, Microbot
  <code>Rs2Inventory</code>/<code>Rs2Bank</code>/<code>Rs2Equipment</code>).</div>
 </th>
 </tr>
-<tr id="i101" class="rowColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/items/ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items">ItemContainerView</a></td>
+<tr id="i131" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/items/container/ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items.container">ItemContainerView</a></td>
 <th class="colLast" scope="row">
-<div class="block">Read-only contract shared by every item-container view — <a href="me/ethan/osrs/api/game/items/ItemContainer.html" title="class in me.ethan.osrs.api.game.items"><code>ItemContainer</code></a>/<a href="me/ethan/osrs/api/game/items/inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory"><code>Inventory</code></a> (backpack), <a href="me/ethan/osrs/api/game/bank/Bank.html" title="class in me.ethan.osrs.api.game.bank"><code>Bank</code></a>, and <a href="me/ethan/osrs/api/game/items/equipment/Equipment.html" title="class in me.ethan.osrs.api.game.items.equipment"><code>Equipment</code></a>.</div>
+<div class="block">Read-only contract shared by every item-container view — <a href="me/ethan/osrs/api/game/items/container/ItemContainer.html" title="class in me.ethan.osrs.api.game.items.container"><code>ItemContainer</code></a>/<a href="me/ethan/osrs/api/game/items/inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory"><code>Inventory</code></a> (backpack), <a href="me/ethan/osrs/api/game/bank/Bank.html" title="class in me.ethan.osrs.api.game.bank"><code>Bank</code></a>, and <a href="me/ethan/osrs/api/game/items/equipment/Equipment.html" title="class in me.ethan.osrs.api.game.items.equipment"><code>Equipment</code></a>.</div>
 </th>
 </tr>
-<tr id="i102" class="altColor">
+<tr id="i132" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/ItemDefinition.html" title="class in me.ethan.osrs.api.game.items">ItemDefinition</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable ObjType copied from the complete cache catalog for the active client revision.</div>
 </th>
 </tr>
-<tr id="i103" class="rowColor">
+<tr id="i133" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/definition/ItemDefinitionQuery.html" title="class in me.ethan.osrs.api.query.definition">ItemDefinitionQuery</a></td>
 <th class="colLast" scope="row">
 <div class="block">Rich immutable query over the active revision's item definitions.</div>
 </th>
 </tr>
-<tr id="i104" class="altColor">
+<tr id="i134" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/definition/ItemDefinitions.html" title="class in me.ethan.osrs.api.game.definition">ItemDefinitions</a></td>
 <th class="colLast" scope="row">
 <div class="block">Complete item-definition registry for the active client revision.</div>
 </th>
 </tr>
-<tr id="i105" class="rowColor">
+<tr id="i135" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/items/selection/ItemFamilies.html" title="class in me.ethan.osrs.api.game.items.selection">ItemFamilies</a></td>
+<th class="colLast" scope="row">
+<div class="block">Lazy item-family catalog generated from the active revision's cache definitions.</div>
+</th>
+</tr>
+<tr id="i136" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/items/selection/ItemFamily.html" title="class in me.ethan.osrs.api.game.items.selection">ItemFamily</a></td>
+<th class="colLast" scope="row">
+<div class="block">A revision-derived family of interchangeable item-definition IDs.</div>
+</th>
+</tr>
+<tr id="i137" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/ItemNames.html" title="class in me.ethan.osrs.api.game.items">ItemNames</a></td>
 <th class="colLast" scope="row">
 <div class="block">Normalizes client-rendered item names without discarding the original definition text.</div>
 </th>
 </tr>
-<tr id="i106" class="altColor">
+<tr id="i138" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/items/ItemOption.html" title="class in me.ethan.osrs.api.game.items">ItemOption</a></td>
 <th class="colLast" scope="row">
 <div class="block">One definition-backed inventory option in its exact zero-based client option slot.</div>
 </th>
 </tr>
-<tr id="i107" class="rowColor">
+<tr id="i139" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/inventory/ItemQuantityChanged.html" title="class in me.ethan.osrs.api.event.inventory">ItemQuantityChanged</a></td>
 <th class="colLast" scope="row">
 <div class="block">The quantity of the same item in the same inventory slot changed.</div>
 </th>
 </tr>
-<tr id="i108" class="altColor">
+<tr id="i140" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/item/ItemQuery.html" title="class in me.ethan.osrs.api.query.item">ItemQuery</a></td>
 <th class="colLast" scope="row">
 <div class="block">Fluent query over items from one immutable container snapshot.</div>
 </th>
 </tr>
-<tr id="i109" class="rowColor">
+<tr id="i141" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/inventory/ItemRemoved.html" title="class in me.ethan.osrs.api.event.inventory">ItemRemoved</a></td>
 <th class="colLast" scope="row">
 <div class="block">An item disappeared from an inventory slot.</div>
 </th>
 </tr>
-<tr id="i110" class="altColor">
+<tr id="i142" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/items/selection/ItemSelector.html" title="class in me.ethan.osrs.api.game.items.selection">ItemSelector</a></td>
+<th class="colLast" scope="row">
+<div class="block">Immutable named selector used by loadouts and restocking policies.</div>
+</th>
+</tr>
+<tr id="i143" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/skill/LevelUp.html" title="class in me.ethan.osrs.api.event.skill">LevelUp</a></td>
 <th class="colLast" scope="row">
 <div class="block">A positive base-level transition.</div>
 </th>
 </tr>
-<tr id="i111" class="rowColor">
+<tr id="i144" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/lifecycle/LifecycleSituation.html" title="enum in me.ethan.osrs.api.game.lifecycle">LifecycleSituation</a></td>
+<th class="colLast" scope="row">
+<div class="block">Highest-priority client condition that automation may need to handle.</div>
+</th>
+</tr>
+<tr id="i145" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/loadout/Loadout.html" title="class in me.ethan.osrs.api.game.loadout">Loadout</a></td>
+<th class="colLast" scope="row">
+<div class="block">Immutable inventory and equipment specification used by <a href="me/ethan/osrs/api/game/loadout/Restocking.html" title="class in me.ethan.osrs.api.game.loadout"><code>Restocking</code></a>.</div>
+</th>
+</tr>
+<tr id="i146" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/loadout/Loadout.Builder.html" title="class in me.ethan.osrs.api.game.loadout">Loadout.Builder</a></td>
+<th class="colLast" scope="row">&nbsp;</th>
+</tr>
+<tr id="i147" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/loadout/LoadoutAssessment.html" title="class in me.ethan.osrs.api.game.loadout">LoadoutAssessment</a></td>
+<th class="colLast" scope="row">
+<div class="block">Immutable, same-frame loadout comparison.</div>
+</th>
+</tr>
+<tr id="i148" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/loadout/LoadoutIssue.html" title="class in me.ethan.osrs.api.game.loadout">LoadoutIssue</a></td>
+<th class="colLast" scope="row">
+<div class="block">One actionable difference between a frame and a requested loadout.</div>
+</th>
+</tr>
+<tr id="i149" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/loadout/LoadoutIssue.Kind.html" title="enum in me.ethan.osrs.api.game.loadout">LoadoutIssue.Kind</a></td>
+<th class="colLast" scope="row">&nbsp;</th>
+</tr>
+<tr id="i150" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/position/LocalPosition.html" title="class in me.ethan.osrs.api.game.position">LocalPosition</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable scene-local fine coordinate, measured in 1/128th-tile engine units.</div>
 </th>
 </tr>
-<tr id="i112" class="altColor">
+<tr id="i151" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/LocatableQuery.html" title="class in me.ethan.osrs.api.query">LocatableQuery</a>&lt;<a href="me/ethan/osrs/api/query/LocatableQuery.html" title="type parameter in LocatableQuery">T</a>,&#8203;<a href="me/ethan/osrs/api/query/LocatableQuery.html" title="type parameter in LocatableQuery">Q</a> extends <a href="me/ethan/osrs/api/query/LocatableQuery.html" title="class in me.ethan.osrs.api.query">LocatableQuery</a>&lt;<a href="me/ethan/osrs/api/query/LocatableQuery.html" title="type parameter in LocatableQuery">T</a>,&#8203;<a href="me/ethan/osrs/api/query/LocatableQuery.html" title="type parameter in LocatableQuery">Q</a>&gt;&gt;</td>
 <th class="colLast" scope="row">
 <div class="block">Shared distance / reachability filters for entities that occupy world tiles.</div>
 </th>
 </tr>
-<tr id="i113" class="rowColor">
+<tr id="i152" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/object/LocationDefinition.html" title="class in me.ethan.osrs.api.game.scene.object">LocationDefinition</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i114" class="altColor">
+<tr id="i153" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/object/LocationOption.html" title="class in me.ethan.osrs.api.game.scene.object">LocationOption</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i115" class="rowColor">
+<tr id="i154" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/script/LoopScript.html" title="class in me.ethan.osrs.api.script">LoopScript</a></td>
 <th class="colLast" scope="row">
 <div class="block">Script that performs one bounded unit of work and returns its next delay in milliseconds.</div>
 </th>
 </tr>
-<tr id="i116" class="altColor">
+<tr id="i155" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/items/LootingBag.html" title="class in me.ethan.osrs.api.game.items">LootingBag</a></td>
+<th class="colLast" scope="row">
+<div class="block">Read-oriented looting-bag handler backed by official item container 516.</div>
+</th>
+</tr>
+<tr id="i156" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/magic/Magic.html" title="class in me.ethan.osrs.api.game.magic">Magic</a></td>
 <th class="colLast" scope="row">
 <div class="block">Active spellbook and frame-bound spell queries.</div>
 </th>
 </tr>
-<tr id="i117" class="rowColor">
+<tr id="i157" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/teleport/MinigameTeleport.html" title="enum in me.ethan.osrs.api.game.navigation.teleport">MinigameTeleport</a></td>
+<th class="colLast" scope="row">
+<div class="block">Known grouping-tab minigame teleport destinations.</div>
+</th>
+</tr>
+<tr id="i158" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/teleport/MinigameTeleports.html" title="class in me.ethan.osrs.api.game.navigation.teleport">MinigameTeleports</a></td>
+<th class="colLast" scope="row">
+<div class="block">Non-blocking grouping-tab minigame teleport controller.</div>
+</th>
+</tr>
+<tr id="i159" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/teleport/MinigameTeleportState.html" title="enum in me.ethan.osrs.api.game.navigation.teleport">MinigameTeleportState</a></td>
+<th class="colLast" scope="row">
+<div class="block">Observable grouping-tab progress before a minigame teleport.</div>
+</th>
+</tr>
+<tr id="i160" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/mouse/MouseClickPacket.html" title="class in me.ethan.osrs.api.event.mouse">MouseClickPacket</a></td>
 <th class="colLast" scope="row">
 <div class="block">One revision-decoded V1 or V2 outbound mouse click.</div>
 </th>
 </tr>
-<tr id="i118" class="altColor">
+<tr id="i161" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/mouse/MouseClickPacket.Variant.html" title="enum in me.ethan.osrs.api.event.mouse">MouseClickPacket.Variant</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i119" class="rowColor">
+<tr id="i162" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/mouse/MouseMovementPacket.html" title="class in me.ethan.osrs.api.event.mouse">MouseMovementPacket</a></td>
 <th class="colLast" scope="row">
 <div class="block">One variable-length outbound mouse movement packet containing reconstructed recorder samples.</div>
 </th>
 </tr>
-<tr id="i120" class="altColor">
+<tr id="i163" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/mouse/MouseMovementPacket.Encoding.html" title="enum in me.ethan.osrs.api.event.mouse">MouseMovementPacket.Encoding</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i121" class="rowColor">
+<tr id="i164" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/mouse/MouseMovementPacket.Sample.html" title="class in me.ethan.osrs.api.event.mouse">MouseMovementPacket.Sample</a></td>
 <th class="colLast" scope="row">
 <div class="block">One recorder point.</div>
 </th>
 </tr>
-<tr id="i122" class="altColor">
+<tr id="i165" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/mouse/MouseMovementPacket.Stream.html" title="enum in me.ethan.osrs.api.event.mouse">MouseMovementPacket.Stream</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i123" class="rowColor">
+<tr id="i166" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/movement/MovementChanged.html" title="class in me.ethan.osrs.api.event.movement">MovementChanged</a></td>
 <th class="colLast" scope="row">
 <div class="block">Emitted when the local position, waypoint count, or derived movement flag changes.</div>
 </th>
 </tr>
-<tr id="i124" class="altColor">
+<tr id="i167" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/MovementState.html" title="class in me.ethan.osrs.api.game.movement">MovementState</a></td>
 <th class="colLast" scope="row">
 <div class="block">Client-owned local-player waypoint state; movement is route length greater than zero.</div>
 </th>
 </tr>
-<tr id="i125" class="rowColor">
+<tr id="i168" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a></td>
 <th class="colLast" scope="row">
 <div class="block">An NPC actor: adds the definition id, combat level, and footprint size.</div>
 </th>
 </tr>
-<tr id="i126" class="altColor">
+<tr id="i169" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/actor/NpcChanged.html" title="class in me.ethan.osrs.api.event.actor">NpcChanged</a></td>
 <th class="colLast" scope="row">
 <div class="block">An existing NPC index transformed to a different definition.</div>
 </th>
 </tr>
-<tr id="i127" class="rowColor">
+<tr id="i170" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/NpcDefinition.html" title="class in me.ethan.osrs.api.game.scene.actor">NpcDefinition</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable NPC composition.</div>
 </th>
 </tr>
-<tr id="i128" class="altColor">
+<tr id="i171" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/definition/NpcDefinitionQuery.html" title="class in me.ethan.osrs.api.query.definition">NpcDefinitionQuery</a></td>
 <th class="colLast" scope="row">
 <div class="block">Rich immutable query over the active revision's NPC definitions.</div>
 </th>
 </tr>
-<tr id="i129" class="rowColor">
+<tr id="i172" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/definition/NpcDefinitions.html" title="class in me.ethan.osrs.api.game.definition">NpcDefinitions</a></td>
 <th class="colLast" scope="row">
 <div class="block">Complete NPC-definition registry for the active client revision.</div>
 </th>
 </tr>
-<tr id="i130" class="altColor">
+<tr id="i173" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/actor/NpcDespawned.html" title="class in me.ethan.osrs.api.event.actor">NpcDespawned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i131" class="rowColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor">NpcOverheadIcon</a></td>
+<tr id="i174" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/status/NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor.status">NpcOverheadIcon</a></td>
 <th class="colLast" scope="row">
 <div class="block">Sparse NPC head-icon reference: sprite archive plus index within that archive.</div>
 </th>
 </tr>
-<tr id="i132" class="altColor">
+<tr id="i175" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/actor/NpcQuery.html" title="class in me.ethan.osrs.api.query.actor">NpcQuery</a></td>
 <th class="colLast" scope="row">
 <div class="block">NPC-specific fluent query filters.</div>
 </th>
 </tr>
-<tr id="i133" class="rowColor">
+<tr id="i176" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/Npcs.html" title="class in me.ethan.osrs.api.game.scene">Npcs</a></td>
 <th class="colLast" scope="row">
 <div class="block">Query facade over the NPCs in the current frame.</div>
 </th>
 </tr>
-<tr id="i134" class="altColor">
+<tr id="i177" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/actor/NpcSpawned.html" title="class in me.ethan.osrs.api.event.actor">NpcSpawned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i135" class="rowColor">
+<tr id="i178" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/definition/ObjectDefinitionQuery.html" title="class in me.ethan.osrs.api.query.definition">ObjectDefinitionQuery</a></td>
 <th class="colLast" scope="row">
 <div class="block">Rich immutable query over the active revision's location/object definitions.</div>
 </th>
 </tr>
-<tr id="i136" class="altColor">
+<tr id="i179" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/definition/ObjectDefinitions.html" title="class in me.ethan.osrs.api.game.definition">ObjectDefinitions</a></td>
 <th class="colLast" scope="row">
 <div class="block">Complete location/object-definition registry for the active client revision.</div>
 </th>
 </tr>
-<tr id="i137" class="rowColor">
+<tr id="i180" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/packet/PacketMetadata.html" title="class in me.ethan.osrs.api.event.packet">PacketMetadata</a></td>
 <th class="colLast" scope="row">
 <div class="block">Stable, read-only identity and framing metadata for one revision-known outbound packet.</div>
 </th>
 </tr>
-<tr id="i138" class="altColor">
+<tr id="i181" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/packet/PacketMetadata.Framing.html" title="enum in me.ethan.osrs.api.event.packet">PacketMetadata.Framing</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i139" class="rowColor">
+<tr id="i182" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/packet/PacketSent.html" title="class in me.ethan.osrs.api.event.packet">PacketSent</a></td>
 <th class="colLast" scope="row">
 <div class="block">One outbound packet captured immediately before the native client queues it.</div>
 </th>
 </tr>
-<tr id="i140" class="altColor">
+<tr id="i183" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/paint/PaintAnchor.html" title="enum in me.ethan.osrs.api.paint">PaintAnchor</a></td>
 <th class="colLast" scope="row">
 <div class="block">Resize-stable origin for a paint region.</div>
 </th>
 </tr>
-<tr id="i141" class="rowColor">
+<tr id="i184" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/paint/PaintCanvas.html" title="class in me.ethan.osrs.api.paint">PaintCanvas</a></td>
 <th class="colLast" scope="row">
 <div class="block">Bounded immediate-style builder whose output is rendered later by the native client hook.</div>
 </th>
 </tr>
-<tr id="i142" class="altColor">
+<tr id="i185" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/paint/PaintColor.html" title="class in me.ethan.osrs.api.paint">PaintColor</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable RGBA colour used by the native script-paint renderer.</div>
 </th>
 </tr>
-<tr id="i143" class="rowColor">
+<tr id="i186" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/paint/PaintPoint.html" title="class in me.ethan.osrs.api.paint">PaintPoint</a></td>
 <th class="colLast" scope="row">
 <div class="block">Client-local paint coordinate.</div>
 </th>
 </tr>
-<tr id="i144" class="altColor">
+<tr id="i187" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/reachability/Pathfinder.html" title="class in me.ethan.osrs.api.game.movement.reachability">Pathfinder</a></td>
 <th class="colLast" scope="row">
 <div class="block">Bounded breadth-first path queries over an immutable collision capture.</div>
 </th>
 </tr>
-<tr id="i145" class="rowColor">
+<tr id="i188" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/Player.html" title="class in me.ethan.osrs.api.game.scene.actor">Player</a></td>
 <th class="colLast" scope="row">
 <div class="block">A player actor: adds combat level, appearance identity, and the local-player flag.</div>
 </th>
 </tr>
-<tr id="i146" class="altColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/PlayerAppearance.html" title="class in me.ethan.osrs.api.game.scene.actor">PlayerAppearance</a></td>
+<tr id="i189" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/appearance/PlayerAppearance.html" title="class in me.ethan.osrs.api.game.scene.actor.appearance">PlayerAppearance</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable decoded player composition captured with its actor frame.</div>
 </th>
 </tr>
-<tr id="i147" class="rowColor">
+<tr id="i190" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/actor/PlayerDespawned.html" title="class in me.ethan.osrs.api.event.actor">PlayerDespawned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i148" class="altColor">
+<tr id="i191" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/actor/PlayerQuery.html" title="class in me.ethan.osrs.api.query.actor">PlayerQuery</a></td>
 <th class="colLast" scope="row">
 <div class="block">Player-specific fluent query filters.</div>
 </th>
 </tr>
-<tr id="i149" class="rowColor">
+<tr id="i192" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/Players.html" title="class in me.ethan.osrs.api.game.scene">Players</a></td>
 <th class="colLast" scope="row">
 <div class="block">Query facade over the players in the current frame.</div>
 </th>
 </tr>
-<tr id="i150" class="altColor">
+<tr id="i193" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/actor/PlayerSpawned.html" title="class in me.ethan.osrs.api.event.actor">PlayerSpawned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i151" class="rowColor">
+<tr id="i194" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/combat/PoisonStatus.html" title="enum in me.ethan.osrs.api.game.combat">PoisonStatus</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i152" class="altColor">
+<tr id="i195" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a></td>
 <th class="colLast" scope="row">
 <div class="block">An immutable world tile coordinate: <code>x</code>, <code>y</code>, and <code>plane</code> (0–3).</div>
 </th>
 </tr>
-<tr id="i153" class="rowColor">
+<tr id="i196" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/prayer/Prayer.html" title="enum in me.ethan.osrs.api.game.prayer">Prayer</a></td>
 <th class="colLast" scope="row">
 <div class="block">Revision-neutral identity and game requirements for standard-book prayers.</div>
 </th>
 </tr>
-<tr id="i154" class="altColor">
+<tr id="i197" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/prayer/PrayerActivated.html" title="class in me.ethan.osrs.api.event.prayer">PrayerActivated</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i155" class="rowColor">
+<tr id="i198" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/prayer/PrayerCategory.html" title="enum in me.ethan.osrs.api.game.prayer">PrayerCategory</a></td>
 <th class="colLast" scope="row">
 <div class="block">Stable functional grouping for the standard Old School prayer book.</div>
 </th>
 </tr>
-<tr id="i156" class="altColor">
+<tr id="i199" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/prayer/PrayerDeactivated.html" title="class in me.ethan.osrs.api.event.prayer">PrayerDeactivated</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i157" class="rowColor">
+<tr id="i200" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/prayer/PrayerFlickResult.html" title="class in me.ethan.osrs.api.game.prayer">PrayerFlickResult</a></td>
 <th class="colLast" scope="row">
 <div class="block">Completion of one ordered quick-prayer off/on pair.</div>
 </th>
 </tr>
-<tr id="i158" class="altColor">
+<tr id="i201" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/prayer/PrayerPointsChanged.html" title="class in me.ethan.osrs.api.event.prayer">PrayerPointsChanged</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i159" class="rowColor">
+<tr id="i202" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/prayer/Prayers.html" title="class in me.ethan.osrs.api.game.prayer">Prayers</a></td>
 <th class="colLast" scope="row">
 <div class="block">Session-scoped prayer state and packet-only component interactions.</div>
 </th>
 </tr>
-<tr id="i160" class="altColor">
+<tr id="i203" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/prayer/PrayerState.html" title="class in me.ethan.osrs.api.game.prayer">PrayerState</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable prayer state resolved from one game frame.</div>
 </th>
 </tr>
-<tr id="i161" class="rowColor">
+<tr id="i204" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/production/Production.html" title="class in me.ethan.osrs.api.game.production">Production</a></td>
 <th class="colLast" scope="row">
 <div class="block">Multi-skill production / Make-X facade (interface 270).</div>
 </th>
 </tr>
-<tr id="i162" class="altColor">
+<tr id="i205" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/production/ProductionAmount.html" title="enum in me.ethan.osrs.api.game.production">ProductionAmount</a></td>
 <th class="colLast" scope="row">
 <div class="block">Named quantities exposed by the multi-skill production interface.</div>
 </th>
 </tr>
-<tr id="i163" class="rowColor">
+<tr id="i206" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/production/ProductionOption.html" title="class in me.ethan.osrs.api.game.production">ProductionOption</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable option row from the currently open multi-skill production menu.</div>
 </th>
 </tr>
-<tr id="i164" class="altColor">
+<tr id="i207" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/projectile/Projectile.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectile</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable same-frame view of a client projectile.</div>
 </th>
 </tr>
-<tr id="i165" class="rowColor">
+<tr id="i208" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/projectile/ProjectileActorReference.html" title="class in me.ethan.osrs.api.game.scene.projectile">ProjectileActorReference</a></td>
 <th class="colLast" scope="row">
 <div class="block">Stable actor identity carried by a projectile, even when that actor is absent from the frame.</div>
 </th>
 </tr>
-<tr id="i166" class="altColor">
+<tr id="i209" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/scene/ProjectileDespawned.html" title="class in me.ethan.osrs.api.event.scene">ProjectileDespawned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i167" class="rowColor">
+<tr id="i210" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/scene/ProjectileQuery.html" title="class in me.ethan.osrs.api.query.scene">ProjectileQuery</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i168" class="altColor">
+<tr id="i211" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/projectile/Projectiles.html" title="class in me.ethan.osrs.api.game.scene.projectile">Projectiles</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i169" class="rowColor">
+<tr id="i212" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/scene/ProjectileSpawned.html" title="class in me.ethan.osrs.api.event.scene">ProjectileSpawned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i170" class="altColor">
+<tr id="i213" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/Query.html" title="class in me.ethan.osrs.api.query">Query</a>&lt;<a href="me/ethan/osrs/api/query/Query.html" title="type parameter in Query">T</a>,&#8203;<a href="me/ethan/osrs/api/query/Query.html" title="type parameter in Query">Q</a> extends <a href="me/ethan/osrs/api/query/Query.html" title="class in me.ethan.osrs.api.query">Query</a>&lt;<a href="me/ethan/osrs/api/query/Query.html" title="type parameter in Query">T</a>,&#8203;<a href="me/ethan/osrs/api/query/Query.html" title="type parameter in Query">Q</a>&gt;&gt;</td>
 <th class="colLast" scope="row">
 <div class="block">Immutable, self-typed query over one already-coherent game snapshot.</div>
 </th>
 </tr>
-<tr id="i171" class="rowColor">
+<tr id="i214" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/QueryScope.html" title="class in me.ethan.osrs.api.query">QueryScope</a></td>
 <th class="colLast" scope="row">
 <div class="block">Optional same-frame context for query sugar such as <code>.reachable()</code> and
  <code>.sortByDistance()</code> without static globals.</div>
 </th>
 </tr>
-<tr id="i172" class="altColor">
+<tr id="i215" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/quest/Quest.html" title="class in me.ethan.osrs.api.game.quest">Quest</a></td>
 <th class="colLast" scope="row">
 <div class="block">A revision-owned quest identity.</div>
 </th>
 </tr>
-<tr id="i173" class="rowColor">
+<tr id="i216" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/quest/Quests.html" title="class in me.ethan.osrs.api.game.quest">Quests</a></td>
 <th class="colLast" scope="row">
 <div class="block">Revision-aware quest API backed exclusively by the current immutable raw-varp snapshot.</div>
 </th>
 </tr>
-<tr id="i174" class="altColor">
+<tr id="i217" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/quest/QuestState.html" title="enum in me.ethan.osrs.api.game.quest">QuestState</a></td>
 <th class="colLast" scope="row">
 <div class="block">Canonical quest state normalized from revision-owned raw-varp rules.</div>
 </th>
 </tr>
-<tr id="i175" class="rowColor">
+<tr id="i218" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/quest/QuestStateResult.html" title="class in me.ethan.osrs.api.game.quest">QuestStateResult</a></td>
 <th class="colLast" scope="row">
 <div class="block">Quest query outcome from one immutable raw-varp snapshot.</div>
 </th>
 </tr>
-<tr id="i176" class="altColor">
+<tr id="i219" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/quest/QuestStateStatus.html" title="enum in me.ethan.osrs.api.game.quest">QuestStateStatus</a></td>
 <th class="colLast" scope="row">
 <div class="block">Domain-level outcome of evaluating a quest against the current raw-varp snapshot.</div>
 </th>
 </tr>
-<tr id="i177" class="rowColor">
+<tr id="i220" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/prayer/QuickPrayerSelectionChanged.html" title="class in me.ethan.osrs.api.event.prayer">QuickPrayerSelectionChanged</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i178" class="altColor">
+<tr id="i221" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/prayer/QuickPrayerStateChanged.html" title="class in me.ethan.osrs.api.event.prayer">QuickPrayerStateChanged</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i179" class="rowColor">
+<tr id="i222" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/items/equipment/Quiver.html" title="class in me.ethan.osrs.api.game.items.equipment">Quiver</a></td>
+<th class="colLast" scope="row">
+<div class="block">Dizana's quiver equipment and secondary-ammunition state.</div>
+</th>
+</tr>
+<tr id="i223" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/script/RandomEvent.html" title="interface in me.ethan.osrs.api.script">RandomEvent</a></td>
 <th class="colLast" scope="row">
 <div class="block">A condition the runtime checks before each script loop, and handles itself when it applies —
  the mechanism behind auto-login and similar "interrupt the script to deal with this" behaviours.</div>
 </th>
 </tr>
-<tr id="i180" class="altColor">
+<tr id="i224" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/reachability/Reachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">Reachability</a></td>
 <th class="colLast" scope="row">
 <div class="block">One-frame flood fill of tiles path-reachable from a start under an immutable collision capture.</div>
 </th>
 </tr>
-<tr id="i181" class="rowColor">
+<tr id="i225" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/lifecycle/RenderFrame.html" title="class in me.ethan.osrs.api.event.lifecycle">RenderFrame</a></td>
 <th class="colLast" scope="row">
 <div class="block">A newly published native render snapshot; independent of client and server ticks.</div>
 </th>
 </tr>
-<tr id="i182" class="altColor">
+<tr id="i226" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/interaction/ReplayPoint.html" title="class in me.ethan.osrs.api.event.interaction">ReplayPoint</a></td>
 <th class="colLast" scope="row">
 <div class="block">One immutable client-local point from the exact replay path Java composed.</div>
 </th>
 </tr>
-<tr id="i183" class="rowColor">
+<tr id="i227" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/loadout/Restocking.html" title="class in me.ethan.osrs.api.game.loadout">Restocking</a></td>
+<th class="colLast" scope="row">
+<div class="block">Frame-driven loadout planner.</div>
+</th>
+</tr>
+<tr id="i228" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/loadout/RestockStep.html" title="class in me.ethan.osrs.api.game.loadout">RestockStep</a></td>
+<th class="colLast" scope="row">
+<div class="block">The single safe interaction a restocker recommends for the current immutable frame.</div>
+</th>
+</tr>
+<tr id="i229" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/loadout/RestockStep.Kind.html" title="enum in me.ethan.osrs.api.game.loadout">RestockStep.Kind</a></td>
+<th class="colLast" scope="row">&nbsp;</th>
+</tr>
+<tr id="i230" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/navigation/RoutePlanned.html" title="class in me.ethan.osrs.api.event.navigation">RoutePlanned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i184" class="altColor">
+<tr id="i231" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/RoutePreview.html" title="class in me.ethan.osrs.api.game.navigation">RoutePreview</a></td>
 <th class="colLast" scope="row">
 <div class="block">Script-facing result of a non-committal <a href="me/ethan/osrs/api/game/navigation/WebWalking.html#preview(me.ethan.osrs.api.game.position.Position)"><code>WebWalking.preview(me.ethan.osrs.api.game.position.Position)</code></a>.</div>
 </th>
 </tr>
-<tr id="i185" class="rowColor">
+<tr id="i232" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/route/RouteStep.html" title="interface in me.ethan.osrs.api.game.navigation.route">RouteStep</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i186" class="altColor">
+<tr id="i233" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/route/RouteStepType.html" title="enum in me.ethan.osrs.api.game.navigation.route">RouteStepType</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i187" class="rowColor">
+<tr id="i234" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/RunControl.html" title="class in me.ethan.osrs.api.game.movement">RunControl</a></td>
 <th class="colLast" scope="row">
 <div class="block">Packet-only control for the client's run orb.</div>
 </th>
 </tr>
-<tr id="i188" class="altColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/Rune.html" title="enum in me.ethan.osrs.api.game.magic">Rune</a></td>
+<tr id="i235" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/rune/Rune.html" title="enum in me.ethan.osrs.api.game.magic.rune">Rune</a></td>
 <th class="colLast" scope="row">
 <div class="block">Rune families, including combination-rune and elemental equipment substitutions.</div>
 </th>
 </tr>
-<tr id="i189" class="rowColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/RuneRequirement.html" title="class in me.ethan.osrs.api.game.magic">RuneRequirement</a></td>
+<tr id="i236" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/rune/RunePouch.html" title="class in me.ethan.osrs.api.game.magic.rune">RunePouch</a></td>
+<th class="colLast" scope="row">
+<div class="block">Six-slot rune-pouch state and interface interactions.</div>
+</th>
+</tr>
+<tr id="i237" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/rune/RunePouchSlot.html" title="class in me.ethan.osrs.api.game.magic.rune">RunePouchSlot</a></td>
+<th class="colLast" scope="row">
+<div class="block">One immutable rune-pouch slot from a coherent game frame.</div>
+</th>
+</tr>
+<tr id="i238" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/rune/RuneRequirement.html" title="class in me.ethan.osrs.api.game.magic.rune">RuneRequirement</a></td>
 <th class="colLast" scope="row">
 <div class="block">One immutable rune cost.</div>
 </th>
 </tr>
-<tr id="i190" class="altColor">
+<tr id="i239" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/RunState.html" title="class in me.ethan.osrs.api.game.movement">RunState</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable run toggle and energy sampled with the current public game frame.</div>
 </th>
 </tr>
-<tr id="i191" class="rowColor">
+<tr id="i240" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/movement/RunStateChanged.html" title="class in me.ethan.osrs.api.event.movement">RunStateChanged</a></td>
 <th class="colLast" scope="row">
 <div class="block">Emitted when the evidenced run toggle or run-energy sample changes.</div>
 </th>
 </tr>
-<tr id="i192" class="altColor">
+<tr id="i241" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/Scene.html" title="class in me.ethan.osrs.api.game.scene">Scene</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable, same-frame scene metadata and collision captures.</div>
 </th>
 </tr>
-<tr id="i193" class="rowColor">
+<tr id="i242" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/SceneActors.html" title="class in me.ethan.osrs.api.game.scene.actor">SceneActors</a></td>
 <th class="colLast" scope="row">
 <div class="block">Turns a raw native <code>ActorSnapshot</code> into typed, immutable <a href="me/ethan/osrs/api/game/scene/actor/Player.html" title="class in me.ethan.osrs.api.game.scene.actor"><code>Player</code></a> and <a href="me/ethan/osrs/api/game/scene/actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor"><code>Npc</code></a>
  views.</div>
 </th>
 </tr>
-<tr id="i194" class="altColor">
+<tr id="i243" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/scene/SceneObjectChanged.html" title="class in me.ethan.osrs.api.event.scene">SceneObjectChanged</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i195" class="rowColor">
+<tr id="i244" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/scene/SceneObjectDespawned.html" title="class in me.ethan.osrs.api.event.scene">SceneObjectDespawned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i196" class="altColor">
+<tr id="i245" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/scene/SceneObjectQuery.html" title="class in me.ethan.osrs.api.query.scene">SceneObjectQuery</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i197" class="rowColor">
+<tr id="i246" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/object/SceneObjects.html" title="class in me.ethan.osrs.api.game.scene.object">SceneObjects</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i198" class="altColor">
+<tr id="i247" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/scene/SceneObjectSpawned.html" title="class in me.ethan.osrs.api.event.scene">SceneObjectSpawned</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i199" class="rowColor">
+<tr id="i248" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/object/SceneObjectType.html" title="enum in me.ethan.osrs.api.game.scene.object">SceneObjectType</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i200" class="altColor">
+<tr id="i249" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/script/Script.html" title="class in me.ethan.osrs.api.script">Script</a></td>
 <th class="colLast" scope="row">
 <div class="block">Base lifecycle shared by loop, task, and event-driven scripts.</div>
 </th>
 </tr>
-<tr id="i201" class="rowColor">
+<tr id="i250" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/script/ScriptApi.html" title="class in me.ethan.osrs.api.script">ScriptApi</a></td>
 <th class="colLast" scope="row">
 <div class="block">Script compatibility contract independent from the runtime implementation.</div>
 </th>
 </tr>
-<tr id="i202" class="altColor">
+<tr id="i251" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/script/ScriptContext.html" title="class in me.ethan.osrs.api.script">ScriptContext</a></td>
 <th class="colLast" scope="row">
 <div class="block">Session-scoped services and cooperative cancellation for a running script.</div>
 </th>
 </tr>
-<tr id="i203" class="rowColor">
+<tr id="i252" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/script/ScriptManifest.html" title="annotation in me.ethan.osrs.api.script">ScriptManifest</a></td>
 <th class="colLast" scope="row">
 <div class="block">Declares a locally discoverable Java automation script.</div>
 </th>
 </tr>
-<tr id="i204" class="altColor">
+<tr id="i253" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/paint/ScriptPaint.html" title="interface in me.ethan.osrs.api.paint">ScriptPaint</a></td>
 <th class="colLast" scope="row">
 <div class="block">Optional script capability rendered through the in-client native OpenGL overlay.</div>
 </th>
 </tr>
-<tr id="i205" class="rowColor">
+<tr id="i254" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/paint/ScriptPaintFrame.html" title="class in me.ethan.osrs.api.paint">ScriptPaintFrame</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable validated display list consumed by the native renderer.</div>
 </th>
 </tr>
-<tr id="i206" class="altColor">
+<tr id="i255" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/paint/ScriptPaintFrame.Command.html" title="class in me.ethan.osrs.api.paint">ScriptPaintFrame.Command</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i207" class="rowColor">
+<tr id="i256" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/paint/ScriptPaintFrame.Kind.html" title="enum in me.ethan.osrs.api.paint">ScriptPaintFrame.Kind</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i208" class="altColor">
+<tr id="i257" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/script/ScriptState.html" title="enum in me.ethan.osrs.api.script">ScriptState</a></td>
 <th class="colLast" scope="row">
 <div class="block">Observable lifecycle state of one session's automation runtime.</div>
 </th>
 </tr>
-<tr id="i209" class="rowColor">
+<tr id="i258" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/shop/Shop.html" title="class in me.ethan.osrs.api.game.shop">Shop</a></td>
+<th class="colLast" scope="row">
+<div class="block">General shop interface with stock reads and captured Buy/Sell operations.</div>
+</th>
+</tr>
+<tr id="i259" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/shop/ShopItem.html" title="class in me.ethan.osrs.api.game.shop">ShopItem</a></td>
+<th class="colLast" scope="row">
+<div class="block">One current shop-stock row.</div>
+</th>
+</tr>
+<tr id="i260" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/skills/Skill.html" title="enum in me.ethan.osrs.api.game.skills">Skill</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i210" class="altColor">
+<tr id="i261" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/skill/SkillLevelChanged.html" title="class in me.ethan.osrs.api.event.skill">SkillLevelChanged</a></td>
 <th class="colLast" scope="row">
 <div class="block">A skill's real/base level changed in either direction.</div>
 </th>
 </tr>
-<tr id="i211" class="rowColor">
+<tr id="i262" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/skills/Skills.html" title="class in me.ethan.osrs.api.game.skills">Skills</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i212" class="altColor">
+<tr id="i263" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/skills/SkillState.html" title="class in me.ethan.osrs.api.game.skills">SkillState</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i213" class="rowColor">
+<tr id="i264" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/scene/actor/status/SkullIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor.status">SkullIcon</a></td>
+<th class="colLast" scope="row">
+<div class="block">Player skull icon values decoded from the appearance block.</div>
+</th>
+</tr>
+<tr id="i265" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/magic/Spell.html" title="class in me.ethan.osrs.api.game.magic">Spell</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable, frame-bound spell discovered from the active spellbook component tree.</div>
 </th>
 </tr>
-<tr id="i214" class="altColor">
+<tr id="i266" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/magic/Spellbook.html" title="enum in me.ethan.osrs.api.game.magic">Spellbook</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i215" class="rowColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/SpellCastability.html" title="class in me.ethan.osrs.api.game.magic">SpellCastability</a></td>
+<tr id="i267" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/SpellbookFilter.html" title="enum in me.ethan.osrs.api.game.magic">SpellbookFilter</a></td>
+<th class="colLast" scope="row">
+<div class="block">Client spellbook filters.</div>
+</th>
+</tr>
+<tr id="i268" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/spell/SpellCastability.html" title="class in me.ethan.osrs.api.game.magic.spell">SpellCastability</a></td>
 <th class="colLast" scope="row">
 <div class="block">Complete, same-frame explanation of whether a catalogued spell can be cast.</div>
 </th>
 </tr>
-<tr id="i216" class="altColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/SpellCastFailure.html" title="enum in me.ethan.osrs.api.game.magic">SpellCastFailure</a></td>
+<tr id="i269" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/spell/SpellCastFailure.html" title="enum in me.ethan.osrs.api.game.magic.spell">SpellCastFailure</a></td>
 <th class="colLast" scope="row">
 <div class="block">Fail-closed reasons returned by <a href="me/ethan/osrs/api/game/magic/Magic.html#castability(java.lang.String)"><code>Magic.castability(String)</code></a>.</div>
 </th>
 </tr>
-<tr id="i217" class="rowColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/SpellCatalog.html" title="class in me.ethan.osrs.api.game.magic">SpellCatalog</a></td>
+<tr id="i270" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/spell/SpellCatalog.html" title="class in me.ethan.osrs.api.game.magic.spell">SpellCatalog</a></td>
 <th class="colLast" scope="row">
 <div class="block">Fixed-destination teleport spells used by both scripts and webwalking.</div>
 </th>
 </tr>
-<tr id="i218" class="altColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/SpellDefinition.html" title="class in me.ethan.osrs.api.game.magic">SpellDefinition</a></td>
+<tr id="i271" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/spell/SpellCategory.html" title="enum in me.ethan.osrs.api.game.magic.spell">SpellCategory</a></td>
+<th class="colLast" scope="row">
+<div class="block">Stable high-level spell classifications suitable for filtering and script policy.</div>
+</th>
+</tr>
+<tr id="i272" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/spell/SpellDefinition.html" title="class in me.ethan.osrs.api.game.magic.spell">SpellDefinition</a></td>
 <th class="colLast" scope="row">
 <div class="block">Revision-neutral spell requirements plus optional fixed teleport landing metadata.</div>
 </th>
 </tr>
-<tr id="i219" class="rowColor">
-<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/SpellLanding.html" title="class in me.ethan.osrs.api.game.magic">SpellLanding</a></td>
+<tr id="i273" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/spell/SpellLanding.html" title="class in me.ethan.osrs.api.game.magic.spell">SpellLanding</a></td>
 <th class="colLast" scope="row">
 <div class="block">One fixed spell landing, optionally selected by an exact live varbit value.</div>
 </th>
 </tr>
-<tr id="i220" class="altColor">
+<tr id="i274" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/spell/SpellMetadata.html" title="class in me.ethan.osrs.api.game.magic.spell">SpellMetadata</a></td>
+<th class="colLast" scope="row">
+<div class="block">Revision-neutral identity and interaction metadata for a known OSRS spell.</div>
+</th>
+</tr>
+<tr id="i275" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/magic/spell/SpellMetadataCatalog.html" title="class in me.ethan.osrs.api.game.magic.spell">SpellMetadataCatalog</a></td>
+<th class="colLast" scope="row">
+<div class="block">Complete spell identity/action/autocast catalog across the four OSRS spellbooks.</div>
+</th>
+</tr>
+<tr id="i276" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/magic/SpellQuery.html" title="class in me.ethan.osrs.api.query.magic">SpellQuery</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable rich query over spells captured from one frame.</div>
 </th>
 </tr>
-<tr id="i221" class="rowColor">
+<tr id="i277" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/util/Stopwatch.html" title="class in me.ethan.osrs.api.util">Stopwatch</a></td>
+<th class="colLast" scope="row">
+<div class="block">Lightweight monotonic stopwatch for script timing; wall-clock changes cannot affect it.</div>
+</th>
+</tr>
+<tr id="i278" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/Subscribe.html" title="annotation in me.ethan.osrs.api.event">Subscribe</a></td>
 <th class="colLast" scope="row">
 <div class="block">Marks a one-argument listener method for <a href="me/ethan/osrs/api/event/EventBus.html#register(java.lang.Object)"><code>EventBus.register(Object)</code></a>.</div>
 </th>
 </tr>
-<tr id="i222" class="altColor">
+<tr id="i279" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/Subscription.html" title="interface in me.ethan.osrs.api.event">Subscription</a></td>
 <th class="colLast" scope="row">
 <div class="block">Idempotent event subscription handle.</div>
 </th>
 </tr>
-<tr id="i223" class="rowColor">
+<tr id="i280" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/tab/Tab.html" title="enum in me.ethan.osrs.api.game.tab">Tab</a></td>
 <th class="colLast" scope="row">
 <div class="block">Main game-view tabs.</div>
 </th>
 </tr>
-<tr id="i224" class="altColor">
+<tr id="i281" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/tab/Tabs.html" title="class in me.ethan.osrs.api.game.tab">Tabs</a></td>
 <th class="colLast" scope="row">
 <div class="block">Session tab facade.</div>
 </th>
 </tr>
-<tr id="i225" class="rowColor">
+<tr id="i282" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/script/Task.html" title="interface in me.ethan.osrs.api.script">Task</a></td>
 <th class="colLast" scope="row">
 <div class="block">One prioritized, non-blocking unit of automation work.</div>
 </th>
 </tr>
-<tr id="i226" class="altColor">
+<tr id="i283" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/script/TaskScript.html" title="class in me.ethan.osrs.api.script">TaskScript</a></td>
 <th class="colLast" scope="row">
 <div class="block">Loop script that executes the highest-priority currently valid task.</div>
 </th>
 </tr>
-<tr id="i227" class="rowColor">
+<tr id="i284" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/lifecycle/TickSource.html" title="enum in me.ethan.osrs.api.event.lifecycle">TickSource</a></td>
 <th class="colLast" scope="row">
 <div class="block">Describes what advanced a <a href="me/ethan/osrs/api/event/lifecycle/GameTick.html" title="class in me.ethan.osrs.api.event.lifecycle"><code>GameTick</code></a>.</div>
 </th>
 </tr>
-<tr id="i228" class="altColor">
+<tr id="i285" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/script/TickWait.html" title="class in me.ethan.osrs.api.script">TickWait</a></td>
 <th class="colLast" scope="row">
 <div class="block">Blocking and async wait helpers tied to proven post-packet <a href="me/ethan/osrs/api/event/lifecycle/GameTick.html" title="class in me.ethan.osrs.api.event.lifecycle"><code>GameTick</code></a> events for the
  running script.</div>
 </th>
 </tr>
-<tr id="i229" class="rowColor">
+<tr id="i286" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/object/TileObject.html" title="class in me.ethan.osrs.api.game.scene.object">TileObject</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i230" class="altColor">
+<tr id="i287" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/trade/Trade.html" title="class in me.ethan.osrs.api.game.trade">Trade</a></td>
+<th class="colLast" scope="row">
+<div class="block">Two-stage player trade, with separate offered/incoming rows and guarded acceptance state.</div>
+</th>
+</tr>
+<tr id="i288" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/trade/TradeScreen.html" title="enum in me.ethan.osrs.api.game.trade">TradeScreen</a></td>
+<th class="colLast" scope="row">&nbsp;</th>
+</tr>
+<tr id="i289" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/TransportClass.html" title="enum in me.ethan.osrs.api.game.navigation">TransportClass</a></td>
 <th class="colLast" scope="row">
 <div class="block">Coarse web-walk transport classes that scripts may enable or disable per route.</div>
 </th>
 </tr>
-<tr id="i231" class="rowColor">
+<tr id="i290" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/navigation/TransportCompleted.html" title="class in me.ethan.osrs.api.event.navigation">TransportCompleted</a></td>
 <th class="colLast" scope="row">
 <div class="block">A web-walk route finished crossing a transport, arriving at <a href="me/ethan/osrs/api/event/navigation/TransportCompleted.html#destination()"><code>TransportCompleted.destination()</code></a>.</div>
 </th>
 </tr>
-<tr id="i232" class="altColor">
+<tr id="i291" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/TransportCostPolicy.html" title="class in me.ethan.osrs.api.game.navigation">TransportCostPolicy</a></td>
+<th class="colLast" scope="row">
+<div class="block">Converts transport resources into walking-equivalent route cost.</div>
+</th>
+</tr>
+<tr id="i292" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/TransportCostPolicy.Builder.html" title="class in me.ethan.osrs.api.game.navigation">TransportCostPolicy.Builder</a></td>
+<th class="colLast" scope="row">&nbsp;</th>
+</tr>
+<tr id="i293" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/navigation/TransportFailed.html" title="class in me.ethan.osrs.api.event.navigation">TransportFailed</a></td>
 <th class="colLast" scope="row">
 <div class="block">A web-walk transport to <a href="me/ethan/osrs/api/event/navigation/TransportFailed.html#destination()"><code>TransportFailed.destination()</code></a> could not be executed; see <a href="me/ethan/osrs/api/event/navigation/TransportFailed.html#detail()"><code>TransportFailed.detail()</code></a>.</div>
 </th>
 </tr>
-<tr id="i233" class="rowColor">
+<tr id="i294" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/navigation/TransportStarted.html" title="class in me.ethan.osrs.api.event.navigation">TransportStarted</a></td>
 <th class="colLast" scope="row">
 <div class="block">A web-walk route began crossing a transport to <a href="me/ethan/osrs/api/event/navigation/TransportStarted.html#destination()"><code>TransportStarted.destination()</code></a>.</div>
 </th>
 </tr>
-<tr id="i234" class="altColor">
+<tr id="i295" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/variable/VarbitChanged.html" title="class in me.ethan.osrs.api.event.variable">VarbitChanged</a></td>
 <th class="colLast" scope="row">
 <div class="block">An exact revision-defined varbit changed because its backing varplayer changed.</div>
 </th>
 </tr>
-<tr id="i235" class="rowColor">
+<tr id="i296" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/vars/VarbitDefinition.html" title="class in me.ethan.osrs.api.game.vars">VarbitDefinition</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i236" class="altColor">
+<tr id="i297" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/vars/VarbitDefinitions.html" title="class in me.ethan.osrs.api.game.vars">VarbitDefinitions</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable revision-owned varbit definition index, grouped by backing varp for change detection.</div>
 </th>
 </tr>
-<tr id="i237" class="rowColor">
+<tr id="i298" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/vars/Varbits.html" title="class in me.ethan.osrs.api.game.vars">Varbits</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable values for the bounded varbit watch set sampled on the client render thread.</div>
 </th>
 </tr>
-<tr id="i238" class="altColor">
+<tr id="i299" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/vars/Varbits.Value.html" title="class in me.ethan.osrs.api.game.vars">Varbits.Value</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i239" class="rowColor">
+<tr id="i300" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/variable/VarpChanged.html" title="class in me.ethan.osrs.api.event.variable">VarpChanged</a></td>
 <th class="colLast" scope="row">
 <div class="block">A backing varplayer changed between two post-packet game snapshots.</div>
 </th>
 </tr>
-<tr id="i240" class="altColor">
+<tr id="i301" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/vars/Varps.html" title="class in me.ethan.osrs.api.game.vars">Varps</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i241" class="rowColor">
+<tr id="i302" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/WalkGoal.html" title="class in me.ethan.osrs.api.game.movement">WalkGoal</a></td>
 <th class="colLast" scope="row">
 <div class="block">A destination condition rather than one exact tile.</div>
 </th>
 </tr>
-<tr id="i242" class="altColor">
+<tr id="i303" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/Walking.html" title="class in me.ethan.osrs.api.game.movement">Walking</a></td>
 <th class="colLast" scope="row">
 <div class="block">Collision-validated walking submitted as a packet-only atomic interaction.</div>
 </th>
 </tr>
-<tr id="i243" class="rowColor">
+<tr id="i304" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/WalkPlan.html" title="class in me.ethan.osrs.api.game.movement">WalkPlan</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i244" class="altColor">
+<tr id="i305" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/WalkPlanningResult.html" title="class in me.ethan.osrs.api.game.movement">WalkPlanningResult</a></td>
 <th class="colLast" scope="row">
 <div class="block">Typed planning result that does not conflate unavailable state with a blocked route.</div>
 </th>
 </tr>
-<tr id="i245" class="rowColor">
+<tr id="i306" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/WalkPlanningStatus.html" title="enum in me.ethan.osrs.api.game.movement">WalkPlanningStatus</a></td>
 <th class="colLast" scope="row">
 <div class="block">Precise outcome of collision-gated walk planning against one immutable game frame.</div>
 </th>
 </tr>
-<tr id="i246" class="altColor">
+<tr id="i307" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/movement/WalkResult.html" title="enum in me.ethan.osrs.api.game.movement">WalkResult</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i247" class="rowColor">
+<tr id="i308" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/route/WalkRouteStep.html" title="class in me.ethan.osrs.api.game.navigation.route">WalkRouteStep</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i248" class="altColor">
+<tr id="i309" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/scene/object/WallObject.html" title="class in me.ethan.osrs.api.game.scene.object">WallObject</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i249" class="rowColor">
+<tr id="i310" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/navigation/WaypointSubmitted.html" title="class in me.ethan.osrs.api.event.navigation">WaypointSubmitted</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i250" class="altColor">
+<tr id="i311" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/WebWalkHandle.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkHandle</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i251" class="rowColor">
+<tr id="i312" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/WebWalking.html" title="class in me.ethan.osrs.api.game.navigation">WebWalking</a></td>
 <th class="colLast" scope="row">
 <div class="block">Script-facing asynchronous global walking facade.</div>
 </th>
 </tr>
-<tr id="i252" class="altColor">
+<tr id="i313" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/WebWalkOptions.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions</a></td>
 <th class="colLast" scope="row">
-<div class="block">Immutable execution limits; deliberately small until live route evidence proves expansion safe.</div>
+<div class="block">Immutable execution limits and transport-family policy for one web walk.</div>
 </th>
 </tr>
-<tr id="i253" class="rowColor">
+<tr id="i314" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/WebWalkOptions.Builder.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkOptions.Builder</a></td>
 <th class="colLast" scope="row">
 <div class="block">Named construction keeps future route policy additions source compatible.</div>
 </th>
 </tr>
-<tr id="i254" class="altColor">
+<tr id="i315" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/WebWalkResult.html" title="enum in me.ethan.osrs.api.game.navigation">WebWalkResult</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i255" class="rowColor">
+<tr id="i316" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/WebWalkSnapshot.html" title="class in me.ethan.osrs.api.game.navigation">WebWalkSnapshot</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i256" class="altColor">
+<tr id="i317" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/WebWalkState.html" title="enum in me.ethan.osrs.api.game.navigation">WebWalkState</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i257" class="rowColor">
+<tr id="i318" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/navigation/WebWalkStateChanged.html" title="class in me.ethan.osrs.api.event.navigation">WebWalkStateChanged</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i258" class="altColor">
+<tr id="i319" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/widget/Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i259" class="rowColor">
+<tr id="i320" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/widget/WidgetAddress.html" title="class in me.ethan.osrs.api.game.widget">WidgetAddress</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i260" class="altColor">
+<tr id="i321" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/widget/WidgetBounds.html" title="class in me.ethan.osrs.api.game.widget">WidgetBounds</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i261" class="rowColor">
+<tr id="i322" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/widget/WidgetChanged.html" title="class in me.ethan.osrs.api.event.widget">WidgetChanged</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i262" class="altColor">
+<tr id="i323" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/widget/WidgetClosed.html" title="class in me.ethan.osrs.api.event.widget">WidgetClosed</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i263" class="rowColor">
+<tr id="i324" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/event/widget/WidgetOpened.html" title="class in me.ethan.osrs.api.event.widget">WidgetOpened</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i264" class="altColor">
+<tr id="i325" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/widget/WidgetOption.html" title="class in me.ethan.osrs.api.game.widget">WidgetOption</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i265" class="rowColor">
+<tr id="i326" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/query/widget/WidgetQuery.html" title="class in me.ethan.osrs.api.query.widget">WidgetQuery</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable, reusable query over widgets captured in one native frame.</div>
 </th>
 </tr>
-<tr id="i266" class="altColor">
+<tr id="i327" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/widget/Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a></td>
 <th class="colLast" scope="row">
 <div class="block">All loaded component types captured from one client frame.</div>
 </th>
 </tr>
-<tr id="i267" class="rowColor">
+<tr id="i328" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/widget/WidgetType.html" title="enum in me.ethan.osrs.api.game.widget">WidgetType</a></td>
 <th class="colLast" scope="row">&nbsp;</th>
 </tr>
-<tr id="i268" class="altColor">
+<tr id="i329" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/world/Wilderness.html" title="class in me.ethan.osrs.api.game.world">Wilderness</a></td>
+<th class="colLast" scope="row">
+<div class="block">Wilderness state and coordinate depth.</div>
+</th>
+</tr>
+<tr id="i330" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/bank/WithdrawAmount.html" title="enum in me.ethan.osrs.api.game.bank">WithdrawAmount</a></td>
 <th class="colLast" scope="row">
 <div class="block">Named bank withdraw amounts.</div>
 </th>
 </tr>
-<tr id="i269" class="rowColor">
+<tr id="i331" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/bank/WithdrawMode.html" title="enum in me.ethan.osrs.api.game.bank">WithdrawMode</a></td>
 <th class="colLast" scope="row">
 <div class="block">Bank withdrawal form selected by the live bank varbit.</div>
 </th>
 </tr>
-<tr id="i270" class="altColor">
+<tr id="i332" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/world/World.html" title="class in me.ethan.osrs.api.game.world">World</a></td>
+<th class="colLast" scope="row">
+<div class="block">One immutable entry from Jagex's official Old School world list.</div>
+</th>
+</tr>
+<tr id="i333" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/world/WorldHopResult.html" title="enum in me.ethan.osrs.api.game.world">WorldHopResult</a></td>
+<th class="colLast" scope="row">
+<div class="block">Observed terminal result of one requested in-game world hop.</div>
+</th>
+</tr>
+<tr id="i334" class="altColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/WorldMembership.html" title="enum in me.ethan.osrs.api.game">WorldMembership</a></td>
 <th class="colLast" scope="row">
 <div class="block">Membership classification of the currently selected world.</div>
 </th>
 </tr>
-<tr id="i271" class="rowColor">
+<tr id="i335" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/world/WorldQuery.html" title="class in me.ethan.osrs.api.game.world">WorldQuery</a></td>
+<th class="colLast" scope="row">
+<div class="block">Fluent immutable query over a cached official world list.</div>
+</th>
+</tr>
+<tr id="i336" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/world/WorldRegion.html" title="enum in me.ethan.osrs.api.game.world">WorldRegion</a></td>
+<th class="colLast" scope="row">
+<div class="block">Geographic region published by the official Old School world list.</div>
+</th>
+</tr>
+<tr id="i337" class="rowColor">
 <td class="colFirst"><a href="me/ethan/osrs/api/game/navigation/route/WorldRoute.html" title="class in me.ethan.osrs.api.game.navigation.route">WorldRoute</a></td>
 <th class="colLast" scope="row">
 <div class="block">Immutable global route retaining transport boundaries for safe execution.</div>
+</th>
+</tr>
+<tr id="i338" class="altColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/world/Worlds.html" title="class in me.ethan.osrs.api.game.world">Worlds</a></td>
+<th class="colLast" scope="row">
+<div class="block">Current-world state, cached official world-list queries, and observed in-game hopping.</div>
+</th>
+</tr>
+<tr id="i339" class="rowColor">
+<td class="colFirst"><a href="me/ethan/osrs/api/game/world/WorldType.html" title="enum in me.ethan.osrs.api.game.world">WorldType</a></td>
+<th class="colLast" scope="row">
+<div class="block">Official world property bits shared by the client and world-list service.</div>
 </th>
 </tr>
 </table>

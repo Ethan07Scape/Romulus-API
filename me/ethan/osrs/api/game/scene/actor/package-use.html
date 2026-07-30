@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -127,30 +122,42 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.lifecycle">me.ethan.osrs.api.game.lifecycle</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic">me.ethan.osrs.api.game.magic</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene">me.ethan.osrs.api.game.scene</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.actor">me.ethan.osrs.api.game.scene.actor</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.projectile">me.ethan.osrs.api.game.scene.projectile</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.shop">me.ethan.osrs.api.game.shop</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.actor">me.ethan.osrs.api.query.actor</a></th>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.trade">me.ethan.osrs.api.game.trade</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.definition">me.ethan.osrs.api.query.definition</a></th>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.actor">me.ethan.osrs.api.query.actor</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.definition">me.ethan.osrs.api.query.definition</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.scene">me.ethan.osrs.api.query.scene</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -167,6 +174,19 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/Actor.html#me.ethan.osrs.api.event.actor">Actor</a></th>
+<td class="colLast">
+<div class="block">An immutable, same-frame view of a rendered actor (player or NPC), backed by the native agent's
+ render-thread snapshot.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="class-use/InteractionTarget.html#me.ethan.osrs.api.event.actor">InteractionTarget</a></th>
+<td class="colLast">
+<div class="block">Immutable target identity; scene entities remain identifiable before the scene-object API lands.</div>
+</td>
+</tr>
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/Npc.html#me.ethan.osrs.api.event.actor">Npc</a></th>
 <td class="colLast">
@@ -224,6 +244,12 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">An NPC actor: adds the definition id, combat level, and footprint size.</div>
 </td>
 </tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/Player.html#me.ethan.osrs.api.game.combat">Player</a></th>
+<td class="colLast">
+<div class="block">A player actor: adds combat level, appearance identity, and the local-player flag.</div>
+</td>
+</tr>
 </tbody>
 </table>
 </li>
@@ -257,15 +283,28 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/EquipmentSlot.html#me.ethan.osrs.api.game.items.equipment">EquipmentSlot</a></th>
-<td class="colLast">
-<div class="block">Equipment / appearance slot identity.</div>
-</td>
-</tr>
-<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="class-use/Player.html#me.ethan.osrs.api.game.items.equipment">Player</a></th>
 <td class="colLast">
 <div class="block">A player actor: adds combat level, appearance identity, and the local-player flag.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.lifecycle">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.scene.actor</a> used by <a href="../../lifecycle/package-summary.html">me.ethan.osrs.api.game.lifecycle</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/Npc.html#me.ethan.osrs.api.game.lifecycle">Npc</a></th>
+<td class="colLast">
+<div class="block">An NPC actor: adds the definition id, combat level, and footprint size.</div>
 </td>
 </tr>
 </tbody>
@@ -347,57 +386,33 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/ActorSpotAnimation.html#me.ethan.osrs.api.game.scene.actor">ActorSpotAnimation</a></th>
-<td class="colLast">
-<div class="block">One active actor-attached graphic with its live client animation state.</div>
-</td>
-</tr>
-<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="class-use/ActorType.html#me.ethan.osrs.api.game.scene.actor">ActorType</a></th>
 <td class="colLast">
 <div class="block">Stable public actor category; native wire enums do not leak into the bot API.</div>
 </td>
 </tr>
-<tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/EquipmentSlot.html#me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a></th>
-<td class="colLast">
-<div class="block">Equipment / appearance slot identity.</div>
-</td>
-</tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="class-use/HeadIcon.html#me.ethan.osrs.api.game.scene.actor">HeadIcon</a></th>
-<td class="colLast">
-<div class="block">Semantic prayer/head-icon sprite indexes used by RuneLite and SimpleBotOSRS.</div>
-</td>
-</tr>
-<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/InteractionTarget.html#me.ethan.osrs.api.game.scene.actor">InteractionTarget</a></th>
 <td class="colLast">
 <div class="block">Immutable target identity; scene entities remain identifiable before the scene-object API lands.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/InteractionType.html#me.ethan.osrs.api.game.scene.actor">InteractionType</a></th>
 <td class="colLast">
 <div class="block">Registry type carried by the client's same-frame actor interaction reference.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="class-use/Npc.html#me.ethan.osrs.api.game.scene.actor">Npc</a></th>
 <td class="colLast">
 <div class="block">An NPC actor: adds the definition id, combat level, and footprint size.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/NpcDefinition.html#me.ethan.osrs.api.game.scene.actor">NpcDefinition</a></th>
 <td class="colLast">
 <div class="block">Immutable NPC composition.</div>
-</td>
-</tr>
-<tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/NpcOverheadIcon.html#me.ethan.osrs.api.game.scene.actor">NpcOverheadIcon</a></th>
-<td class="colLast">
-<div class="block">Sparse NPC head-icon reference: sprite archive plus index within that archive.</div>
 </td>
 </tr>
 <tr class="rowColor">
@@ -407,12 +422,6 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/PlayerAppearance.html#me.ethan.osrs.api.game.scene.actor">PlayerAppearance</a></th>
-<td class="colLast">
-<div class="block">Immutable decoded player composition captured with its actor frame.</div>
-</td>
-</tr>
-<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="class-use/SceneActors.html#me.ethan.osrs.api.game.scene.actor">SceneActors</a></th>
 <td class="colLast">
 <div class="block">Turns a raw native <code>ActorSnapshot</code> into typed, immutable <a href="Player.html" title="class in me.ethan.osrs.api.game.scene.actor"><code>Player</code></a> and <a href="Npc.html" title="class in me.ethan.osrs.api.game.scene.actor"><code>Npc</code></a>
@@ -445,11 +454,42 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Stable public actor category; native wire enums do not leak into the bot API.</div>
 </td>
 </tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.shop">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.scene.actor</a> used by <a href="../../shop/package-summary.html">me.ethan.osrs.api.game.shop</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="class-use/SceneActors.html#me.ethan.osrs.api.game.scene.projectile">SceneActors</a></th>
+<th class="colFirst" scope="row"><a href="class-use/Npc.html#me.ethan.osrs.api.game.shop">Npc</a></th>
 <td class="colLast">
-<div class="block">Turns a raw native <code>ActorSnapshot</code> into typed, immutable <a href="Player.html" title="class in me.ethan.osrs.api.game.scene.actor"><code>Player</code></a> and <a href="Npc.html" title="class in me.ethan.osrs.api.game.scene.actor"><code>Npc</code></a>
- views.</div>
+<div class="block">An NPC actor: adds the definition id, combat level, and footprint size.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.trade">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.scene.actor</a> used by <a href="../../trade/package-summary.html">me.ethan.osrs.api.game.trade</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/Player.html#me.ethan.osrs.api.game.trade">Player</a></th>
+<td class="colLast">
+<div class="block">A player actor: adds combat level, appearance identity, and the local-player flag.</div>
 </td>
 </tr>
 </tbody>
@@ -473,18 +513,12 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </td>
 </tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="class-use/HeadIcon.html#me.ethan.osrs.api.query.actor">HeadIcon</a></th>
-<td class="colLast">
-<div class="block">Semantic prayer/head-icon sprite indexes used by RuneLite and SimpleBotOSRS.</div>
-</td>
-</tr>
-<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/Npc.html#me.ethan.osrs.api.query.actor">Npc</a></th>
 <td class="colLast">
 <div class="block">An NPC actor: adds the definition id, combat level, and footprint size.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/Player.html#me.ethan.osrs.api.query.actor">Player</a></th>
 <td class="colLast">
 <div class="block">A player actor: adds combat level, appearance identity, and the local-player flag.</div>

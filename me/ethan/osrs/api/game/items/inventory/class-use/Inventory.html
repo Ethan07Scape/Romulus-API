@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -123,10 +118,17 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.container">me.ethan.osrs.api.game.items.container</a></th>
+<td class="colLast">
+<div class="block">Stable item-container views and the facade joining inventory, equipment, bank, and specialized
+ storage.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.equipment">me.ethan.osrs.api.game.items.equipment</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.inventory">me.ethan.osrs.api.game.items.inventory</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -404,7 +406,44 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../../ItemContainers.html#backpack()">backpack</a></span>()</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">LootingBag.</span><code><span class="memberNameLink"><a href="../../LootingBag.html#contents()">contents</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Raw generic-container view for query composition.</div>
+</td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
+<caption><span>Constructors in <a href="../../package-summary.html">me.ethan.osrs.api.game.items</a> with parameters of type <a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Constructor</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../LootingBag.html#%3Cinit%3E(me.ethan.osrs.api.game.items.inventory.Inventory)">LootingBag</a></span>&#8203;(<a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a>&nbsp;contents)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.items.container">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a> in <a href="../../container/package-summary.html">me.ethan.osrs.api.game.items.container</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../container/package-summary.html">me.ethan.osrs.api.game.items.container</a> that return <a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../../container/ItemContainers.html#backpack()">backpack</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Backpack (container 93) with Ferox/RSPeer component binding: bank-inventory 15:3 when the bank
  is open so <code>item.interact("Deposit-1")</code> packets the correct interface hash.</div>
@@ -412,22 +451,29 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../../ItemContainers.html#get(int)">get</a></span>&#8203;(int&nbsp;id)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../../container/ItemContainers.html#get(int)">get</a></span>&#8203;(int&nbsp;id)</code></th>
 <td class="colLast">
 <div class="block">Resolves any captured official item-container key.</div>
 </td>
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code><a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../../ItemContainers.html#inventory()">inventory</a></span>()</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../../container/ItemContainers.html#inventory()">inventory</a></span>()</code></th>
 <td class="colLast">
-<div class="block">Alias for <a href="../../ItemContainers.html#backpack()"><code>ItemContainers.backpack()</code></a>.</div>
+<div class="block">Alias for <a href="../../container/ItemContainers.html#backpack()"><code>ItemContainers.backpack()</code></a>.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../../container/ItemContainers.html#lootingBag()">lootingBag</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Looting-bag contents (official container 516).</div>
 </td>
 </tr>
 </tbody>
 </table>
 <table class="useSummary">
-<caption><span>Methods in <a href="../../package-summary.html">me.ethan.osrs.api.game.items</a> that return types with arguments of type <a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Methods in <a href="../../container/package-summary.html">me.ethan.osrs.api.game.items.container</a> that return types with arguments of type <a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
 <th class="colSecond" scope="col">Method</th>
@@ -436,7 +482,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../../ItemContainers.html#find(int)">find</a></span>&#8203;(int&nbsp;id)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainers.</span><code><span class="memberNameLink"><a href="../../container/ItemContainers.html#find(int)">find</a></span>&#8203;(int&nbsp;id)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -540,23 +586,6 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Ferox / RSPeer component binding: contents stay on container 93; interacts use the open UI
  hash (bank-inventory 15:3 while banking, otherwise the inventory tab).</div>
 </td>
-</tr>
-<tr class="altColor">
-<td class="colFirst"><code>static <a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Inventory.</span><code><span class="memberNameLink"><a href="../Inventory.html#fromSnapshot(me.ethan.osrs.agent.snapshot.item.InventorySnapshot,long,me.ethan.osrs.internal.interaction.item.InventoryActionOperations,java.util.function.Function)">fromSnapshot</a></span>&#8203;(me.ethan.osrs.agent.snapshot.item.InventorySnapshot&nbsp;snapshot,
-            long&nbsp;clientCycle,
-            me.ethan.osrs.internal.interaction.item.InventoryActionOperations&nbsp;operations,
-            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;me.ethan.osrs.internal.interaction.item.ItemInteractionPlan,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr class="rowColor">
-<td class="colFirst"><code>static <a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Inventory.</span><code><span class="memberNameLink"><a href="../Inventory.html#fromSnapshot(me.ethan.osrs.agent.snapshot.item.InventorySnapshot,long,me.ethan.osrs.internal.interaction.item.InventoryActionOperations,java.util.function.Function,java.util.function.Supplier)">fromSnapshot</a></span>&#8203;(me.ethan.osrs.agent.snapshot.item.InventorySnapshot&nbsp;snapshot,
-            long&nbsp;clientCycle,
-            me.ethan.osrs.internal.interaction.item.InventoryActionOperations&nbsp;operations,
-            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;me.ethan.osrs.internal.interaction.item.ItemInteractionPlan,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher,
-            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../../../dialogue/Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a>&gt;&nbsp;dialogues)</code></th>
-<td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code>static <a href="../Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>

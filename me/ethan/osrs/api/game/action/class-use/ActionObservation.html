@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -137,81 +132,91 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#until(java.lang.String,java.util.function.Predicate,int,java.time.Duration)">until</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;expectation,
+     <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Predicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Predicate</a>&lt;? super <a href="../../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;&nbsp;effect,
+     int&nbsp;timeoutTicks,
+     <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/Duration.html?is-external=true" title="class or interface in java.time" class="externalLink">Duration</a>&nbsp;wallTimeout)</code></th>
+<td class="colLast">
+<div class="block">Observes an effect until either the game-tick budget or wall-clock safety ceiling elapses.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilAnimating(int)">untilAnimating</a></span>&#8203;(int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilAnimation(int,int)">untilAnimation</a></span>&#8203;(int&nbsp;animationId,
               int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilAt(me.ethan.osrs.api.game.position.Position,int)">untilAt</a></span>&#8203;(<a href="../../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;position,
        int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilIdle(int)">untilIdle</a></span>&#8203;(int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilIn(me.ethan.osrs.api.game.position.Area,int)">untilIn</a></span>&#8203;(<a href="../../position/Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;area,
        int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilInventoryQuantity(int,int,int)">untilInventoryQuantity</a></span>&#8203;(int&nbsp;itemId,
                       int&nbsp;minimumQuantity,
                       int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilInventoryQuantityAtLeast(int,int,int)">untilInventoryQuantityAtLeast</a></span>&#8203;(int&nbsp;itemId,
                              int&nbsp;minimumQuantity,
                              int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilInventoryQuantityAtMost(int,int,int)">untilInventoryQuantityAtMost</a></span>&#8203;(int&nbsp;itemId,
                             int&nbsp;maximumQuantity,
                             int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilInventoryQuantityEquals(int,int,int)">untilInventoryQuantityEquals</a></span>&#8203;(int&nbsp;itemId,
                             int&nbsp;quantity,
                             int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilVarbit(int,int,int)">untilVarbit</a></span>&#8203;(int&nbsp;id,
            int&nbsp;value,
            int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilVarp(int,int,int)">untilVarp</a></span>&#8203;(int&nbsp;id,
          int&nbsp;value,
          int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilWidgetHidden(int,int)">untilWidgetHidden</a></span>&#8203;(int&nbsp;combinedId,
                  int&nbsp;timeoutTicks)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="../ActionObservation.html" title="class in me.ethan.osrs.api.game.action">ActionObservation</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">ActionHandle.</span><code><span class="memberNameLink"><a href="../ActionHandle.html#untilWidgetVisible(int,int)">untilWidgetVisible</a></span>&#8203;(int&nbsp;combinedId,
                   int&nbsp;timeoutTicks)</code></th>

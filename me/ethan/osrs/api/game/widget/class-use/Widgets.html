@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -111,18 +106,14 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.dialogue">me.ethan.osrs.api.game.dialogue</a></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.equipment">me.ethan.osrs.api.game.items.equipment</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.inventory">me.ethan.osrs.api.game.items.inventory</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.widget">me.ethan.osrs.api.game.widget</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -218,30 +209,6 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
            <a href="../../scene/item/GroundItems.html" title="class in me.ethan.osrs.api.game.scene.item">GroundItems</a>&nbsp;groundItems,
            <a href="../Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a>&nbsp;widgets,
            <a href="../../dialogue/Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a>&nbsp;dialogues)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-</tbody>
-</table>
-</section>
-</li>
-<li class="blockList">
-<section><a id="me.ethan.osrs.api.game.dialogue">
-<!--   -->
-</a>
-<h3>Uses of <a href="../Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a> in <a href="../../dialogue/package-summary.html">me.ethan.osrs.api.game.dialogue</a></h3>
-<table class="useSummary">
-<caption><span>Methods in <a href="../../dialogue/package-summary.html">me.ethan.osrs.api.game.dialogue</a> with parameters of type <a href="../Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a></span><span class="tabEnd">&nbsp;</span></caption>
-<tr>
-<th class="colFirst" scope="col">Modifier and Type</th>
-<th class="colSecond" scope="col">Method</th>
-<th class="colLast" scope="col">Description</th>
-</tr>
-<tbody>
-<tr class="altColor">
-<td class="colFirst"><code>static <a href="../../dialogue/Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Dialogues.</span><code><span class="memberNameLink"><a href="../../dialogue/Dialogues.html#fromRevision(java.lang.String,me.ethan.osrs.api.game.widget.Widgets,me.ethan.osrs.internal.interaction.dialogue.DialogueActionDispatcher)">fromRevision</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;revision,
-            <a href="../Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a>&nbsp;widgets,
-            me.ethan.osrs.internal.interaction.dialogue.DialogueActionDispatcher&nbsp;dispatcher)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -354,17 +321,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code>static <a href="../Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Widgets.</span><code><span class="memberNameLink"><a href="../Widgets.html#fromSnapshot(me.ethan.osrs.agent.snapshot.widget.WidgetSnapshot,long,me.ethan.osrs.internal.interaction.widget.WidgetActionDispatcher)">fromSnapshot</a></span>&#8203;(me.ethan.osrs.agent.snapshot.widget.WidgetSnapshot&nbsp;snapshot,
-            long&nbsp;clientCycle,
-            me.ethan.osrs.internal.interaction.widget.WidgetActionDispatcher&nbsp;dispatcher)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr class="rowColor">
-<td class="colFirst"><code>static <a href="../Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Widgets.</span><code><span class="memberNameLink"><a href="../Widgets.html#unavailable(long)">unavailable</a></span>&#8203;(long&nbsp;frameSequence)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>static <a href="../Widgets.html" title="class in me.ethan.osrs.api.game.widget">Widgets</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Widgets.</span><code><span class="memberNameLink"><a href="../Widgets.html#unavailable(long,java.lang.String)">unavailable</a></span>&#8203;(long&nbsp;frameSequence,
            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;detail)</code></th>

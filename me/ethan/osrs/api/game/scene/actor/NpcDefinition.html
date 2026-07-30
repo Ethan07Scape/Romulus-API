@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,8 +22,8 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":10,"i2":9,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":9,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10};
-var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
+var data = {"i0":10,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10};
+var tabs = {65535:["t0","All Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
 var tableTab = "tableTab";
@@ -150,7 +145,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 </a>
 <h3>Method Summary</h3>
 <table class="memberSummary">
-<caption><span id="t0" class="activeTableTab"><span>All Methods</span><span class="tabEnd">&nbsp;</span></span><span id="t1" class="tableTab"><span><a href="javascript:show(1);">Static Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t2" class="tableTab"><span><a href="javascript:show(2);">Instance Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t4" class="tableTab"><span><a href="javascript:show(8);">Concrete Methods</a></span><span class="tabEnd">&nbsp;</span></span></caption>
+<caption><span id="t0" class="activeTableTab"><span>All Methods</span><span class="tabEnd">&nbsp;</span></span><span id="t2" class="tableTab"><span><a href="javascript:show(2);">Instance Methods</a></span><span class="tabEnd">&nbsp;</span></span><span id="t4" class="tableTab"><span><a href="javascript:show(8);">Concrete Methods</a></span><span class="tabEnd">&nbsp;</span></span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
 <th class="colSecond" scope="col">Method</th>
@@ -167,95 +162,80 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr id="i2" class="altColor">
-<td class="colFirst"><code>static <a href="NpcDefinition.html" title="class in me.ethan.osrs.api.game.scene.actor">NpcDefinition</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#fromCache(me.ethan.osrs.internal.definition.cache.NpcDefinitionState)">fromCache</a></span>&#8203;(me.ethan.osrs.internal.definition.cache.NpcDefinitionState&nbsp;state)</code></th>
-<td class="colLast">
-<div class="block">Runtime assembly seam for one immutable raw cache definition.</div>
-</td>
-</tr>
-<tr id="i3" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#hasOverheadIcon()">hasOverheadIcon</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i4" class="altColor">
-<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="HeadIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor">HeadIcon</a>&gt;</code></td>
+<tr id="i3" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="status/HeadIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor.status">HeadIcon</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#headIcon()">headIcon</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i4" class="altColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#id()">id</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isAvailable()">isAvailable</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i6" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#name()">name</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i7" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="ActorOption.html" title="class in me.ethan.osrs.api.game.scene.actor">ActorOption</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#options()">options</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i9" class="rowColor">
-<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor">NpcOverheadIcon</a>&gt;</code></td>
+<tr id="i8" class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="status/NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor.status">NpcOverheadIcon</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#overheadIcon()">overheadIcon</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i10" class="altColor">
-<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor">NpcOverheadIcon</a>&gt;</code></td>
+<tr id="i9" class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="status/NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor.status">NpcOverheadIcon</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#overheadIcons()">overheadIcons</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i11" class="rowColor">
+<tr id="i10" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#rawName()">rawName</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Exact client definition text, including any Jagex presentation tags.</div>
 </td>
 </tr>
-<tr id="i12" class="altColor">
-<td class="colFirst"><code>static <a href="NpcDefinition.html" title="class in me.ethan.osrs.api.game.scene.actor">NpcDefinition</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#resolvedFromCache(me.ethan.osrs.internal.definition.cache.NpcDefinitionState,me.ethan.osrs.internal.definition.cache.NpcDefinitionState)">resolvedFromCache</a></span>&#8203;(me.ethan.osrs.internal.definition.cache.NpcDefinitionState&nbsp;identity,
-                 me.ethan.osrs.internal.definition.cache.NpcDefinitionState&nbsp;active)</code></th>
-<td class="colLast">
-<div class="block">Runtime assembly seam for a registry identity and its same-frame active composition.</div>
-</td>
-</tr>
-<tr id="i13" class="rowColor">
+<tr id="i11" class="rowColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#resolvedId()">resolvedId</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Active transformed definition ID, or <code>-1</code> when the current morph is hidden.</div>
 </td>
 </tr>
-<tr id="i14" class="altColor">
+<tr id="i12" class="altColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#size()">size</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i15" class="rowColor">
+<tr id="i13" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#transformed()">transformed</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i16" class="altColor">
+<tr id="i14" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Integer.html?is-external=true" title="class or interface in java.lang" class="externalLink">Integer</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#transforms()">transforms</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i17" class="rowColor">
+<tr id="i15" class="rowColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#transformVarbit()">transformVarbit</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i18" class="altColor">
+<tr id="i16" class="altColor">
 <td class="colFirst"><code>int</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#transformVarp()">transformVarp</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
@@ -284,27 +264,6 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <!--   -->
 </a>
 <h3>Method Detail</h3>
-<a id="fromCache(me.ethan.osrs.internal.definition.cache.NpcDefinitionState)">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>fromCache</h4>
-<pre class="methodSignature">public static&nbsp;<a href="NpcDefinition.html" title="class in me.ethan.osrs.api.game.scene.actor">NpcDefinition</a>&nbsp;fromCache&#8203;(me.ethan.osrs.internal.definition.cache.NpcDefinitionState&nbsp;state)</pre>
-<div class="block">Runtime assembly seam for one immutable raw cache definition.</div>
-</li>
-</ul>
-<a id="resolvedFromCache(me.ethan.osrs.internal.definition.cache.NpcDefinitionState,me.ethan.osrs.internal.definition.cache.NpcDefinitionState)">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>resolvedFromCache</h4>
-<pre class="methodSignature">public static&nbsp;<a href="NpcDefinition.html" title="class in me.ethan.osrs.api.game.scene.actor">NpcDefinition</a>&nbsp;resolvedFromCache&#8203;(me.ethan.osrs.internal.definition.cache.NpcDefinitionState&nbsp;identity,
-                                              me.ethan.osrs.internal.definition.cache.NpcDefinitionState&nbsp;active)</pre>
-<div class="block">Runtime assembly seam for a registry identity and its same-frame active composition.</div>
-</li>
-</ul>
 <a id="isAvailable()">
 <!--   -->
 </a>
@@ -430,7 +389,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <ul class="blockList">
 <li class="blockList">
 <h4>overheadIcons</h4>
-<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor">NpcOverheadIcon</a>&gt;&nbsp;overheadIcons()</pre>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="status/NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor.status">NpcOverheadIcon</a>&gt;&nbsp;overheadIcons()</pre>
 </li>
 </ul>
 <a id="overheadIcon()">
@@ -439,7 +398,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <ul class="blockList">
 <li class="blockList">
 <h4>overheadIcon</h4>
-<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor">NpcOverheadIcon</a>&gt;&nbsp;overheadIcon()</pre>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="status/NpcOverheadIcon.html" title="class in me.ethan.osrs.api.game.scene.actor.status">NpcOverheadIcon</a>&gt;&nbsp;overheadIcon()</pre>
 </li>
 </ul>
 <a id="hasOverheadIcon()">
@@ -457,7 +416,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <ul class="blockListLast">
 <li class="blockList">
 <h4>headIcon</h4>
-<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="HeadIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor">HeadIcon</a>&gt;&nbsp;headIcon()</pre>
+<pre class="methodSignature">public&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="status/HeadIcon.html" title="enum in me.ethan.osrs.api.game.scene.actor.status">HeadIcon</a>&gt;&nbsp;headIcon()</pre>
 </li>
 </ul>
 </li>

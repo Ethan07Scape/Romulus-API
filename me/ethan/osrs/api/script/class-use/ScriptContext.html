@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -146,10 +141,19 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colFirst"><code>static <a href="../../event/lifecycle/GameTick.html" title="class in me.ethan.osrs.api.event.lifecycle">GameTick</a></code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">TickWait.</span><code><span class="memberNameLink"><a href="../TickWait.html#one(me.ethan.osrs.api.script.ScriptContext)">one</a></span>&#8203;(<a href="../ScriptContext.html" title="class in me.ethan.osrs.api.script">ScriptContext</a>&nbsp;context)</code></th>
 <td class="colLast">
-<div class="block">Block until the next game tick, or throw when the script is cancelled.</div>
+<div class="block">Block until the next game tick, throw when cancelled, or fail after a ten-second safety
+ ceiling.</div>
 </td>
 </tr>
 <tr class="rowColor">
+<td class="colFirst"><code>static <a href="../../event/lifecycle/GameTick.html" title="class in me.ethan.osrs.api.event.lifecycle">GameTick</a></code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">TickWait.</span><code><span class="memberNameLink"><a href="../TickWait.html#one(me.ethan.osrs.api.script.ScriptContext,java.time.Duration)">one</a></span>&#8203;(<a href="../ScriptContext.html" title="class in me.ethan.osrs.api.script">ScriptContext</a>&nbsp;context,
+   <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/Duration.html?is-external=true" title="class or interface in java.time" class="externalLink">Duration</a>&nbsp;wallTimeout)</code></th>
+<td class="colLast">
+<div class="block">Block until the next game tick using an explicit wall-clock safety ceiling.</div>
+</td>
+</tr>
+<tr class="altColor">
 <td class="colFirst"><code>static void</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">TickWait.</span><code><span class="memberNameLink"><a href="../TickWait.html#ticks(me.ethan.osrs.api.script.ScriptContext,int)">ticks</a></span>&#8203;(<a href="../ScriptContext.html" title="class in me.ethan.osrs.api.script">ScriptContext</a>&nbsp;context,
      int&nbsp;count)</code></th>
@@ -157,13 +161,23 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <div class="block">Block for <code>count</code> consecutive game ticks.</div>
 </td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">TickWait.</span><code><span class="memberNameLink"><a href="../TickWait.html#until(me.ethan.osrs.api.script.ScriptContext,java.util.function.BooleanSupplier,int)">until</a></span>&#8203;(<a href="../ScriptContext.html" title="class in me.ethan.osrs.api.script">ScriptContext</a>&nbsp;context,
      <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/BooleanSupplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">BooleanSupplier</a>&nbsp;condition,
      int&nbsp;maxTicks)</code></th>
 <td class="colLast">
 <div class="block">Poll <code>condition</code> after each game tick until it returns true or <code>maxTicks</code> elapse.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code>static boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">TickWait.</span><code><span class="memberNameLink"><a href="../TickWait.html#until(me.ethan.osrs.api.script.ScriptContext,java.util.function.BooleanSupplier,int,java.time.Duration)">until</a></span>&#8203;(<a href="../ScriptContext.html" title="class in me.ethan.osrs.api.script">ScriptContext</a>&nbsp;context,
+     <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/BooleanSupplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">BooleanSupplier</a>&nbsp;condition,
+     int&nbsp;maxTicks,
+     <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/Duration.html?is-external=true" title="class or interface in java.time" class="externalLink">Duration</a>&nbsp;wallTimeout)</code></th>
+<td class="colLast">
+<div class="block">Polls on game ticks until true, the tick budget elapses, or the wall-clock ceiling elapses.</div>
 </td>
 </tr>
 <tr class="rowColor">

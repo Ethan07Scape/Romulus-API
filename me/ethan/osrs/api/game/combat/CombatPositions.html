@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":9,"i1":9,"i2":9,"i3":9,"i4":9,"i5":9,"i6":9,"i7":9,"i8":9};
+var data = {"i0":9,"i1":9,"i2":9,"i3":9,"i4":9,"i5":9,"i6":9,"i7":9,"i8":9,"i9":9,"i10":9};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -157,12 +152,23 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <th class="colLast" scope="col">Description</th>
 </tr>
 <tr id="i0" class="altColor">
+<td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#attackStandTiles(me.ethan.osrs.api.game.scene.actor.Actor,int,int,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">attackStandTiles</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                int&nbsp;minDistance,
+                int&nbsp;maxDistance,
+                <a href="../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</code></th>
+<td class="colLast">
+<div class="block">Reachable ranged/magic stand tiles that also have projectile line of sight to the target
+ footprint.</div>
+</td>
+</tr>
+<tr id="i1" class="rowColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isUnder(me.ethan.osrs.api.game.position.Position,me.ethan.osrs.api.game.position.Area)">isUnder</a></span>&#8203;(<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;tile,
        <a href="../position/Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i1" class="rowColor">
+<tr id="i2" class="altColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isUnder(me.ethan.osrs.api.game.position.Position,me.ethan.osrs.api.game.scene.actor.Actor)">isUnder</a></span>&#8203;(<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&nbsp;tile,
        <a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
@@ -170,13 +176,13 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">True when <code>tile</code> lies on any tile of the actor footprint.</div>
 </td>
 </tr>
-<tr id="i2" class="altColor">
+<tr id="i3" class="rowColor">
 <td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#meleeStandTiles(me.ethan.osrs.api.game.position.Area,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">meleeStandTiles</a></span>&#8203;(<a href="../position/Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint,
                <a href="../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i4" class="altColor">
 <td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#meleeStandTiles(me.ethan.osrs.api.game.scene.actor.Actor,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">meleeStandTiles</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                <a href="../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</code></th>
@@ -184,13 +190,21 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Path-reachable tiles adjacent to (or on) the target footprint — typical melee stand positions.</div>
 </td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i5" class="rowColor">
+<td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nearestAttackStand(me.ethan.osrs.api.game.scene.actor.Actor,int,int,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">nearestAttackStand</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                  int&nbsp;minDistance,
+                  int&nbsp;maxDistance,
+                  <a href="../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr id="i6" class="altColor">
 <td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nearestMeleeStand(me.ethan.osrs.api.game.position.Area,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">nearestMeleeStand</a></span>&#8203;(<a href="../position/Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint,
                  <a href="../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i7" class="rowColor">
 <td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nearestMeleeStand(me.ethan.osrs.api.game.scene.actor.Actor,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">nearestMeleeStand</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                  <a href="../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</code></th>
@@ -198,7 +212,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Nearest melee stand tile to the local origin, empty when none are reachable.</div>
 </td>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i8" class="altColor">
 <td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#nearestStandInRange(me.ethan.osrs.api.game.scene.actor.Actor,int,int,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">nearestStandInRange</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                    int&nbsp;minDistance,
@@ -208,7 +222,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <div class="block">Nearest reachable tile in the distance ring, empty when none exist.</div>
 </td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#standTilesInRange(me.ethan.osrs.api.game.position.Area,int,int,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">standTilesInRange</a></span>&#8203;(<a href="../position/Area.html" title="class in me.ethan.osrs.api.game.position">Area</a>&nbsp;footprint,
                  int&nbsp;minDistance,
@@ -216,7 +230,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
                  <a href="../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i10" class="altColor">
 <td class="colFirst"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#standTilesInRange(me.ethan.osrs.api.game.scene.actor.Actor,int,int,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">standTilesInRange</a></span>&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
                  int&nbsp;minDistance,
@@ -343,7 +357,7 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
 <a id="nearestStandInRange(me.ethan.osrs.api.game.scene.actor.Actor,int,int,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>nearestStandInRange</h4>
 <pre class="methodSignature">public static&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&nbsp;nearestStandInRange&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
@@ -351,6 +365,32 @@ extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/ja
                                                      int&nbsp;maxDistance,
                                                      <a href="../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</pre>
 <div class="block">Nearest reachable tile in the distance ring, empty when none exist.</div>
+</li>
+</ul>
+<a id="attackStandTiles(me.ethan.osrs.api.game.scene.actor.Actor,int,int,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>attackStandTiles</h4>
+<pre class="methodSignature">public static&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&nbsp;attackStandTiles&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                                              int&nbsp;minDistance,
+                                              int&nbsp;maxDistance,
+                                              <a href="../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</pre>
+<div class="block">Reachable ranged/magic stand tiles that also have projectile line of sight to the target
+ footprint.</div>
+</li>
+</ul>
+<a id="nearestAttackStand(me.ethan.osrs.api.game.scene.actor.Actor,int,int,me.ethan.osrs.api.game.movement.reachability.FrameReachability)">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>nearestAttackStand</h4>
+<pre class="methodSignature">public static&nbsp;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../position/Position.html" title="class in me.ethan.osrs.api.game.position">Position</a>&gt;&nbsp;nearestAttackStand&#8203;(<a href="../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target,
+                                                    int&nbsp;minDistance,
+                                                    int&nbsp;maxDistance,
+                                                    <a href="../movement/reachability/FrameReachability.html" title="class in me.ethan.osrs.api.game.movement.reachability">FrameReachability</a>&nbsp;reachability)</pre>
 </li>
 </ul>
 </li>

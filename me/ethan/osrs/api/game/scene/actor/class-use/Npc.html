@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -115,11 +110,19 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
-<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene">me.ethan.osrs.api.game.scene</a></th>
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.lifecycle">me.ethan.osrs.api.game.lifecycle</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene">me.ethan.osrs.api.game.scene</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.actor">me.ethan.osrs.api.game.scene.actor</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.shop">me.ethan.osrs.api.game.shop</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
@@ -209,6 +212,28 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">
 <div class="block">Attacks the NPC via its <code>Attack</code> option when present.</div>
 </td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.lifecycle">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a> in <a href="../../../lifecycle/package-summary.html">me.ethan.osrs.api.game.lifecycle</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../../lifecycle/package-summary.html">me.ethan.osrs.api.game.lifecycle</a> that return types with arguments of type <a href="../Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ClientLifecycle.</span><code><span class="memberNameLink"><a href="../../../lifecycle/ClientLifecycle.html#randomEvent()">randomEvent</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
 </table>
@@ -327,6 +352,13 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../Npcs.html#%3Cinit%3E(java.util.List)">Npcs</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;&nbsp;npcs)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
+<tr class="rowColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../Npcs.html#%3Cinit%3E(java.util.List,me.ethan.osrs.api.game.Availability,boolean,boolean)">Npcs</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;&nbsp;npcs,
+    <a href="../../../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability,
+    boolean&nbsp;truncated,
+    boolean&nbsp;stringsTruncated)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -347,6 +379,28 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">SceneActors.</span><code><span class="memberNameLink"><a href="../SceneActors.html#npcs()">npcs</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.shop">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a> in <a href="../../../shop/package-summary.html">me.ethan.osrs.api.game.shop</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../../shop/package-summary.html">me.ethan.osrs.api.game.shop</a> with parameters of type <a href="../Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Shop.</span><code><span class="memberNameLink"><a href="../../../shop/Shop.html#open(me.ethan.osrs.api.game.scene.actor.Npc)">open</a></span>&#8203;(<a href="../Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&nbsp;trader)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>

@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -123,7 +118,15 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.deposit">me.ethan.osrs.api.game.deposit</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.dialogue">me.ethan.osrs.api.game.dialogue</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.exchange">me.ethan.osrs.api.game.exchange</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
@@ -147,31 +150,51 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.loadout">me.ethan.osrs.api.game.loadout</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic">me.ethan.osrs.api.game.magic</a></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic.rune">me.ethan.osrs.api.game.magic.rune</a></th>
+<td class="colLast">
+<div class="block">Rune identities, requirements, and rune-pouch state.</div>
+</td>
 </tr>
 <tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.movement">me.ethan.osrs.api.game.movement</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.navigation.teleport">me.ethan.osrs.api.game.navigation.teleport</a></th>
+<td class="colLast">
+<div class="block">Public minigame-teleport state and control.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.prayer">me.ethan.osrs.api.game.prayer</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.production">me.ethan.osrs.api.game.production</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.actor">me.ethan.osrs.api.game.scene.actor</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.item">me.ethan.osrs.api.game.scene.item</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.object">me.ethan.osrs.api.game.scene.object</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.shop">me.ethan.osrs.api.game.shop</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
@@ -179,6 +202,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.trade">me.ethan.osrs.api.game.trade</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.widget">me.ethan.osrs.api.game.widget</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -198,7 +225,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -217,7 +244,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.action">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -236,7 +263,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.bank">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -255,7 +282,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.combat">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.deposit">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.interaction</a> used by <a href="../deposit/package-summary.html">me.ethan.osrs.api.game.deposit</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.deposit">ActionResult</a></th>
+<td class="colLast">
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -274,7 +320,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.dialogue">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.exchange">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.interaction</a> used by <a href="../exchange/package-summary.html">me.ethan.osrs.api.game.exchange</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.exchange">ActionResult</a></th>
+<td class="colLast">
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -293,7 +358,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.input">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -312,7 +377,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.interaction">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -331,7 +396,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.items">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -350,7 +415,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.items.equipment">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -369,7 +434,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.items.inventory">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.loadout">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.interaction</a> used by <a href="../loadout/package-summary.html">me.ethan.osrs.api.game.loadout</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.loadout">ActionResult</a></th>
+<td class="colLast">
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -388,7 +472,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.magic">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.magic.rune">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.interaction</a> used by <a href="../magic/rune/package-summary.html">me.ethan.osrs.api.game.magic.rune</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.magic.rune">ActionResult</a></th>
+<td class="colLast">
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -407,7 +510,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.movement">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.navigation.teleport">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.interaction</a> used by <a href="../navigation/teleport/package-summary.html">me.ethan.osrs.api.game.navigation.teleport</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.navigation.teleport">ActionResult</a></th>
+<td class="colLast">
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -426,7 +548,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.prayer">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -445,7 +567,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.production">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -464,7 +586,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.scene.actor">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -483,7 +605,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.scene.item">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -502,7 +624,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.scene.object">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.shop">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.interaction</a> used by <a href="../shop/package-summary.html">me.ethan.osrs.api.game.shop</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.shop">ActionResult</a></th>
+<td class="colLast">
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -521,7 +662,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.tab">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="blockList"><a id="me.ethan.osrs.api.game.trade">
+<!--   -->
+</a>
+<table class="useSummary">
+<caption><span>Classes in <a href="package-summary.html">me.ethan.osrs.api.game.interaction</a> used by <a href="../trade/package-summary.html">me.ethan.osrs.api.game.trade</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Class</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.trade">ActionResult</a></th>
+<td class="colLast">
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>
@@ -540,7 +700,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="class-use/ActionResult.html#me.ethan.osrs.api.game.widget">ActionResult</a></th>
 <td class="colLast">
-<div class="block">Result of one already-decided, packet-only game interaction.</div>
+<div class="block">Submission result for one interaction request.</div>
 </td>
 </tr>
 </tbody>

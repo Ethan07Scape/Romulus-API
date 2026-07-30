@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -119,8 +114,31 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.container">me.ethan.osrs.api.game.items.container</a></th>
+<td class="colLast">
+<div class="block">Stable item-container views and the facade joining inventory, equipment, bank, and specialized
+ storage.</div>
+</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.equipment">me.ethan.osrs.api.game.items.equipment</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.inventory">me.ethan.osrs.api.game.items.inventory</a></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.items.selection">me.ethan.osrs.api.game.items.selection</a></th>
+<td class="colLast">
+<div class="block">Reusable item identities, families, and selection policies for loadouts and restocking.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic.rune">me.ethan.osrs.api.game.magic.rune</a></th>
+<td class="colLast">
+<div class="block">Rune identities, requirements, and rune-pouch state.</div>
+</td>
 </tr>
 <tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.query.item">me.ethan.osrs.api.query.item</a></th>
@@ -242,62 +260,147 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </tr>
 <tbody>
 <tr class="altColor">
-<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../ItemContainer.html#all()">all</a></span>()</code></th>
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">LootingBag.</span><code><span class="memberNameLink"><a href="../LootingBag.html#get(int)">get</a></span>&#8203;(int&nbsp;itemId)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../ItemContainer.html#first(java.util.function.Predicate)">first</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Predicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Predicate</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;&nbsp;predicate)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">LootingBag.</span><code><span class="memberNameLink"><a href="../LootingBag.html#get(java.lang.String)">get</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../ItemContainer.html#firstDroppable()">firstDroppable</a></span>()</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">LootingBag.</span><code><span class="memberNameLink"><a href="../LootingBag.html#itemAt(int)">itemAt</a></span>&#8203;(int&nbsp;slot)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">LootingBag.</span><code><span class="memberNameLink"><a href="../LootingBag.html#items()">items</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.items.container">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a> in <a href="../container/package-summary.html">me.ethan.osrs.api.game.items.container</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../container/package-summary.html">me.ethan.osrs.api.game.items.container</a> that return types with arguments of type <a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../container/ItemContainer.html#all()">all</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../ItemContainer.html#firstEdible()">firstEdible</a></span>()</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../container/ItemContainer.html#first(java.util.function.Predicate)">first</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Predicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Predicate</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;&nbsp;predicate)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../container/ItemContainer.html#firstDroppable()">firstDroppable</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../container/ItemContainer.html#firstEdible()">firstEdible</a></span>()</code></th>
 <td class="colLast">
 <div class="block">First backpack/container row with <code>Eat</code> or <code>Drink</code>.</div>
 </td>
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../ItemContainer.html#firstWithAction(java.lang.String...)">firstWithAction</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>...&nbsp;actions)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../container/ItemContainer.html#firstWithAction(java.lang.String...)">firstWithAction</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>...&nbsp;actions)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../ItemContainer.html#get(int)">get</a></span>&#8203;(int&nbsp;itemId)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../container/ItemContainer.html#get(int)">get</a></span>&#8203;(int&nbsp;itemId)</code></th>
 <td class="colLast">
 <div class="block">First item with the given id (Microbot <code>Rs2Inventory.get(id)</code> / RSPeer query style).</div>
 </td>
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../ItemContainer.html#get(java.lang.String)">get</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../container/ItemContainer.html#get(java.lang.String)">get</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name)</code></th>
 <td class="colLast">
 <div class="block">First item whose name matches <code>name</code> (case-insensitive base-name match).</div>
 </td>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../ItemContainer.html#get(java.lang.String...)">get</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>...&nbsp;names)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../container/ItemContainer.html#get(java.lang.String...)">get</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>...&nbsp;names)</code></th>
 <td class="colLast">
 <div class="block">First item matching any of the given names.</div>
 </td>
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../ItemContainer.html#itemAt(int)">itemAt</a></span>&#8203;(int&nbsp;slot)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../container/ItemContainer.html#itemAt(int)">itemAt</a></span>&#8203;(int&nbsp;slot)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
 </table>
 <table class="useSummary">
-<caption><span>Method parameters in <a href="../package-summary.html">me.ethan.osrs.api.game.items</a> with type arguments of type <a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Method parameters in <a href="../container/package-summary.html">me.ethan.osrs.api.game.items.container</a> with type arguments of type <a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../container/ItemContainer.html#containsAnyExcept(java.util.function.Predicate)">containsAnyExcept</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Predicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Predicate</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;&nbsp;excluded)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../container/ItemContainer.html#containsOnly(java.util.function.Predicate)">containsOnly</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Predicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Predicate</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;&nbsp;accepted)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../container/ItemContainer.html#first(java.util.function.Predicate)">first</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Predicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Predicate</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;&nbsp;predicate)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<table class="useSummary">
+<caption><span>Constructor parameters in <a href="../container/package-summary.html">me.ethan.osrs.api.game.items.container</a> with type arguments of type <a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Constructor</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../container/ItemContainer.html#%3Cinit%3E(int,int,me.ethan.osrs.api.game.Availability,java.util.List)">ItemContainer</a></span>&#8203;(int&nbsp;id,
+             int&nbsp;capacity,
+             <a href="../../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability,
+             <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;&nbsp;items)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.items.equipment">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a> in <a href="../equipment/package-summary.html">me.ethan.osrs.api.game.items.equipment</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../equipment/package-summary.html">me.ethan.osrs.api.game.items.equipment</a> that return types with arguments of type <a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
 <th class="colSecond" scope="col">Method</th>
@@ -306,24 +409,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">ItemContainer.</span><code><span class="memberNameLink"><a href="../ItemContainer.html#first(java.util.function.Predicate)">first</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Predicate.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Predicate</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;&nbsp;predicate)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-</tbody>
-</table>
-<table class="useSummary">
-<caption><span>Constructor parameters in <a href="../package-summary.html">me.ethan.osrs.api.game.items</a> with type arguments of type <a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a></span><span class="tabEnd">&nbsp;</span></caption>
-<tr>
-<th class="colFirst" scope="col">Constructor</th>
-<th class="colLast" scope="col">Description</th>
-</tr>
-<tbody>
-<tr class="altColor">
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../ItemContainer.html#%3Cinit%3E(int,int,me.ethan.osrs.api.game.Availability,java.util.List)">ItemContainer</a></span>&#8203;(int&nbsp;id,
-             int&nbsp;capacity,
-             <a href="../../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability,
-             <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;&nbsp;items)</code></th>
-<td class="colLast">&nbsp;</td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Quiver.</span><code><span class="memberNameLink"><a href="../equipment/Quiver.html#ammunition()">ammunition</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Secondary ammunition as a lightweight item value; its slot index is always zero.</div>
+</td>
 </tr>
 </tbody>
 </table>
@@ -365,6 +454,50 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
          int&nbsp;capacity,
          <a href="../../Availability.html" title="class in me.ethan.osrs.api.game">Availability</a>&nbsp;availability,
          <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;&nbsp;items)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.items.selection">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a> in <a href="../selection/package-summary.html">me.ethan.osrs.api.game.items.selection</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../selection/package-summary.html">me.ethan.osrs.api.game.items.selection</a> with parameters of type <a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ItemSelector.</span><code><span class="memberNameLink"><a href="../selection/ItemSelector.html#matches(me.ethan.osrs.api.game.items.Item)">matches</a></span>&#8203;(<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&nbsp;item)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.magic.rune">
+<!--   -->
+</a>
+<h3>Uses of <a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a> in <a href="../../magic/rune/package-summary.html">me.ethan.osrs.api.game.magic.rune</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../magic/rune/package-summary.html">me.ethan.osrs.api.game.magic.rune</a> that return types with arguments of type <a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html?is-external=true" title="class or interface in java.util" class="externalLink">Optional</a>&lt;<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouch.</span><code><span class="memberNameLink"><a href="../../magic/rune/RunePouch.html#pouchItem()">pouchItem</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>

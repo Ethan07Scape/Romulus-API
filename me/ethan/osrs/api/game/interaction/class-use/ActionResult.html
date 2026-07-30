@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -123,7 +118,15 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.deposit">me.ethan.osrs.api.game.deposit</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.dialogue">me.ethan.osrs.api.game.dialogue</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.exchange">me.ethan.osrs.api.game.exchange</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
@@ -147,31 +150,51 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.loadout">me.ethan.osrs.api.game.loadout</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic">me.ethan.osrs.api.game.magic</a></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.magic.rune">me.ethan.osrs.api.game.magic.rune</a></th>
+<td class="colLast">
+<div class="block">Rune identities, requirements, and rune-pouch state.</div>
+</td>
 </tr>
 <tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.movement">me.ethan.osrs.api.game.movement</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.navigation.teleport">me.ethan.osrs.api.game.navigation.teleport</a></th>
+<td class="colLast">
+<div class="block">Public minigame-teleport state and control.</div>
+</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.prayer">me.ethan.osrs.api.game.prayer</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.production">me.ethan.osrs.api.game.production</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.actor">me.ethan.osrs.api.game.scene.actor</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.item">me.ethan.osrs.api.game.scene.item</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr class="altColor">
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.scene.object">me.ethan.osrs.api.game.scene.object</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.shop">me.ethan.osrs.api.game.shop</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
@@ -179,6 +202,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
+<th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.trade">me.ethan.osrs.api.game.trade</a></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
 <th class="colFirst" scope="row"><a href="#me.ethan.osrs.api.game.widget">me.ethan.osrs.api.game.widget</a></th>
 <td class="colLast">&nbsp;</td>
 </tr>
@@ -424,10 +451,20 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../combat/Combat.html#attack(me.ethan.osrs.api.game.scene.actor.Actor)">attack</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;actor)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../combat/Combat.html#attack(me.ethan.osrs.api.game.scene.actor.Npc)">attack</a></span>&#8203;(<a href="../../scene/actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&nbsp;npc)</code></th>
 <td class="colLast">
 <div class="block">Attacks the NPC via its <code>Attack</code> option when present.</div>
 </td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../combat/Combat.html#attack(me.ethan.osrs.api.game.scene.actor.Player)">attack</a></span>&#8203;(<a href="../../scene/actor/Player.html" title="class in me.ethan.osrs.api.game.scene.actor">Player</a>&nbsp;player)</code></th>
+<td class="colLast">&nbsp;</td>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
@@ -447,6 +484,56 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Combat.</span><code><span class="memberNameLink"><a href="../../combat/Combat.html#toggleSpecial()">toggleSpecial</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.deposit">
+<!--   -->
+</a>
+<h3>Uses of <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a> in <a href="../../deposit/package-summary.html">me.ethan.osrs.api.game.deposit</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../deposit/package-summary.html">me.ethan.osrs.api.game.deposit</a> that return types with arguments of type <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">DepositBox.</span><code><span class="memberNameLink"><a href="../../deposit/DepositBox.html#close()">close</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">DepositBox.</span><code><span class="memberNameLink"><a href="../../deposit/DepositBox.html#deposit(int,int)">deposit</a></span>&#8203;(int&nbsp;itemId,
+       int&nbsp;quantity)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">DepositBox.</span><code><span class="memberNameLink"><a href="../../deposit/DepositBox.html#depositEquipment()">depositEquipment</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">DepositBox.</span><code><span class="memberNameLink"><a href="../../deposit/DepositBox.html#depositInventory()">depositInventory</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">DepositBox.</span><code><span class="memberNameLink"><a href="../../deposit/DepositBox.html#depositNextExcept(int...)">depositNextExcept</a></span>&#8203;(int...&nbsp;keepIds)</code></th>
+<td class="colLast">
+<div class="block">Deposits one non-kept item row; reassess on the next frame until none remains.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">DepositBox.</span><code><span class="memberNameLink"><a href="../../deposit/DepositBox.html#openNearest()">openNearest</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -518,10 +605,86 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </section>
 </li>
 <li class="blockList">
+<section><a id="me.ethan.osrs.api.game.exchange">
+<!--   -->
+</a>
+<h3>Uses of <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a> in <a href="../../exchange/package-summary.html">me.ethan.osrs.api.game.exchange</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../exchange/package-summary.html">me.ethan.osrs.api.game.exchange</a> that return types with arguments of type <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">GrandExchange.</span><code><span class="memberNameLink"><a href="../../exchange/GrandExchange.html#abortVisibleOffer()">abortVisibleOffer</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">GrandExchange.</span><code><span class="memberNameLink"><a href="../../exchange/GrandExchange.html#back()">back</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">GrandExchange.</span><code><span class="memberNameLink"><a href="../../exchange/GrandExchange.html#close()">close</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">GrandExchange.</span><code><span class="memberNameLink"><a href="../../exchange/GrandExchange.html#collectToBank()">collectToBank</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">GrandExchange.</span><code><span class="memberNameLink"><a href="../../exchange/GrandExchange.html#collectToInventory()">collectToInventory</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">ExchangeStep.</span><code><span class="memberNameLink"><a href="../../exchange/ExchangeStep.html#execute()">execute</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">GrandExchange.</span><code><span class="memberNameLink"><a href="../../exchange/GrandExchange.html#openNearest()">openNearest</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
 <section><a id="me.ethan.osrs.api.game.input">
 <!--   -->
 </a>
 <h3>Uses of <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a> in <a href="../../input/package-summary.html">me.ethan.osrs.api.game.input</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../input/package-summary.html">me.ethan.osrs.api.game.input</a> that return types with arguments of type <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">EnterInput.</span><code><span class="memberNameLink"><a href="../../input/EnterInput.html#submitWhenOpen(int,int)">submitWhenOpen</a></span>&#8203;(int&nbsp;value,
+              int&nbsp;timeoutFrames)</code></th>
+<td class="colLast">
+<div class="block">Submits on the first render frame that exposes a prompt.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">EnterInput.</span><code><span class="memberNameLink"><a href="../../input/EnterInput.html#submitWhenOpen(java.lang.String,int)">submitWhenOpen</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;value,
+              int&nbsp;timeoutFrames)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
 <table class="useSummary">
 <caption><span>Constructor parameters in <a href="../../input/package-summary.html">me.ethan.osrs.api.game.input</a> with type arguments of type <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
@@ -533,6 +696,13 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../input/EnterInput.html#%3Cinit%3E(java.util.function.Supplier,me.ethan.osrs.api.game.action.Actions,java.util.function.Function)">EnterInput</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;&nbsp;frames,
           <a href="../../action/Actions.html" title="class in me.ethan.osrs.api.game.action">Actions</a>&nbsp;actions,
           <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;me.ethan.osrs.input.Keystroke&gt;,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="../../input/EnterInput.html#%3Cinit%3E(java.util.function.Supplier,me.ethan.osrs.api.game.action.Actions,java.util.function.Function,me.ethan.osrs.api.event.EventBus)">EnterInput</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../../GameFrame.html" title="class in me.ethan.osrs.api.game">GameFrame</a>&gt;&nbsp;frames,
+          <a href="../../action/Actions.html" title="class in me.ethan.osrs.api.game.action">Actions</a>&nbsp;actions,
+          <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html?is-external=true" title="class or interface in java.util" class="externalLink">List</a>&lt;me.ethan.osrs.input.Keystroke&gt;,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher,
+          <a href="../../../event/EventBus.html" title="class in me.ethan.osrs.api.event">EventBus</a>&nbsp;events)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -598,15 +768,27 @@ the order they are declared.</div>
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">InterfaceItem.</span><code><span class="memberNameLink"><a href="../../items/InterfaceItem.html#interact(java.lang.String)">interact</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;action)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Item.</span><code><span class="memberNameLink"><a href="../../items/Item.html#interact(int)">interact</a></span>&#8203;(int&nbsp;operation)</code></th>
 <td class="colLast">
 <div class="block">Dispatches an exact JSON-defined component operation.</div>
 </td>
 </tr>
-<tr class="rowColor">
+<tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Item.</span><code><span class="memberNameLink"><a href="../../items/Item.html#interact(java.lang.String)">interact</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;action)</code></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Item.</span><code><span class="memberNameLink"><a href="../../items/Item.html#useOn(me.ethan.osrs.api.game.scene.object.TileObject)">useOn</a></span>&#8203;(<a href="../../scene/object/TileObject.html" title="class in me.ethan.osrs.api.game.scene.object">TileObject</a>&nbsp;target)</code></th>
+<td class="colLast">
+<div class="block">Uses this exact backpack item on an exact same-frame scene object.</div>
+</td>
 </tr>
 </tbody>
 </table>
@@ -676,7 +858,7 @@ the order they are declared.</div>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Equipment.</span><code><span class="memberNameLink"><a href="../../items/equipment/Equipment.html#interact(me.ethan.osrs.api.game.scene.actor.EquipmentSlot,java.lang.String)">interact</a></span>&#8203;(<a href="../../scene/actor/EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a>&nbsp;slot,
+<th class="colSecond" scope="row"><span class="typeNameLabel">Equipment.</span><code><span class="memberNameLink"><a href="../../items/equipment/Equipment.html#interact(me.ethan.osrs.api.game.scene.actor.appearance.EquipmentSlot,java.lang.String)">interact</a></span>&#8203;(<a href="../../scene/actor/appearance/EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor.appearance">EquipmentSlot</a>&nbsp;slot,
         <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;action)</code></th>
 <td class="colLast">
 <div class="block">Interact with a worn item by equipment slot (e.g. amulet <code>Rub</code>, ring <code>Grand
@@ -697,7 +879,7 @@ the order they are declared.</div>
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Equipment.</span><code><span class="memberNameLink"><a href="../../items/equipment/Equipment.html#remove(me.ethan.osrs.api.game.scene.actor.EquipmentSlot)">remove</a></span>&#8203;(<a href="../../scene/actor/EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a>&nbsp;slot)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Equipment.</span><code><span class="memberNameLink"><a href="../../items/equipment/Equipment.html#remove(me.ethan.osrs.api.game.scene.actor.appearance.EquipmentSlot)">remove</a></span>&#8203;(<a href="../../scene/actor/appearance/EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor.appearance">EquipmentSlot</a>&nbsp;slot)</code></th>
 <td class="colLast">
 <div class="block">Remove / Take from a worn slot (Microbot remove op fallback when menus empty).</div>
 </td>
@@ -717,7 +899,7 @@ the order they are declared.</div>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Equipment.</span><code><span class="memberNameLink"><a href="../../items/equipment/Equipment.html#rub(me.ethan.osrs.api.game.scene.actor.EquipmentSlot)">rub</a></span>&#8203;(<a href="../../scene/actor/EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a>&nbsp;slot)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Equipment.</span><code><span class="memberNameLink"><a href="../../items/equipment/Equipment.html#rub(me.ethan.osrs.api.game.scene.actor.appearance.EquipmentSlot)">rub</a></span>&#8203;(<a href="../../scene/actor/appearance/EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor.appearance">EquipmentSlot</a>&nbsp;slot)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
@@ -756,9 +938,9 @@ the order they are declared.</div>
 </tr>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Equipment.</span><code><span class="memberNameLink"><a href="../../items/equipment/Equipment.html#unequip(me.ethan.osrs.api.game.scene.actor.EquipmentSlot)">unequip</a></span>&#8203;(<a href="../../scene/actor/EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor">EquipmentSlot</a>&nbsp;slot)</code></th>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Equipment.</span><code><span class="memberNameLink"><a href="../../items/equipment/Equipment.html#unequip(me.ethan.osrs.api.game.scene.actor.appearance.EquipmentSlot)">unequip</a></span>&#8203;(<a href="../../scene/actor/appearance/EquipmentSlot.html" title="enum in me.ethan.osrs.api.game.scene.actor.appearance">EquipmentSlot</a>&nbsp;slot)</code></th>
 <td class="colLast">
-<div class="block">Alias for <a href="../../items/equipment/Equipment.html#remove(me.ethan.osrs.api.game.scene.actor.EquipmentSlot)"><code>Equipment.remove(EquipmentSlot)</code></a> (Microbot <code>unEquip</code>).</div>
+<div class="block">Alias for <a href="../../items/equipment/Equipment.html#remove(me.ethan.osrs.api.game.scene.actor.appearance.EquipmentSlot)"><code>Equipment.remove(EquipmentSlot)</code></a> (Microbot <code>unEquip</code>).</div>
 </td>
 </tr>
 <tr class="rowColor">
@@ -831,8 +1013,15 @@ the order they are declared.</div>
 </tr>
 </tbody>
 </table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.loadout">
+<!--   -->
+</a>
+<h3>Uses of <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a> in <a href="../../loadout/package-summary.html">me.ethan.osrs.api.game.loadout</a></h3>
 <table class="useSummary">
-<caption><span>Method parameters in <a href="../../items/inventory/package-summary.html">me.ethan.osrs.api.game.items.inventory</a> with type arguments of type <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a></span><span class="tabEnd">&nbsp;</span></caption>
+<caption><span>Methods in <a href="../../loadout/package-summary.html">me.ethan.osrs.api.game.loadout</a> that return types with arguments of type <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a></span><span class="tabEnd">&nbsp;</span></caption>
 <tr>
 <th class="colFirst" scope="col">Modifier and Type</th>
 <th class="colSecond" scope="col">Method</th>
@@ -840,20 +1029,8 @@ the order they are declared.</div>
 </tr>
 <tbody>
 <tr class="altColor">
-<td class="colFirst"><code>static <a href="../../items/inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Inventory.</span><code><span class="memberNameLink"><a href="../../items/inventory/Inventory.html#fromSnapshot(me.ethan.osrs.agent.snapshot.item.InventorySnapshot,long,me.ethan.osrs.internal.interaction.item.InventoryActionOperations,java.util.function.Function)">fromSnapshot</a></span>&#8203;(me.ethan.osrs.agent.snapshot.item.InventorySnapshot&nbsp;snapshot,
-            long&nbsp;clientCycle,
-            me.ethan.osrs.internal.interaction.item.InventoryActionOperations&nbsp;operations,
-            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;me.ethan.osrs.internal.interaction.item.ItemInteractionPlan,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr class="rowColor">
-<td class="colFirst"><code>static <a href="../../items/inventory/Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">Inventory.</span><code><span class="memberNameLink"><a href="../../items/inventory/Inventory.html#fromSnapshot(me.ethan.osrs.agent.snapshot.item.InventorySnapshot,long,me.ethan.osrs.internal.interaction.item.InventoryActionOperations,java.util.function.Function,java.util.function.Supplier)">fromSnapshot</a></span>&#8203;(me.ethan.osrs.agent.snapshot.item.InventorySnapshot&nbsp;snapshot,
-            long&nbsp;clientCycle,
-            me.ethan.osrs.internal.interaction.item.InventoryActionOperations&nbsp;operations,
-            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;me.ethan.osrs.internal.interaction.item.ItemInteractionPlan,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher,
-            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../../dialogue/Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a>&gt;&nbsp;dialogues)</code></th>
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RestockStep.</span><code><span class="memberNameLink"><a href="../../loadout/RestockStep.html#execute()">execute</a></span>()</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </tbody>
@@ -880,7 +1057,31 @@ the order they are declared.</div>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../../magic/Magic.html#cast(java.lang.String,java.lang.String)">cast</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name,
+    <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;action)</code></th>
+<td class="colLast">
+<div class="block">Casts a specific component action, supporting alternate diary teleport destinations.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../../magic/Magic.html#cast(me.ethan.osrs.api.game.magic.Spell)">cast</a></span>&#8203;(<a href="../../magic/Spell.html" title="class in me.ethan.osrs.api.game.magic">Spell</a>&nbsp;spell)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../../magic/Magic.html#cast(me.ethan.osrs.api.game.magic.Spell,java.lang.String)">cast</a></span>&#8203;(<a href="../../magic/Spell.html" title="class in me.ethan.osrs.api.game.magic">Spell</a>&nbsp;spell,
+    <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;action)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Spell.</span><code><span class="memberNameLink"><a href="../../magic/Spell.html#cast()">cast</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Spell.</span><code><span class="memberNameLink"><a href="../../magic/Spell.html#cast(java.lang.String)">cast</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;action)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
@@ -892,8 +1093,32 @@ the order they are declared.</div>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../../magic/Magic.html#castAvailableOn(java.lang.String,me.ethan.osrs.api.game.scene.actor.Actor)">castAvailableOn</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name,
+               <a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../../magic/Magic.html#castOn(java.lang.String,me.ethan.osrs.api.game.scene.actor.Actor)">castOn</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name,
       <a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../../magic/Magic.html#castOn(java.lang.String,me.ethan.osrs.api.game.scene.item.GroundItem)">castOn</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name,
+      <a href="../../scene/item/GroundItem.html" title="class in me.ethan.osrs.api.game.scene.item">GroundItem</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../../magic/Magic.html#castOn(java.lang.String,me.ethan.osrs.api.game.scene.object.TileObject)">castOn</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name,
+      <a href="../../scene/object/TileObject.html" title="class in me.ethan.osrs.api.game.scene.object">TileObject</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../../magic/Magic.html#castOn(java.lang.String,me.ethan.osrs.api.game.widget.Widget)">castOn</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;name,
+      <a href="../../widget/Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&nbsp;target)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 <tr class="altColor">
@@ -901,6 +1126,93 @@ the order they are declared.</div>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../../magic/Magic.html#castOn(me.ethan.osrs.api.game.magic.Spell,me.ethan.osrs.api.game.scene.actor.Actor)">castOn</a></span>&#8203;(<a href="../../magic/Spell.html" title="class in me.ethan.osrs.api.game.magic">Spell</a>&nbsp;spell,
       <a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../../magic/Magic.html#castOn(me.ethan.osrs.api.game.magic.Spell,me.ethan.osrs.api.game.scene.item.GroundItem)">castOn</a></span>&#8203;(<a href="../../magic/Spell.html" title="class in me.ethan.osrs.api.game.magic">Spell</a>&nbsp;spell,
+      <a href="../../scene/item/GroundItem.html" title="class in me.ethan.osrs.api.game.scene.item">GroundItem</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../../magic/Magic.html#castOn(me.ethan.osrs.api.game.magic.Spell,me.ethan.osrs.api.game.scene.object.TileObject)">castOn</a></span>&#8203;(<a href="../../magic/Spell.html" title="class in me.ethan.osrs.api.game.magic">Spell</a>&nbsp;spell,
+      <a href="../../scene/object/TileObject.html" title="class in me.ethan.osrs.api.game.scene.object">TileObject</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Magic.</span><code><span class="memberNameLink"><a href="../../magic/Magic.html#castOn(me.ethan.osrs.api.game.magic.Spell,me.ethan.osrs.api.game.widget.Widget)">castOn</a></span>&#8203;(<a href="../../magic/Spell.html" title="class in me.ethan.osrs.api.game.magic">Spell</a>&nbsp;spell,
+      <a href="../../widget/Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Spell.</span><code><span class="memberNameLink"><a href="../../magic/Spell.html#castOn(me.ethan.osrs.api.game.scene.actor.Actor)">castOn</a></span>&#8203;(<a href="../../scene/actor/Actor.html" title="class in me.ethan.osrs.api.game.scene.actor">Actor</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Spell.</span><code><span class="memberNameLink"><a href="../../magic/Spell.html#castOn(me.ethan.osrs.api.game.scene.item.GroundItem)">castOn</a></span>&#8203;(<a href="../../scene/item/GroundItem.html" title="class in me.ethan.osrs.api.game.scene.item">GroundItem</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Spell.</span><code><span class="memberNameLink"><a href="../../magic/Spell.html#castOn(me.ethan.osrs.api.game.scene.object.TileObject)">castOn</a></span>&#8203;(<a href="../../scene/object/TileObject.html" title="class in me.ethan.osrs.api.game.scene.object">TileObject</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Spell.</span><code><span class="memberNameLink"><a href="../../magic/Spell.html#castOn(me.ethan.osrs.api.game.widget.Widget)">castOn</a></span>&#8203;(<a href="../../widget/Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&nbsp;target)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.magic.rune">
+<!--   -->
+</a>
+<h3>Uses of <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a> in <a href="../../magic/rune/package-summary.html">me.ethan.osrs.api.game.magic.rune</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../magic/rune/package-summary.html">me.ethan.osrs.api.game.magic.rune</a> that return types with arguments of type <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouch.</span><code><span class="memberNameLink"><a href="../../magic/rune/RunePouch.html#close()">close</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouch.</span><code><span class="memberNameLink"><a href="../../magic/rune/RunePouch.html#emptyNext()">emptyNext</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Empties one occupied pouch slot through the open interface, or uses the closed pouch's Empty
+ action.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouch.</span><code><span class="memberNameLink"><a href="../../magic/rune/RunePouch.html#fill()">fill</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Uses the pouch's own Fill action, when supplied by the current client definition.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouch.</span><code><span class="memberNameLink"><a href="../../magic/rune/RunePouch.html#open()">open</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">RunePouch.</span><code><span class="memberNameLink"><a href="../../magic/rune/RunePouch.html#store(me.ethan.osrs.api.game.magic.rune.Rune)">store</a></span>&#8203;(<a href="../../magic/rune/Rune.html" title="enum in me.ethan.osrs.api.game.magic.rune">Rune</a>&nbsp;rune)</code></th>
+<td class="colLast">
+<div class="block">Stores all inventory quantity for <code>rune</code> through the open pouch interface.</div>
+</td>
 </tr>
 </tbody>
 </table>
@@ -960,6 +1272,30 @@ the order they are declared.</div>
           <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/BooleanSupplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">BooleanSupplier</a>&nbsp;supported,
           <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Boolean.html?is-external=true" title="class or interface in java.lang" class="externalLink">Boolean</a>,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher)</code></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.navigation.teleport">
+<!--   -->
+</a>
+<h3>Uses of <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a> in <a href="../../navigation/teleport/package-summary.html">me.ethan.osrs.api.game.navigation.teleport</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../navigation/teleport/package-summary.html">me.ethan.osrs.api.game.navigation.teleport</a> that return types with arguments of type <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">MinigameTeleports.</span><code><span class="memberNameLink"><a href="../../navigation/teleport/MinigameTeleports.html#advance(me.ethan.osrs.api.game.navigation.teleport.MinigameTeleport)">advance</a></span>&#8203;(<a href="../../navigation/teleport/MinigameTeleport.html" title="enum in me.ethan.osrs.api.game.navigation.teleport">MinigameTeleport</a>&nbsp;destination)</code></th>
+<td class="colLast">
+<div class="block">Advances one observable state: open Grouping, open/select the destination, or teleport.</div>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1212,24 +1548,6 @@ the order they are declared.</div>
 </tr>
 </tbody>
 </table>
-<table class="useSummary">
-<caption><span>Method parameters in <a href="../../scene/actor/package-summary.html">me.ethan.osrs.api.game.scene.actor</a> with type arguments of type <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a></span><span class="tabEnd">&nbsp;</span></caption>
-<tr>
-<th class="colFirst" scope="col">Modifier and Type</th>
-<th class="colSecond" scope="col">Method</th>
-<th class="colLast" scope="col">Description</th>
-</tr>
-<tbody>
-<tr class="altColor">
-<td class="colFirst"><code>static <a href="../../scene/actor/SceneActors.html" title="class in me.ethan.osrs.api.game.scene.actor">SceneActors</a></code></td>
-<th class="colSecond" scope="row"><span class="typeNameLabel">SceneActors.</span><code><span class="memberNameLink"><a href="../../scene/actor/SceneActors.html#from(me.ethan.osrs.agent.snapshot.ActorSnapshot,long,java.util.function.BooleanSupplier,java.util.function.Function)">from</a></span>&#8203;(me.ethan.osrs.agent.snapshot.ActorSnapshot&nbsp;snapshot,
-    long&nbsp;clientCycle,
-    <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/BooleanSupplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">BooleanSupplier</a>&nbsp;supported,
-    <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;me.ethan.osrs.internal.interaction.actor.ActorInteractionPlan,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-</tbody>
-</table>
 </section>
 </li>
 <li class="blockList">
@@ -1260,6 +1578,15 @@ the order they are declared.</div>
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">GroundItem.</span><code><span class="memberNameLink"><a href="../../scene/item/GroundItem.html#interact(java.lang.String)">interact</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;action)</code></th>
 <td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">GroundItem.</span><code><span class="memberNameLink"><a href="../../scene/item/GroundItem.html#interactSelectedComponent(int,int,int)">interactSelectedComponent</a></span>&#8203;(int&nbsp;combinedId,
+                         int&nbsp;subcomponent,
+                         int&nbsp;objectId)</code></th>
+<td class="colLast">
+<div class="block">Uses a selected widget/item/spell component on this exact ground-item pile.</div>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1296,6 +1623,54 @@ the order they are declared.</div>
 <th class="colSecond" scope="row"><span class="typeNameLabel">TileObject.</span><code><span class="memberNameLink"><a href="../../scene/object/TileObject.html#interact(java.lang.String)">interact</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;action)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">TileObject.</span><code><span class="memberNameLink"><a href="../../scene/object/TileObject.html#interactSelectedComponent(int,int,int)">interactSelectedComponent</a></span>&#8203;(int&nbsp;combinedId,
+                         int&nbsp;subcomponent,
+                         int&nbsp;objectId)</code></th>
+<td class="colLast">
+<div class="block">Runtime selected-component dispatch used by <a href="../../items/Item.html#useOn(me.ethan.osrs.api.game.scene.object.TileObject)"><code>Item.useOn(TileObject)</code></a>.</div>
+</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
+<section><a id="me.ethan.osrs.api.game.shop">
+<!--   -->
+</a>
+<h3>Uses of <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a> in <a href="../../shop/package-summary.html">me.ethan.osrs.api.game.shop</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../shop/package-summary.html">me.ethan.osrs.api.game.shop</a> that return types with arguments of type <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Shop.</span><code><span class="memberNameLink"><a href="../../shop/Shop.html#buy(int,int)">buy</a></span>&#8203;(int&nbsp;id,
+   int&nbsp;quantity)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Shop.</span><code><span class="memberNameLink"><a href="../../shop/Shop.html#close()">close</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Shop.</span><code><span class="memberNameLink"><a href="../../shop/Shop.html#open(me.ethan.osrs.api.game.scene.actor.Npc)">open</a></span>&#8203;(<a href="../../scene/actor/Npc.html" title="class in me.ethan.osrs.api.game.scene.actor">Npc</a>&nbsp;trader)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Shop.</span><code><span class="memberNameLink"><a href="../../shop/Shop.html#sell(int,int)">sell</a></span>&#8203;(int&nbsp;id,
+    int&nbsp;quantity)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -1325,6 +1700,60 @@ the order they are declared.</div>
 </section>
 </li>
 <li class="blockList">
+<section><a id="me.ethan.osrs.api.game.trade">
+<!--   -->
+</a>
+<h3>Uses of <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a> in <a href="../../trade/package-summary.html">me.ethan.osrs.api.game.trade</a></h3>
+<table class="useSummary">
+<caption><span>Methods in <a href="../../trade/package-summary.html">me.ethan.osrs.api.game.trade</a> that return types with arguments of type <a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a></span><span class="tabEnd">&nbsp;</span></caption>
+<tr>
+<th class="colFirst" scope="col">Modifier and Type</th>
+<th class="colSecond" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+<tbody>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Trade.</span><code><span class="memberNameLink"><a href="../../trade/Trade.html#accept()">accept</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Trade.</span><code><span class="memberNameLink"><a href="../../trade/Trade.html#acceptIfIncomingUnchanged(java.lang.String)">acceptIfIncomingUnchanged</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;fingerprint)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Trade.</span><code><span class="memberNameLink"><a href="../../trade/Trade.html#close()">close</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Trade.</span><code><span class="memberNameLink"><a href="../../trade/Trade.html#decline()">decline</a></span>()</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Trade.</span><code><span class="memberNameLink"><a href="../../trade/Trade.html#offer(int,int)">offer</a></span>&#8203;(int&nbsp;itemId,
+     int&nbsp;quantity)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Trade.</span><code><span class="memberNameLink"><a href="../../trade/Trade.html#remove(int,int)">remove</a></span>&#8203;(int&nbsp;itemId,
+      int&nbsp;quantity)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Trade.</span><code><span class="memberNameLink"><a href="../../trade/Trade.html#request(me.ethan.osrs.api.game.scene.actor.Player)">request</a></span>&#8203;(<a href="../../scene/actor/Player.html" title="class in me.ethan.osrs.api.game.scene.actor">Player</a>&nbsp;player)</code></th>
+<td class="colLast">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+</li>
+<li class="blockList">
 <section><a id="me.ethan.osrs.api.game.widget">
 <!--   -->
 </a>
@@ -1339,8 +1768,24 @@ the order they are declared.</div>
 <tbody>
 <tr class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Widget.</span><code><span class="memberNameLink"><a href="../../widget/Widget.html#closeModal()">closeModal</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Closes the active modal after revalidating that this captured close control is still visible.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Widget.</span><code><span class="memberNameLink"><a href="../../widget/Widget.html#dragTo(me.ethan.osrs.api.game.widget.Widget)">dragTo</a></span>&#8203;(<a href="../../widget/Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&nbsp;target)</code></th>
+<td class="colLast">
+<div class="block">Drags this widget item onto another captured widget item/slot.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Widget.</span><code><span class="memberNameLink"><a href="../../widget/Widget.html#interact()">interact</a></span>()</code></th>
-<td class="colLast">&nbsp;</td>
+<td class="colLast">
+<div class="block">Activates this widget's default captured action.</div>
+</td>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
@@ -1354,10 +1799,25 @@ the order they are declared.</div>
 </tr>
 <tr class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Widget.</span><code><span class="memberNameLink"><a href="../../widget/Widget.html#interactButton()">interactButton</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Dispatches a plain scripted-button action.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><span class="typeNameLabel">Widget.</span><code><span class="memberNameLink"><a href="../../widget/Widget.html#interactKnown(int)">interactKnown</a></span>&#8203;(int&nbsp;operation)</code></th>
 <td class="colLast">
 <div class="block">Dispatches the revision-mapped component packet for a known option without requiring the
  action name to be present on this widget snapshot.</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Widget.</span><code><span class="memberNameLink"><a href="../../widget/Widget.html#interactSuboption(int,int)">interactSuboption</a></span>&#8203;(int&nbsp;operation,
+                 int&nbsp;suboperation)</code></th>
+<td class="colLast">
+<div class="block">Dispatches a captured component submenu choice.</div>
 </td>
 </tr>
 <tr class="altColor">
@@ -1366,6 +1826,21 @@ the order they are declared.</div>
 <td class="colLast">
 <div class="block">Worn-equipment style component op: component action with <code>sub=-1</code> and <code>obj=-1</code>
  against this widget's combined id (group/child).</div>
+</td>
+</tr>
+<tr class="rowColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Widget.</span><code><span class="memberNameLink"><a href="../../widget/Widget.html#resume()">resume</a></span>()</code></th>
+<td class="colLast">
+<div class="block">Sends the protocol's resume/pause-button action for this exact component.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
+<th class="colSecond" scope="row"><span class="typeNameLabel">Widget.</span><code><span class="memberNameLink"><a href="../../widget/Widget.html#useOn(me.ethan.osrs.api.game.widget.Widget)">useOn</a></span>&#8203;(<a href="../../widget/Widget.html" title="class in me.ethan.osrs.api.game.widget">Widget</a>&nbsp;target)</code></th>
+<td class="colLast">
+<div class="block">Uses this selected widget/item on another widget without requiring a client-side relaunch or
+ synthetic menu traversal.</div>
 </td>
 </tr>
 </tbody>

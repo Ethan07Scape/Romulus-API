@@ -9,11 +9,6 @@
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery/jquery-ui.min.css" title="Style">
 <link rel="stylesheet" type="text/css" href="../../../../../../../jquery-ui.overrides.css" title="Style">
 <script type="text/javascript" src="../../../../../../../script.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip/dist/jszip.min.js"></script>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils.min.js"></script>
-<!--[if IE]>
-<script type="text/javascript" src="../../../../../../../jquery/jszip-utils/dist/jszip-utils-ie.min.js"></script>
-<![endif]-->
 <script type="text/javascript" src="../../../../../../../jquery/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="../../../../../../../jquery/jquery-ui.min.js"></script>
 </head>
@@ -27,7 +22,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":10,"i1":42,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":9,"i8":9,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":9};
+var data = {"i0":10,"i1":42,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":9};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"],32:["t6","Deprecated Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -124,7 +119,7 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true" title="class or interface in java.lang" class="externalLink">java.lang.Object</a></li>
 <li>
 <ul class="inheritance">
-<li><a href="../ItemContainer.html" title="class in me.ethan.osrs.api.game.items">me.ethan.osrs.api.game.items.ItemContainer</a></li>
+<li><a href="../container/ItemContainer.html" title="class in me.ethan.osrs.api.game.items.container">me.ethan.osrs.api.game.items.container.ItemContainer</a></li>
 <li>
 <ul class="inheritance">
 <li>me.ethan.osrs.api.game.items.inventory.Inventory</li>
@@ -138,11 +133,11 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <li class="blockList">
 <dl>
 <dt>All Implemented Interfaces:</dt>
-<dd><code><a href="../ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items">ItemContainerView</a></code></dd>
+<dd><code><a href="../container/ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items.container">ItemContainerView</a></code></dd>
 </dl>
 <hr>
 <pre>public final class <span class="typeNameLabel">Inventory</span>
-extends <a href="../ItemContainer.html" title="class in me.ethan.osrs.api.game.items">ItemContainer</a></pre>
+extends <a href="../container/ItemContainer.html" title="class in me.ethan.osrs.api.game.items.container">ItemContainer</a></pre>
 <div class="block">Backpack (container 93) and generic container-row projection. Frame-scoped immutable view.
 
  <p>Jewellery tele (<a href="#teleport(java.lang.String)"><code>teleport(String)</code></a>) delegates to <code>BackpackJewelleryTeleport</code>
@@ -224,51 +219,41 @@ extends <a href="../ItemContainer.html" title="class in me.ethan.osrs.api.game.i
 </td>
 </tr>
 <tr id="i4" class="altColor">
+<td class="colFirst"><code>boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#complete()">complete</a></span>()</code></th>
+<td class="colLast">
+<div class="block">True when the container, every occupied-slot definition, and bounded strings are available.</div>
+</td>
+</tr>
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#consumeFirstEdible()">consumeFirstEdible</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Consumes the first edible item (<code>Eat</code>, then <code>Drink</code>).</div>
 </td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i6" class="altColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#definitionsComplete()">definitionsComplete</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Whether every occupied slot has a definition projection in this same frame.</div>
 </td>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i7" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#dropFirst()">dropFirst</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Drops the first item that exposes <code>Drop</code>.</div>
 </td>
 </tr>
-<tr id="i7" class="rowColor">
-<td class="colFirst"><code>static <a href="Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#fromSnapshot(me.ethan.osrs.agent.snapshot.item.InventorySnapshot,long,me.ethan.osrs.internal.interaction.item.InventoryActionOperations,java.util.function.Function)">fromSnapshot</a></span>&#8203;(me.ethan.osrs.agent.snapshot.item.InventorySnapshot&nbsp;snapshot,
-            long&nbsp;clientCycle,
-            me.ethan.osrs.internal.interaction.item.InventoryActionOperations&nbsp;operations,
-            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;me.ethan.osrs.internal.interaction.item.ItemInteractionPlan,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
 <tr id="i8" class="altColor">
-<td class="colFirst"><code>static <a href="Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#fromSnapshot(me.ethan.osrs.agent.snapshot.item.InventorySnapshot,long,me.ethan.osrs.internal.interaction.item.InventoryActionOperations,java.util.function.Function,java.util.function.Supplier)">fromSnapshot</a></span>&#8203;(me.ethan.osrs.agent.snapshot.item.InventorySnapshot&nbsp;snapshot,
-            long&nbsp;clientCycle,
-            me.ethan.osrs.internal.interaction.item.InventoryActionOperations&nbsp;operations,
-            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;me.ethan.osrs.internal.interaction.item.ItemInteractionPlan,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher,
-            <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../../dialogue/Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a>&gt;&nbsp;dialogues)</code></th>
-<td class="colLast">&nbsp;</td>
-</tr>
-<tr id="i9" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#stringsTruncated()">stringsTruncated</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Whether any definition string exceeded the bounded native snapshot storage.</div>
 </td>
 </tr>
-<tr id="i10" class="altColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#teleport(int,java.lang.String)">teleport</a></span>&#8203;(int&nbsp;itemId,
         <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;destination)</code></th>
@@ -276,14 +261,14 @@ extends <a href="../ItemContainer.html" title="class in me.ethan.osrs.api.game.i
 <div class="block">Same as <a href="#teleport(java.lang.String)"><code>teleport(String)</code></a> for a specific backpack item id.</div>
 </td>
 </tr>
-<tr id="i11" class="rowColor">
+<tr id="i10" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#teleport(java.lang.String)">teleport</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;destination)</code></th>
 <td class="colLast">
 <div class="block">Teleport using jewellery in this backpack: <code>Rub</code> then chatbox destination (e.g.</div>
 </td>
 </tr>
-<tr id="i12" class="altColor">
+<tr id="i11" class="rowColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#teleport(me.ethan.osrs.api.game.items.Item,java.lang.String)">teleport</a></span>&#8203;(<a href="../Item.html" title="class in me.ethan.osrs.api.game.items">Item</a>&nbsp;item,
         <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;destination)</code></th>
@@ -292,7 +277,7 @@ extends <a href="../ItemContainer.html" title="class in me.ethan.osrs.api.game.i
  then dialogue option select.</div>
 </td>
 </tr>
-<tr id="i13" class="rowColor">
+<tr id="i12" class="altColor">
 <td class="colFirst"><code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#teleportAny(java.lang.String,int...)">teleportAny</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;destination,
            int...&nbsp;itemIds)</code></th>
@@ -300,18 +285,18 @@ extends <a href="../ItemContainer.html" title="class in me.ethan.osrs.api.game.i
 <div class="block">Rub + dialogue select for the first backpack match among <code>itemIds</code> (e.g.</div>
 </td>
 </tr>
-<tr id="i14" class="altColor">
+<tr id="i13" class="rowColor">
 <td class="colFirst"><code>static <a href="Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a></code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#unavailable(java.lang.String)">unavailable</a></span>&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;detail)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
 </table>
 <ul class="blockList">
-<li class="blockList"><a id="methods.inherited.from.class.me.ethan.osrs.api.game.items.ItemContainer">
+<li class="blockList"><a id="methods.inherited.from.class.me.ethan.osrs.api.game.items.container.ItemContainer">
 <!--   -->
 </a>
-<h3>Methods inherited from class&nbsp;me.ethan.osrs.api.game.items.<a href="../ItemContainer.html" title="class in me.ethan.osrs.api.game.items">ItemContainer</a></h3>
-<code><a href="../ItemContainer.html#all()">all</a>, <a href="../ItemContainer.html#availability()">availability</a>, <a href="../ItemContainer.html#capacity()">capacity</a>, <a href="../ItemContainer.html#contains(int)">contains</a>, <a href="../ItemContainer.html#contains(java.lang.String)">contains</a>, <a href="../ItemContainer.html#containsAll(int...)">containsAll</a>, <a href="../ItemContainer.html#containsAll(java.lang.String...)">containsAll</a>, <a href="../ItemContainer.html#containsAny(int...)">containsAny</a>, <a href="../ItemContainer.html#containsAny(java.lang.String...)">containsAny</a>, <a href="../ItemContainer.html#emptySlots()">emptySlots</a>, <a href="../ItemContainer.html#first(java.util.function.Predicate)">first</a>, <a href="../ItemContainer.html#firstDroppable()">firstDroppable</a>, <a href="../ItemContainer.html#firstEdible()">firstEdible</a>, <a href="../ItemContainer.html#firstWithAction(java.lang.String...)">firstWithAction</a>, <a href="../ItemContainer.html#get(int)">get</a>, <a href="../ItemContainer.html#get(java.lang.String)">get</a>, <a href="../ItemContainer.html#get(java.lang.String...)">get</a>, <a href="../ItemContainer.html#id()">id</a>, <a href="../ItemContainer.html#isEmpty()">isEmpty</a>, <a href="../ItemContainer.html#isFull()">isFull</a>, <a href="../ItemContainer.html#itemAt(int)">itemAt</a>, <a href="../ItemContainer.html#occupiedSlots()">occupiedSlots</a>, <a href="../ItemContainer.html#quantity(int)">quantity</a>, <a href="../ItemContainer.html#quantity(java.lang.String)">quantity</a>, <a href="../ItemContainer.html#query()">query</a></code></li>
+<h3>Methods inherited from class&nbsp;me.ethan.osrs.api.game.items.container.<a href="../container/ItemContainer.html" title="class in me.ethan.osrs.api.game.items.container">ItemContainer</a></h3>
+<code><a href="../container/ItemContainer.html#all()">all</a>, <a href="../container/ItemContainer.html#availability()">availability</a>, <a href="../container/ItemContainer.html#capacity()">capacity</a>, <a href="../container/ItemContainer.html#contains(int)">contains</a>, <a href="../container/ItemContainer.html#contains(java.lang.String)">contains</a>, <a href="../container/ItemContainer.html#containsAll(int...)">containsAll</a>, <a href="../container/ItemContainer.html#containsAll(java.lang.String...)">containsAll</a>, <a href="../container/ItemContainer.html#containsAny(int...)">containsAny</a>, <a href="../container/ItemContainer.html#containsAny(java.lang.String...)">containsAny</a>, <a href="../container/ItemContainer.html#containsAnyExcept(int...)">containsAnyExcept</a>, <a href="../container/ItemContainer.html#containsAnyExcept(java.util.function.Predicate)">containsAnyExcept</a>, <a href="../container/ItemContainer.html#containsOnly(int...)">containsOnly</a>, <a href="../container/ItemContainer.html#containsOnly(java.util.function.Predicate)">containsOnly</a>, <a href="../container/ItemContainer.html#emptySlots()">emptySlots</a>, <a href="../container/ItemContainer.html#first(java.util.function.Predicate)">first</a>, <a href="../container/ItemContainer.html#firstDroppable()">firstDroppable</a>, <a href="../container/ItemContainer.html#firstEdible()">firstEdible</a>, <a href="../container/ItemContainer.html#firstWithAction(java.lang.String...)">firstWithAction</a>, <a href="../container/ItemContainer.html#get(int)">get</a>, <a href="../container/ItemContainer.html#get(java.lang.String)">get</a>, <a href="../container/ItemContainer.html#get(java.lang.String...)">get</a>, <a href="../container/ItemContainer.html#id()">id</a>, <a href="../container/ItemContainer.html#isEmpty()">isEmpty</a>, <a href="../container/ItemContainer.html#isFull()">isFull</a>, <a href="../container/ItemContainer.html#itemAt(int)">itemAt</a>, <a href="../container/ItemContainer.html#occupiedSlots()">occupiedSlots</a>, <a href="../container/ItemContainer.html#quantity(int)">quantity</a>, <a href="../container/ItemContainer.html#quantity(java.lang.String)">quantity</a>, <a href="../container/ItemContainer.html#query()">query</a>, <a href="../container/ItemContainer.html#totalQuantity()">totalQuantity</a>, <a href="../container/ItemContainer.html#usedSlots()">usedSlots</a></code></li>
 </ul>
 <ul class="blockList">
 <li class="blockList"><a id="methods.inherited.from.class.java.lang.Object">
@@ -321,11 +306,11 @@ extends <a href="../ItemContainer.html" title="class in me.ethan.osrs.api.game.i
 <code><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true#equals(java.lang.Object)" title="class or interface in java.lang" class="externalLink">equals</a>, <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true#getClass()" title="class or interface in java.lang" class="externalLink">getClass</a>, <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true#hashCode()" title="class or interface in java.lang" class="externalLink">hashCode</a>, <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true#notify()" title="class or interface in java.lang" class="externalLink">notify</a>, <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true#notifyAll()" title="class or interface in java.lang" class="externalLink">notifyAll</a>, <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true#toString()" title="class or interface in java.lang" class="externalLink">toString</a>, <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true#wait()" title="class or interface in java.lang" class="externalLink">wait</a>, <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true#wait(long)" title="class or interface in java.lang" class="externalLink">wait</a>, <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Object.html?is-external=true#wait(long,int)" title="class or interface in java.lang" class="externalLink">wait</a></code></li>
 </ul>
 <ul class="blockList">
-<li class="blockList"><a id="methods.inherited.from.class.me.ethan.osrs.api.game.items.ItemContainerView">
+<li class="blockList"><a id="methods.inherited.from.class.me.ethan.osrs.api.game.items.container.ItemContainerView">
 <!--   -->
 </a>
-<h3>Methods inherited from interface&nbsp;me.ethan.osrs.api.game.items.<a href="../ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items">ItemContainerView</a></h3>
-<code><a href="../ItemContainerView.html#available()">available</a></code></li>
+<h3>Methods inherited from interface&nbsp;me.ethan.osrs.api.game.items.container.<a href="../container/ItemContainerView.html" title="interface in me.ethan.osrs.api.game.items.container">ItemContainerView</a></h3>
+<code><a href="../container/ItemContainerView.html#available()">available</a></code></li>
 </ul>
 </li>
 </ul>
@@ -372,31 +357,6 @@ extends <a href="../ItemContainer.html" title="class in me.ethan.osrs.api.game.i
 <li class="blockList">
 <h4>unavailable</h4>
 <pre class="methodSignature">public static&nbsp;<a href="Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a>&nbsp;unavailable&#8203;(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html?is-external=true" title="class or interface in java.lang" class="externalLink">String</a>&nbsp;detail)</pre>
-</li>
-</ul>
-<a id="fromSnapshot(me.ethan.osrs.agent.snapshot.item.InventorySnapshot,long,me.ethan.osrs.internal.interaction.item.InventoryActionOperations,java.util.function.Function)">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>fromSnapshot</h4>
-<pre class="methodSignature">public static&nbsp;<a href="Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a>&nbsp;fromSnapshot&#8203;(me.ethan.osrs.agent.snapshot.item.InventorySnapshot&nbsp;snapshot,
-                                     long&nbsp;clientCycle,
-                                     me.ethan.osrs.internal.interaction.item.InventoryActionOperations&nbsp;operations,
-                                     <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;me.ethan.osrs.internal.interaction.item.ItemInteractionPlan,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher)</pre>
-</li>
-</ul>
-<a id="fromSnapshot(me.ethan.osrs.agent.snapshot.item.InventorySnapshot,long,me.ethan.osrs.internal.interaction.item.InventoryActionOperations,java.util.function.Function,java.util.function.Supplier)">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>fromSnapshot</h4>
-<pre class="methodSignature">public static&nbsp;<a href="Inventory.html" title="class in me.ethan.osrs.api.game.items.inventory">Inventory</a>&nbsp;fromSnapshot&#8203;(me.ethan.osrs.agent.snapshot.item.InventorySnapshot&nbsp;snapshot,
-                                     long&nbsp;clientCycle,
-                                     me.ethan.osrs.internal.interaction.item.InventoryActionOperations&nbsp;operations,
-                                     <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Function.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Function</a>&lt;me.ethan.osrs.internal.interaction.item.ItemInteractionPlan,&#8203;<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html?is-external=true" title="class or interface in java.util.concurrent" class="externalLink">CompletableFuture</a>&lt;<a href="../../interaction/ActionResult.html" title="enum in me.ethan.osrs.api.game.interaction">ActionResult</a>&gt;&gt;&nbsp;dispatcher,
-                                     <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/function/Supplier.html?is-external=true" title="class or interface in java.util.function" class="externalLink">Supplier</a>&lt;<a href="../../dialogue/Dialogues.html" title="class in me.ethan.osrs.api.game.dialogue">Dialogues</a>&gt;&nbsp;dialogues)</pre>
 </li>
 </ul>
 <a id="boundTo(me.ethan.osrs.api.game.widget.Widgets,boolean)">
@@ -467,6 +427,17 @@ public&nbsp;<a href="../ItemBinding.html" title="enum in me.ethan.osrs.api.game.
 <h4>stringsTruncated</h4>
 <pre class="methodSignature">public&nbsp;boolean&nbsp;stringsTruncated()</pre>
 <div class="block">Whether any definition string exceeded the bounded native snapshot storage.</div>
+</li>
+</ul>
+<a id="complete()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>complete</h4>
+<pre class="methodSignature">public&nbsp;boolean&nbsp;complete()</pre>
+<div class="block">True when the container, every occupied-slot definition, and bounded strings are available.
+ ID/quantity reads remain usable when definitions are incomplete; name/action absence does not.</div>
 </li>
 </ul>
 <a id="consumeFirstEdible()">
