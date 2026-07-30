@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Reusable Romulus script recipes."><title>Recipes | Romulus API</title><link rel="stylesheet" href="styles.css"></head>
+<body data-page="examples">
+<header class="topbar"><button class="menu-button" data-menu aria-label="Open guide navigation" aria-expanded="false">=</button><a class="brand" href="./"><span class="brand-mark">R</span><span>ROMULUS <em>API</em></span></a><div class="top-links"><a href="skeleton.html">First script</a><a class="reference" href="api/">Javadocs &nearr;</a></div></header>
+<div class="docs-layout"><aside class="sidebar" id="docs-sidebar"></aside>
+<main class="content">
+  <div class="breadcrumb"><span>Core guides</span><span>/</span><span>Recipes</span></div>
+  <header class="page-header"><h1>Small patterns you can reuse.</h1><p>These recipes show the shape of reliable Romulus code. Adapt the identifiers and policy, but preserve the read-decide-act-observe cycle.</p></header>
+
+  <h2 id="combat">Select a safe combat target</h2>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Combat target<button class="copy-button" data-copy="recipe-combat">Copy</button></div><pre id="recipe-combat"><code><span class="type">GameFrame</span> frame = client().snapshot();
+
+frame.npcs().query(frame)
+    .names(<span class="str">"Goblin"</span>)
+    .actions(<span class="str">"Attack"</span>)
+    .alive()
+    .filter(npc -&gt; !npc.inCombat())
+    .reachable()
+    .sortByDistance()
+    .first()
+    .ifPresent(npc -&gt; client().actions()
+        .submit(() -&gt; npc.interact(<span class="str">"Attack"</span>))
+        .until(<span class="str">"combat starts"</span>,
+            next -&gt; next.localPlayer().map(Player::inCombat).orElse(<span class="kw">false</span>),
+            <span class="num">6</span>));</code></pre></div>
+
+  <h2 id="object">Interact with the nearest object</h2>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Tree interaction<button class="copy-button" data-copy="recipe-object">Copy</button></div><pre id="recipe-object"><code><span class="type">GameFrame</span> frame = client().snapshot();
+
+frame.sceneObjects().query(frame)
+    .names(<span class="str">"Oak"</span>)
+    .actions(<span class="str">"Chop down"</span>)
+    .reachable()
+    .sortByDistance()
+    .first()
+    .ifPresent(tree -&gt; tree.interact(<span class="str">"Chop down"</span>));</code></pre></div>
+
+  <h2 id="food">Eat when health is low</h2>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Emergency food<button class="copy-button" data-copy="recipe-food">Copy</button></div><pre id="recipe-food"><code><span class="type">GameFrame</span> frame = client().snapshot();
+<span class="kw">boolean</span> lowHealth = frame.localPlayer()
+    .map(player -&gt; player.hasHealthBar() &amp;&amp; player.healthPercent() &lt; <span class="num">40</span>)
+    .orElse(<span class="kw">false</span>);
+
+<span class="kw">if</span> (lowHealth) {
+  frame.inventory().firstEdible().ifPresent(Item::consume);
+}</code></pre></div>
+
+  <h2 id="bank">Walk to and open a bank</h2>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Bank flow<button class="copy-button" data-copy="recipe-bank">Copy</button></div><pre id="recipe-bank"><code><span class="kw">if</span> (client().bank().isOpen()) {
+  client().bank().depositInventory();
+} <span class="kw">else if</span> (client().bank().available()) {
+  client().bank().openNearest();
+} <span class="kw">else</span> {
+  client().webWalking().walkToNearestBank();
+}</code></pre></div>
+  <div class="callout warning"><span class="callout-title">Model this as tasks</span><p>In a complete script, represent walking, opening, and depositing as separate prioritized states. Wait for each effect before advancing.</p></div>
+
+  <h2 id="dialogue">Advance a dialogue</h2>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Dialogue flow<button class="copy-button" data-copy="recipe-dialogue">Copy</button></div><pre id="recipe-dialogue"><code><span class="type">Dialogues</span> dialogues = client().dialogues();
+
+<span class="kw">if</span> (dialogues.isOpen()) {
+  dialogues.advance(<span class="str">"Yes"</span>, <span class="str">"Continue"</span>);
+}</code></pre></div>
+
+  <h2 id="event">Track inventory additions</h2>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Inventory event<button class="copy-button" data-copy="recipe-event">Copy</button></div><pre id="recipe-event"><code><span class="kw">private int</span> collected;
+
+<span class="kw">@Subscribe private void</span> <span class="method">onItemAdded</span>(ItemAdded event) {
+  collected += event.item().quantity();
+  diagnostics().info(<span class="str">"Collected {} items"</span>, collected);
+}</code></pre></div>
+
+  <h2 id="review">Before adapting a recipe</h2>
+  <ul><li>Confirm the exact method signature in the linked Javadocs.</li><li>Check domain availability before using negative results.</li><li>Replace identifiers with definition-backed constants where available.</li><li>Submit one interaction per state transition.</li><li>Add a bounded effect wait or event-driven transition.</li></ul>
+  <div class="next-grid"><a class="next-card" href="paint.html"><small>Previous</small><strong>&larr; Script paint</strong></a><a class="next-card" href="api/"><small>Exact reference</small><strong>Browse Javadocs &nearr;</strong></a></div>
+  <div class="page-footer">Return to the <a href="index.html">core API guide</a></div>
+</main>
+<aside class="toc"><p>On this page</p><a href="#combat">Combat</a><a href="#object">Objects</a><a href="#food">Food</a><a href="#bank">Banking</a><a href="#dialogue">Dialogue</a><a href="#event">Events</a><a href="#review">Review</a></aside></div>
+<script src="site.js"></script></body></html>

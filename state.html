@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Read coherent game state with BotClient and GameFrame."><title>Game state | Romulus API</title><link rel="stylesheet" href="styles.css"></head>
+<body data-page="state">
+<header class="topbar"><button class="menu-button" data-menu aria-label="Open guide navigation" aria-expanded="false">=</button><a class="brand" href="./"><span class="brand-mark">R</span><span>ROMULUS <em>API</em></span></a><div class="top-links"><a href="examples.html">Recipes</a><a class="reference" href="api/me/ethan/osrs/api/game/package-summary.html">Game Javadocs &nearr;</a></div></header>
+<div class="docs-layout"><aside class="sidebar" id="docs-sidebar"></aside>
+<main class="content">
+  <div class="breadcrumb"><span>Core guides</span><span>/</span><span>Game state</span></div>
+  <header class="page-header"><h1>Read the game without mixing moments.</h1><p>Romulus separates the live session facade from immutable captured frames so decisions stay coherent across domains.</p></header>
+  <div class="learn-box"><strong>You will learn</strong><ul><li>When to use BotClient and GameFrame.</li><li>How availability and completeness affect negative conclusions.</li><li>How to read core domains without retaining stale entities.</li></ul></div>
+
+  <h2 id="client-frame">BotClient versus GameFrame</h2>
+  <table class="api-table"><thead><tr><th>Surface</th><th>Use it for</th></tr></thead><tbody>
+    <tr><td><code>BotClient</code></td><td>Current session services: snapshots, interactions, events, definitions, navigation, worlds, input, and paint.</td></tr>
+    <tr><td><code>GameFrame</code></td><td>One internally coherent read of actors, scene, inventory, widgets, skills, vars, movement, and other captured domains.</td></tr>
+  </tbody></table>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Coherent decision<button class="copy-button" data-copy="state-frame">Copy</button></div><pre id="state-frame"><code><span class="type">GameFrame</span> frame = client().snapshot();
+
+<span class="kw">boolean</span> needsBank = frame.inventory().isFull();
+<span class="type">Optional</span>&lt;Npc&gt; banker = frame.npcs().query(frame)
+    .names(<span class="str">"Banker"</span>)
+    .reachable()
+    .sortByDistance()
+    .first();
+
+<span class="kw">if</span> (needsBank) banker.ifPresent(n -&gt; n.interact(<span class="str">"Bank"</span>));</code></pre></div>
+  <p>Calling <code>client().inventory()</code> and <code>client().npcs()</code> separately is convenient for independent reads, but the latest frame may advance between calls. Take one snapshot when the facts must agree.</p>
+
+  <h2 id="availability">Availability and completeness</h2>
+  <p>Revision-gated domains expose <code>availability()</code> or <code>available()</code>. Bounded collections also expose <code>complete()</code>, which accounts for truncation and definition/string coverage.</p>
+  <table class="api-table"><thead><tr><th>State</th><th>What you may conclude</th></tr></thead><tbody>
+    <tr><td>Unavailable</td><td>Do not use the domain for a gameplay decision. The detail explains the missing capability.</td></tr>
+    <tr><td>Available, incomplete</td><td>Positive matches are usable. Absence, missing names, or missing actions are inconclusive.</td></tr>
+    <tr><td>Complete</td><td>Both positive matches and absence are meaningful for that frame.</td></tr>
+  </tbody></table>
+  <div class="callout warning"><span class="callout-title">Absence requires completeness</span><p>If an NPC set is truncated, “I found a banker” is valid. “There is no banker” is not.</p></div>
+
+  <h2 id="domains">Core frame domains</h2>
+  <div class="card-grid">
+    <div class="card"><span class="card-index">ACTORS</span><h3>Players and NPCs</h3><p>Identity, position, footprint, animation, health, overheads, targeting, actions, and actor queries.</p></div>
+    <div class="card"><span class="card-index">SCENE</span><h3>Objects and ground items</h3><p>World positions, definitions, active transforms, options, quantities, collision, projectiles, and graphics objects.</p></div>
+    <div class="card"><span class="card-index">ITEMS</span><h3>Inventory and equipment</h3><p>Container availability, capacity, occupied slots, quantities, definitions, actions, and equipment slots.</p></div>
+    <div class="card"><span class="card-index">UI</span><h3>Widgets and dialogues</h3><p>Component addresses, hierarchy, visibility, text, options, dialogue choices, and safe UI interactions.</p></div>
+    <div class="card"><span class="card-index">PROGRESSION</span><h3>Skills, quests, and vars</h3><p>Real and boosted levels, experience, quest state, varps, watched varbits, prayer, and account state.</p></div>
+    <div class="card"><span class="card-index">MOVEMENT</span><h3>Position and reachability</h3><p>Local position, movement state, run energy, scene collision, line of sight, and reachable components.</p></div>
+  </div>
+
+  <h2 id="positions">Positions and areas</h2>
+  <p><code>Position</code> is an immutable world tile with x, y, and plane. <code>Area</code> represents a region and is useful for validation and effect waits.</p>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Area check<button class="copy-button" data-copy="area-check">Copy</button></div><pre id="area-check"><code><span class="type">Area</span> bankArea = <span class="kw">new</span> Area(
+    <span class="kw">new</span> Position(<span class="num">3092</span>, <span class="num">3240</span>, <span class="num">0</span>),
+    <span class="kw">new</span> Position(<span class="num">3097</span>, <span class="num">3246</span>, <span class="num">0</span>));
+
+<span class="kw">boolean</span> atBank = frame.localPlayer()
+    .map(player -&gt; bankArea.contains(player.position()))
+    .orElse(<span class="kw">false</span>);</code></pre></div>
+
+  <h2 id="vars">Vars and watches</h2>
+  <p>Varps are broad client variables. Varbits are bit ranges defined over varps. Use exact revision definitions and register watches before relying on values that are not always captured.</p>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Varbit watch<button class="copy-button" data-copy="var-watch">Copy</button></div><pre id="var-watch"><code><span class="kw">@Override public void</span> onStart(String... args) {
+  client().watchVarbit(<span class="num">173</span>);
+}
+
+<span class="type">OptionalInt</span> value = client().snapshot().varbits().get(<span class="num">173</span>);</code></pre></div>
+
+  <h2 id="ownership">Frame ownership</h2>
+  <p>Keep stable identifiers and intent across loops: IDs, names, areas, thresholds, and destinations. Re-resolve actors, items, widgets, scene objects, projectiles, and graphics objects from each fresh frame.</p>
+  <div class="next-grid"><a class="next-card" href="querying.html"><small>Previous</small><strong>&larr; Querying</strong></a><a class="next-card" href="interactions.html"><small>Next guide</small><strong>Interactions &rarr;</strong></a></div>
+  <div class="page-footer">Exact symbols: <a href="api/me/ethan/osrs/api/game/GameFrame.html">GameFrame Javadocs</a></div>
+</main>
+<aside class="toc"><p>On this page</p><a href="#client-frame">Client vs frame</a><a href="#availability">Availability</a><a href="#domains">Domains</a><a href="#positions">Positions</a><a href="#vars">Vars</a><a href="#ownership">Ownership</a></aside></div>
+<script src="site.js"></script></body></html>

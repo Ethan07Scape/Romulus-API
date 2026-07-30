@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Plan and execute global routes with Romulus web walking."><title>Navigation | Romulus API</title><link rel="stylesheet" href="styles.css"></head>
+<body data-page="navigation">
+<header class="topbar"><button class="menu-button" data-menu aria-label="Open guide navigation" aria-expanded="false">=</button><a class="brand" href="./"><span class="brand-mark">R</span><span>ROMULUS <em>API</em></span></a><div class="top-links"><a href="examples.html">Recipes</a><a class="reference" href="api/me/ethan/osrs/api/game/navigation/package-summary.html">Navigation Javadocs &nearr;</a></div></header>
+<div class="docs-layout"><aside class="sidebar" id="docs-sidebar"></aside>
+<main class="content">
+  <div class="breadcrumb"><span>Core guides</span><span>/</span><span>Navigation</span></div>
+  <header class="page-header"><h1>Plan routes without owning every step.</h1><p>Web walking plans asynchronously, owns one movement route at a time, handles doors and transports, and exposes progress through a cancellable handle.</p></header>
+  <div class="learn-box"><strong>You will learn</strong><ul><li>How to start and monitor a global walk.</li><li>How to preview routes and select banks.</li><li>How transport and Wilderness policy affect planning.</li></ul></div>
+
+  <h2 id="walk">Walk to a position</h2>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Start a route<button class="copy-button" data-copy="walk-basic">Copy</button></div><pre id="walk-basic"><code><span class="type">Position</span> destination = <span class="kw">new</span> Position(<span class="num">3200</span>, <span class="num">3201</span>, <span class="num">0</span>);
+<span class="type">WebWalkHandle</span> walk = client().webWalking().walkTo(destination);
+
+walk.completion().thenAccept(result -&gt;
+    diagnostics().info(<span class="str">"walk finished: {}"</span>, result));</code></pre></div>
+  <p>The call returns immediately. Planning and movement continue on navigation-owned workers. Only one route may own movement for a session.</p>
+
+  <h2 id="handle">Track progress</h2>
+  <p>A <code>WebWalkHandle</code> exposes the terminal future, a current snapshot, and cancellation. Poll its snapshot for diagnostics or UI, not to reimplement route execution.</p>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Progress snapshot<button class="copy-button" data-copy="walk-progress">Copy</button></div><pre id="walk-progress"><code><span class="type">WebWalkSnapshot</span> progress = walk.snapshot();
+diagnostics().debug(
+    <span class="str">"state={} step={} point={} replans={}"</span>,
+    progress.state(),
+    progress.stepIndex(),
+    progress.routePointIndex(),
+    progress.replans());</code></pre></div>
+
+  <h2 id="preview">Preview before moving</h2>
+  <p><code>preview(...)</code> plans without claiming movement. Use it to inspect route readiness, display a route, compare policy, or choose whether a destination is currently viable.</p>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Route preview<button class="copy-button" data-copy="walk-preview">Copy</button></div><pre id="walk-preview"><code>client().webWalking().preview(destination)
+    .thenAccept(preview -&gt; {
+      <span class="kw">if</span> (!preview.ready()) {
+        diagnostics().warn(<span class="str">"No route: {}"</span>, preview.detail());
+      }
+    });</code></pre></div>
+
+  <h2 id="banks">Banks</h2>
+  <p>Walk to a fixed <code>BankLocation</code>, or let Romulus choose the nearest eligible normal bank by actual global route cost.</p>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Nearest bank<button class="copy-button" data-copy="nearest-bank">Copy</button></div><pre id="nearest-bank"><code>client().webWalking().walkToNearestBank(
+    bank -&gt; !bank.name().contains(<span class="str">"Wilderness"</span>))
+  .thenAccept(handle -&gt; diagnostics().info(
+      <span class="str">"walking to {}"</span>, handle.snapshot().destination()));</code></pre></div>
+
+  <h2 id="options">Route policy</h2>
+  <p><code>WebWalkOptions</code> controls waypoint distance, replans, stalls, transport timeouts, transport families, cost preference, and maximum Wilderness level.</p>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Conservative route<button class="copy-button" data-copy="walk-options">Copy</button></div><pre id="walk-options"><code><span class="type">WebWalkOptions</span> options = WebWalkOptions.builder()
+    .avoidWilderness(<span class="kw">true</span>)
+    .allowPortableTeleports(<span class="kw">false</span>)
+    .maximumReplans(<span class="num">2</span>)
+    .build();
+
+<span class="type">WebWalkHandle</span> walk = client().webWalking().walkTo(destination, options);</code></pre></div>
+
+  <h2 id="lifecycle">Route lifecycle</h2>
+  <p>Navigation emits route, waypoint, door, transport, destination, and state-change events. Stop or replace script work cleanly by cancelling the owned handle. Session detach and script stop also release route ownership.</p>
+  <div class="callout warning"><span class="callout-title">Do not fight the route</span><p>While web walking owns movement, do not submit competing walk packets from another task. Cancel the route first when policy changes.</p></div>
+  <div class="next-grid"><a class="next-card" href="events.html"><small>Previous</small><strong>&larr; Events and waits</strong></a><a class="next-card" href="paint.html"><small>Next guide</small><strong>Script paint &rarr;</strong></a></div>
+  <div class="page-footer">Exact symbols: <a href="api/me/ethan/osrs/api/game/navigation/WebWalking.html">WebWalking Javadocs</a></div>
+</main>
+<aside class="toc"><p>On this page</p><a href="#walk">Start a walk</a><a href="#handle">Track progress</a><a href="#preview">Preview routes</a><a href="#banks">Banks</a><a href="#options">Route policy</a><a href="#lifecycle">Lifecycle</a></aside></div>
+<script src="site.js"></script></body></html>
+

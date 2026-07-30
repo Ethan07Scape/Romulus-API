@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Use Romulus events and tick-safe waits."><title>Events and waits | Romulus API</title><link rel="stylesheet" href="styles.css"></head>
+<body data-page="events">
+<header class="topbar"><button class="menu-button" data-menu aria-label="Open guide navigation" aria-expanded="false">=</button><a class="brand" href="./"><span class="brand-mark">R</span><span>ROMULUS <em>API</em></span></a><div class="top-links"><a href="examples.html">Recipes</a><a class="reference" href="api/me/ethan/osrs/api/event/package-summary.html">Event Javadocs &nearr;</a></div></header>
+<div class="docs-layout"><aside class="sidebar" id="docs-sidebar"></aside>
+<main class="content">
+  <div class="breadcrumb"><span>Core guides</span><span>/</span><span>Events and waits</span></div>
+  <header class="page-header"><h1>React to game time, not guessed time.</h1><p>Romulus exposes three clocks, typed state-change events, and bounded tick waits so scripts can coordinate with the client and server without racing them.</p></header>
+  <div class="learn-box"><strong>You will learn</strong><ul><li>Which clock belongs to each kind of work.</li><li>How annotated event handlers are delivered.</li><li>How to use bounded waits without deadlocking the script runtime.</li></ul></div>
+
+  <h2 id="clocks">The three clocks</h2>
+  <table class="api-table"><thead><tr><th>Event</th><th>Use it for</th></tr></thead><tbody>
+    <tr><td><code>RenderFrame</code></td><td>Every newly published render snapshot. Useful for visual/high-frequency observation, not server timing.</td></tr>
+    <tr><td><code>ClientTick</code></td><td>The client's fast loop counter, normally around 20 ms.</td></tr>
+    <tr><td><code>GameTick</code></td><td>A proven server/game cycle, normally around 600 ms. Use for gameplay waits and tick-based state machines.</td></tr>
+  </tbody></table>
+
+  <h2 id="subscribe">Annotated handlers</h2>
+  <p>Declare a private one-argument method with <code>@Subscribe</code>. The script runtime delivers annotated handlers on the script's serialized mailbox, alongside loop work.</p>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Event handlers<button class="copy-button" data-copy="event-handlers">Copy</button></div><pre id="event-handlers"><code><span class="kw">@Subscribe</span>
+<span class="kw">private void</span> <span class="method">onGameTick</span>(GameTick tick) {
+  diagnostics().debug(<span class="str">"game tick {}"</span>, tick.tick());
+}
+
+<span class="kw">@Subscribe</span>(priority = <span class="num">10</span>)
+<span class="kw">private void</span> <span class="method">onItemAdded</span>(ItemAdded event) {
+  <span class="comment">// Update small script-owned state; keep the handler bounded.</span>
+}</code></pre></div>
+
+  <h2 id="catalog">Useful event families</h2>
+  <div class="card-grid">
+    <div class="card"><span class="card-index">LIFECYCLE</span><h3>Ticks and game state</h3><p>RenderFrame, ClientTick, GameTick, GameFrameChanged, and GameStateChanged.</p></div>
+    <div class="card"><span class="card-index">ACTORS</span><h3>Actor edges</h3><p>Spawn, despawn, change, animation, target, death, hitsplat, projectile, and graphics events.</p></div>
+    <div class="card"><span class="card-index">INVENTORY</span><h3>Container changes</h3><p>InventoryChanged, ItemAdded, ItemRemoved, and ItemQuantityChanged.</p></div>
+    <div class="card"><span class="card-index">UI</span><h3>Widgets and dialogue</h3><p>Widget opened/closed/changed and dialogue opened/changed/closed.</p></div>
+    <div class="card"><span class="card-index">PROGRESSION</span><h3>Skills and variables</h3><p>Experience, level, boosted level, varp, varbit, prayer, and quick-prayer changes.</p></div>
+    <div class="card"><span class="card-index">NAVIGATION</span><h3>Route lifecycle</h3><p>Route planned, waypoint submitted, transports, doors, destination reached, and walk state.</p></div>
+  </div>
+
+  <h2 id="waits">Blocking script-thread waits</h2>
+  <p><code>Script</code> exposes waits designed for its worker thread. They use proven game ticks, cooperate with cancellation, and include bounded timeouts.</p>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Tick-safe waits<button class="copy-button" data-copy="tick-waits">Copy</button></div><pre id="tick-waits"><code>waitTick();
+waitTicks(<span class="num">2</span>);
+
+<span class="kw">boolean</span> started = waitUntil(
+    () -&gt; client().localPlayer().map(Player::isAnimating).orElse(<span class="kw">false</span>),
+    <span class="num">6</span>);
+
+<span class="kw">boolean</span> finished = waitUntilNotAnimating(<span class="num">12</span>);</code></pre></div>
+  <p>Specialized helpers cover idle, inventory quantity, dialogue open/closed, area arrival, and exact position arrival.</p>
+
+  <h2 id="async">Asynchronous tick access</h2>
+  <p>When you need composition rather than blocking, <code>context().awaitGameTick()</code> returns a completion stage. Keep continuations bounded and remember that script lifecycle cancellation may end the wait.</p>
+  <div class="callout warning"><span class="callout-title">Use waits only on the script worker</span><p>Do not call blocking wait helpers from Swing, the game client, native callbacks, or arbitrary event-publisher threads.</p></div>
+
+  <h2 id="choice">Event or wait?</h2>
+  <table class="api-table"><thead><tr><th>Need</th><th>Choose</th></tr></thead><tbody>
+    <tr><td>Continue a linear task after an expected effect</td><td>A bounded wait or ActionHandle observation.</td></tr>
+    <tr><td>Track an edge regardless of the current task</td><td>An event handler.</td></tr>
+    <tr><td>Read current truth</td><td>A fresh GameFrame, not an old event alone.</td></tr>
+    <tr><td>Coordinate with server cycles</td><td>GameTick, never wall-clock sleep.</td></tr>
+  </tbody></table>
+  <div class="next-grid"><a class="next-card" href="interactions.html"><small>Previous</small><strong>&larr; Interactions</strong></a><a class="next-card" href="navigation.html"><small>Next guide</small><strong>Navigation &rarr;</strong></a></div>
+  <div class="page-footer">Exact symbols: <a href="api/me/ethan/osrs/api/event/package-summary.html">event package Javadocs</a></div>
+</main>
+<aside class="toc"><p>On this page</p><a href="#clocks">Three clocks</a><a href="#subscribe">Subscriptions</a><a href="#catalog">Event catalog</a><a href="#waits">Blocking waits</a><a href="#async">Async ticks</a><a href="#choice">Event or wait?</a></aside></div>
+<script src="site.js"></script></body></html>

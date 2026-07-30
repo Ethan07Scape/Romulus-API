@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Find NPCs, players, objects, items, and widgets with the Romulus query API."><title>Querying | Romulus API</title><link rel="stylesheet" href="styles.css"></head>
+<body data-page="querying">
+<header class="topbar"><button class="menu-button" data-menu aria-label="Open guide navigation" aria-expanded="false">=</button><a class="brand" href="./"><span class="brand-mark">R</span><span>ROMULUS <em>API</em></span></a><div class="top-links"><a href="examples.html">Recipes</a><a class="reference" href="api/me/ethan/osrs/api/query/package-summary.html">Query Javadocs &nearr;</a></div></header>
+<div class="docs-layout"><aside class="sidebar" id="docs-sidebar"></aside>
+<main class="content">
+  <div class="breadcrumb"><span>Core guides</span><span>/</span><span>Querying</span></div>
+  <header class="page-header"><h1>Find anything in the current game frame.</h1><p>Queries narrow an immutable snapshot using composable, domain-specific filters. They are the standard way to find actors, scene entities, items, and widgets.</p></header>
+  <div class="learn-box"><strong>You will learn</strong><ul><li>How to create a scoped query.</li><li>Which filters are shared and which are domain-specific.</li><li>How to resolve results safely without stale references.</li></ul></div>
+
+  <h2 id="quick">Quick guide</h2>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Nearest reachable banker<button class="copy-button" data-copy="query-quick">Copy</button></div><pre id="query-quick"><code><span class="type">GameFrame</span> frame = client().snapshot();
+
+<span class="type">Optional</span>&lt;Npc&gt; banker = frame.npcs()
+    .query(frame)
+    .names(<span class="str">"Banker"</span>)
+    .actions(<span class="str">"Bank"</span>)
+    .reachable()
+    .sortByDistance()
+    .first();</code></pre></div>
+  <p>The call has three phases: choose a domain, describe the target, then resolve a result. Every chained query is immutable and shares the same source snapshot.</p>
+
+  <h2 id="families">Query families</h2>
+  <table class="api-table"><thead><tr><th>Domain</th><th>Create it with</th></tr></thead><tbody>
+    <tr><td>NPCs</td><td><code>frame.npcs().query(frame)</code></td></tr>
+    <tr><td>Players</td><td><code>frame.players().query(frame)</code></td></tr>
+    <tr><td>Scene objects</td><td><code>frame.sceneObjects().query(frame)</code></td></tr>
+    <tr><td>Ground items</td><td><code>frame.groundItems().query(frame)</code></td></tr>
+    <tr><td>Inventory</td><td><code>frame.inventory().query()</code></td></tr>
+    <tr><td>Equipment / bank</td><td><code>frame.equipment().query()</code> / <code>frame.bank().query()</code></td></tr>
+    <tr><td>Widgets</td><td><code>frame.widgets().query()</code></td></tr>
+    <tr><td>Definitions</td><td><code>client().definitions().items().query()</code></td></tr>
+  </tbody></table>
+
+  <h2 id="scope">Why pass the frame?</h2>
+  <p>Locatable queries can use a <code>QueryScope</code> containing the same-frame local-player origin and collision map. Passing the frame enables no-argument spatial operators:</p>
+  <ul><li><code>reachable()</code> keeps entities in the local reachable component.</li><li><code>sortByDistance()</code> sorts from the same-frame local-player position.</li><li><code>lineOfSight()</code> on actor queries uses captured collision evidence.</li></ul>
+  <div class="callout"><span class="callout-title">Fail closed</span><p>If the scoped origin or collision map is unavailable, <code>reachable()</code> matches nothing. It never guesses that a target is reachable.</p></div>
+
+  <h2 id="filters">Shared filters and results</h2>
+  <table class="api-table"><thead><tr><th>Operation</th><th>Meaning</th></tr></thead><tbody>
+    <tr><td><code>filter(predicate)</code></td><td>Add a custom predicate without leaving the fluent query type.</td></tr>
+    <tr><td><code>sorted(comparator)</code></td><td>Apply an explicit order before resolving results.</td></tr>
+    <tr><td><code>skip(n)</code> / <code>limit(n)</code></td><td>Bound the result window.</td></tr>
+    <tr><td><code>first()</code> / <code>random()</code></td><td>Resolve an <code>Optional&lt;T&gt;</code>.</td></tr>
+    <tr><td><code>results()</code></td><td>Resolve an immutable list.</td></tr>
+    <tr><td><code>exists()</code> / <code>count()</code></td><td>Check presence or count matching entities.</td></tr>
+  </tbody></table>
+
+  <h2 id="actors">Actors</h2>
+  <p>NPC and player queries share filters for names, actions, position, animation, movement, combat, health, targeting, overhead text, line of sight, and reachability.</p>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Combat target<button class="copy-button" data-copy="actor-query">Copy</button></div><pre id="actor-query"><code><span class="type">GameFrame</span> frame = client().snapshot();
+
+frame.npcs().query(frame)
+    .names(<span class="str">"Hill Giant"</span>)
+    .attackable(<span class="num">8</span>)
+    .alive()
+    .filter(npc -&gt; !npc.inCombat())
+    .sortByDistance()
+    .first()
+    .ifPresent(npc -&gt; npc.interact(<span class="str">"Attack"</span>));</code></pre></div>
+
+  <h2 id="objects-items">Objects and items</h2>
+  <p>Object and ground-item queries support names, identifiers, actions, areas, distance, and reachability. Inventory-style queries add item IDs, quantities, slots, names, actions, and definition-backed filters.</p>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Nearest tree<button class="copy-button" data-copy="object-query">Copy</button></div><pre id="object-query"><code>frame.sceneObjects().query(frame)
+    .names(<span class="str">"Oak"</span>)
+    .actions(<span class="str">"Chop down"</span>)
+    .reachable()
+    .sortByDistance()
+    .first();</code></pre></div>
+
+  <h2 id="widgets">Widgets</h2>
+  <p>Use direct address lookup when the group/child identity is known. Use a query when the component must be found by text, action, visibility, type, or hierarchy.</p>
+  <div class="code-block"><div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span>Widget lookup<button class="copy-button" data-copy="widget-query">Copy</button></div><pre id="widget-query"><code><span class="type">Optional</span>&lt;Widget&gt; known = frame.widgets().get(<span class="num">219</span>, <span class="num">1</span>);
+
+<span class="type">Optional</span>&lt;Widget&gt; continueButton = frame.widgets().query()
+    .visible()
+    .textContains(<span class="str">"Click here to continue"</span>)
+    .first();</code></pre></div>
+
+  <h2 id="freshness">Freshness and completeness</h2>
+  <p>Query results are frame-scoped. Resolve them, use them for the current decision, and discard them. A positive match is useful even when a bounded capture is incomplete; absence is conclusive only when the domain reports <code>complete()</code>.</p>
+  <div class="callout warning"><span class="callout-title">Avoid stale storage</span><p>Store stable intent such as an item ID, name, area, or destination. Do not store an <code>Npc</code>, <code>Widget</code>, <code>Item</code>, or <code>TileObject</code> and reuse it across loops.</p></div>
+
+  <div class="next-grid"><a class="next-card" href="skeleton.html"><small>Previous</small><strong>&larr; Script anatomy</strong></a><a class="next-card" href="state.html"><small>Next guide</small><strong>Game state &rarr;</strong></a></div>
+  <div class="page-footer">Exact symbols: <a href="api/me/ethan/osrs/api/query/package-summary.html">query package Javadocs</a></div>
+</main>
+<aside class="toc"><p>On this page</p><a href="#quick">Quick guide</a><a href="#families">Query families</a><a href="#scope">Query scope</a><a href="#filters">Filters and results</a><a href="#actors">Actors</a><a href="#objects-items">Objects and items</a><a href="#widgets">Widgets</a><a href="#freshness">Freshness</a></aside></div>
+<script src="site.js"></script></body></html>
